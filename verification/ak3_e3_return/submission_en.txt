@@ -1,0 +1,24 @@
+Three Second-Row Multiplications in AK(3)
+Four quotient conditions for a return and the powers of two
+
+Hiromu Yasuno
+Partial result
+
+In the rank-two free group F = ⟨x,y⟩, put f = x⁻¹y³xy⁻⁴, bⱼ = x²y⁻ʲx⁻¹yʲ and b = b₄. For every freely reduced word w, we characterize paths from (w,b) to E₃ = (f,b) that use exactly three right multiplications on the second word. All 14 moves are allowed. There is no cap on height or on the total number of moves.
+
+Write Mₐ(s,t) when the images of s and either t or its inverse are conjugate after quotienting by the normal closure of a. Such a path exists if and only if there are intermediate words u,v satisfying all four conditions
+
+    M_b(w,u),    M_u(b,v),    M_v(u,b),    M_b(v,f).
+
+For a final intermediate word v = xⁿy, the last condition holds precisely when n = 2ᵏ for an integer k ≥ 0. Lean proves both the path equivalence and this classification for all integer exponents. A final word that passes the last condition still needs a compatible first intermediate word.
+
+For the 72 height-44 starting pairs in the paper, any witnesses have maximum cyclically reduced length at least 17. Python checks the enumerations and the coverage of the two outer tables through length 16. Lean checks the exclusion of the 5,861 remaining pairs and proves the bound given those two coverage hypotheses. Existence of a three-multiplication return from any of these 72 pairs, attainment at 17, and reachability from S = (f,b₅) to E₃ remain open.
+
+This English edition is an AI-assisted translation of the Japanese rev2 manuscript.
+
+Related submissions
+ACC-P000029 (separation at height cap 28)
+ACC-P000034 (44 moves from the official start to S)
+
+Paper, code and verification instructions
+https://github.com/kushuel-pixel/ak3-three-return-four-conditions/tree/rev2-en

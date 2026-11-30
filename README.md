@@ -1,22 +1,29 @@
-# AK(3) の三回帰還と二の冪
+# Three Second-Row Multiplications in AK(3)
 
-**四つの商条件による帰還の特徴づけと末尾指数の分類**
+**Hiromu Yasuno** · Partial result on the Andrews–Curtis moves for AK(3)
 
-[提出用 PDF（日本語・A4 2ページ）](verification/ak3_e3_return/submission_ja.pdf) · [編集用 LaTeX](verification/ak3_e3_return/submission_ja.tex) · [提出版 rev2 の PDF・ソース ZIP をダウンロード](https://github.com/kushuel-pixel/ak3-three-return-four-conditions/releases/tag/rev2)
+[English paper (PDF, 2 pages)](verification/ak3_e3_return/submission_en.pdf) · [LaTeX source](verification/ak3_e3_return/submission_en.tex) · [Submission text](verification/ak3_e3_return/submission_en.txt) · [Download the English edition](https://github.com/kushuel-pixel/ak3-three-return-four-conditions/releases/tag/rev2-en) · [日本語](README_ja.md)
 
-## 原稿と証明の対応
+When can a pair $(w,b_4)$ return to $E_3=(f,b_4)$ using exactly three right multiplications on the second word? Theorem 1 gives four necessary and sufficient conditions on two intermediate words. Theorem 2 determines which words of the form $x^n y$ pass the last condition. Height and the number of moves on the first word are unrestricted.
 
-| 原稿 | 結果 | 証明・検算 |
-| --- | --- | --- |
-| 定理1（p. 1） | 任意の自由簡約語 $w$ について、$(w,b_4)$ から $E_3$ へ第二語への右乗算をちょうど3回使って帰還できることは、二つの中間語 $u,v$ が四つの商条件を同時に満たすことと同値。 | [`SecondMixQuestion.three_iff`](verification/ak3_e3_return/SecondMixQuestion.lean#L87) |
-| 定理2（pp. 1–2） | $v=x^n y$ が末尾の条件を満たす整数 $n$ は $1,2,4,8,\ldots$ で尽くされる。 | [`TerminalPowers.terminal_iff`](verification/ak3_e3_return/TerminalPowers.lean#L202) |
-| 高さ44の72組への応用（p. 2） | 四条件を満たす中間語があれば、少なくとも一方の巡回簡約長は17以上。 | [有限列挙](verification/ak3_e3_return/check_intermediates.py) · [5,861組の排除と下界](verification/ak3_e3_return/ShortCentral.lean#L144) |
+## Claims and evidence
 
-下界17には二つの網羅性仮定がある。長さ16以下の候補が両端の表（64語と363語）で尽くされることを Python で検算し、表から得る5,861組の排除を Lean で証明した。この72組からの三回帰還の存在、長さ17での下界の達成、元の $S$ から $E_3$ への到達は未解決である。[列挙と証明書の詳細](verification/ak3_e3_return/README_ja.md)
+| Claim | Where to check it |
+| --- | --- |
+| **Theorem 1.** Write $M_a(s,t)$ when the image of $s$ in the quotient by the normal closure of $a$ is conjugate to the image of $t$ or its inverse. Put $b=b_4$. A return with exactly three second-row right multiplications exists iff some $u,v$ satisfy $M_b(w,u)$, $M_u(b,v)$, $M_v(u,b)$ and $M_b(v,f)$. | [Lean equivalence](verification/ak3_e3_return/SecondMixQuestion.lean#L87) |
+| **Theorem 2.** For every integer $n$, the terminal condition $M_b(x^n y,f)$ holds exactly when $n=2^k$ for some nonnegative integer $k$. The extension to a primitive final word uses Nielsen’s rank-two primitivity theorem. | [Lean classification](verification/ak3_e3_return/TerminalPowers.lean#L202) · [Cordes et al., Theorem 1, p. 1927](https://doi.org/10.1093/imrn/rnv370) |
+| **Height 44.** For the 72 starting pairs in §4, every witness has at least one intermediate word of cyclically reduced length 17 or more. | [Starting-word enumeration](verification/ak3_e3_return/check_first_conjugacy.py) · [Outer tables](verification/ak3_e3_return/check_intermediates.py) · [Lean exclusion and length bound](verification/ak3_e3_return/ShortCentral.lean#L144) |
 
-## 検証を再現する
+For the length bound, Python checks coverage of the two outer tables through length 16. They contain 64 first and 363 last intermediate words. Lean verifies the exclusion of all 5,861 pairs satisfying the exponent-sum constraint. The two coverage hypotheses appear as `left` and `right` in the [audited theorem statement](verification/ak3_e3_return/audit/axioms.log). Whether any of the 72 pairs admits such a return, whether 17 is attained, and whether $S$ reaches $E_3$ remain open.
 
-Lean 4.35.0（elan / Lake）、Python 3、Bash を使う。リポジトリのルート、または提出用 ZIP を展開したディレクトリで実行する。初回は固定版の mathlib などを取得するためネットワーク接続が必要になる。
+## Relation to earlier submissions
+
+- **ACC-P000029** separates $S$ and $E_3$ when the height is capped at 28. **ACC-P000034** gives a 44-move path from the official scoring start to $S$. The present criterion begins at $(w,b_4)$ and imposes no height cap. [Cap-28 result](https://github.com/kushuel-pixel/ak3-connection-013/blob/906baa95d8a76691b0f2b828e49aedd6b5fbb621/submission018/EXIT_AND_RENAMING.md) · [44-move path](https://github.com/kushuel-pixel/ak3-scored399-submission/blob/52a3ab75fdc9a35edd794ad485db2240ba9dcc15/AK3_SUBMISSION_2026-11-27_rev2/02_SUBMISSION_en.md)
+- **ACC-P000039** and **ACC-P000040** count right multiplications on both rows along paths from $S$ to a different fixed endpoint $(a,b)$. Here the counted moves act on the second row and the endpoint is $E_3$. [Six-alternating-or-eight result](https://competition.sair.foundation/contributor-network/acc/ACC-P000039) · [Lower bound of eight](https://competition.sair.foundation/contributor-network/acc/ACC-P000040)
+
+## Reproduce the checks
+
+From the repository root or the extracted source ZIP, use Bash, Python 3 and Lean 4.35.0 via elan and Lake. The first run needs network access for the pinned dependencies and their precompiled cache.
 
 ```sh
 lake exe cache get
@@ -24,17 +31,6 @@ lake build
 lake env bash verification/ak3_e3_return/check.sh
 ```
 
-最後のコマンドは Lean の39モジュールを型検査し、Python の検算3件と公理監査を実行する。定理1・定理2の公理依存は `propext`、`Classical.choice`、`Quot.sound`。下界の定理文では二つの網羅性仮定を引数 `left`、`right` として確認できる。[実行ログの来歴](verification/ak3_e3_return/audit/README_ja.md) · [定理文と公理依存の出力](verification/ak3_e3_return/audit/axioms.log)
+The last command checks 39 Lean modules, runs three Python checks and prints the axiom audit. The two main theorems and the conditional length bound use `propext`, `Classical.choice` and `Quot.sound`. The archived kernel and Python run predates the Japanese rev2 manuscript. The audit was recorded for rev2. During GitHub packaging the full rev2 run reproduced their combined output byte for byte. [Kernel and Python output](verification/ak3_e3_return/audit/kernel-suite.log) · [Axiom audit](verification/ak3_e3_return/audit/axioms.log) · [Base build log](verification/ak3_e3_return/audit/lake-build.log)
 
-PDF は XeLaTeX で組版した。再組版には Noto Serif CJK JP、Noto Sans CJK JP、Liberation Serif を使う。
-
-## 提出版の来歴
-
-この提出版は、[検証プロジェクトの基準コミット](https://github.com/kushuel-pixel/vesta-lean-verification/tree/bb58423f80d79896a883850958e8381d0e086277)に原稿と下界の追加検証を合わせたもの。配布用の Lake 設定では、この検証が使う三つの Verify モジュールをビルド対象とした。
-
-[rev2 リリース](https://github.com/kushuel-pixel/ak3-three-return-four-conditions/releases/tag/rev2)には提出時の PDF と ZIP を収録した。ZIP の展開時点の全87ファイルは[初期コミット](https://github.com/kushuel-pixel/ak3-three-return-four-conditions/tree/8b40d60fa7334a01787dbe54e8bcc6900757832e)でも参照できる。
-
-| 提出ファイル | SHA-256 |
-| --- | --- |
-| `AK3_THREE_RETURN_FOUR_CONDITIONS_rev2_ja.pdf` | `0db4cbcdd41364d71d215831b9fee7e7e1ce4ac0ebc17c82cea8ded9a3449f51` |
-| `AK3_THREE_RETURN_FOUR_CONDITIONS_rev2_source.zip` | `b4ab1ae5e60cfbf190233b221da70ecb1aecf034bb245be6672d730415d87104` |
+To typeset the English paper, run `tectonic verification/ak3_e3_return/submission_en.tex` from the repository root. The English text is an AI-assisted translation of the [Japanese manuscript](verification/ak3_e3_return/submission_ja.pdf). The English edition uses the proofs, scripts, certificates and logs from [Japanese rev2](https://github.com/kushuel-pixel/ak3-three-return-four-conditions/releases/tag/rev2), based on the [upstream verification project](https://github.com/kushuel-pixel/vesta-lean-verification/tree/bb58423f80d79896a883850958e8381d0e086277).

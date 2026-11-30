@@ -1,0 +1,88 @@
+% Compile with XeLaTeX or Tectonic.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=22mm,right=22mm,top=19mm,bottom=19mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref}
+\definecolor{ink}{HTML}{173F58}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink,
+  pdftitle={Three Second-Row Multiplications in AK(3)},pdfauthor={Hiromu Yasuno},pdflang={en}}
+\newcommand{\nc}[1]{\langle\!\langle #1\rangle\!\rangle}
+\newcommand{\sect}[1]{\par\medskip\noindent{\large\sffamily\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\src}[2]{\href{https://github.com/kushuel-pixel/ak3-three-return-four-conditions/blob/30707fa02a5ae822fc357ad90695103774f494c6/verification/ak3_e3_return/#1}{#2}}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2.5pt}
+\setlength{\emergencystretch}{1em}
+\linespread{1.065}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\LARGE\sffamily\bfseries Three Second-Row Multiplications in AK(3)}\\[4pt]
+{\large Four quotient conditions for a return and the powers of two}\\[5pt]
+Hiromu Yasuno
+\end{center}
+
+\noindent\textbf{Abstract.}
+When does an ordered pair $(w,b_4)$ return to $E_3$ using exactly three right multiplications on its second word? For every freely reduced $w$, we show that such a path exists precisely when two intermediate words satisfy four signed-conjugacy conditions in quotients of a free group. For a final intermediate word $x^n y$, the last condition holds exactly for $n=1,2,4,8,\ldots$. Both theorems are formalized in Lean. For 72 starting pairs of height 44, finite enumeration and a Lean proof show that at least one intermediate word must have cyclically reduced length at least 17.
+
+\sect{1\quad Which moves count?}
+Let $F=\langle x,y\rangle$ be the free group of rank two. Set
+\[
+ f=x^{-1}y^3xy^{-4},\qquad b_j=x^2y^{-j}x^{-1}y^j,\qquad b=b_4.
+\]
+The motivating question asks whether $S=(f,b_5)$ can reach $E_3=(f,b)$. A move inverts one word, conjugates it by a generator or its inverse, or multiplies it on the right by the other word or its inverse. Freely reduce after each move. The height is the sum of the two reduced lengths. For length reduction in the Akbulut--Kirby family, see [1].
+
+\href{https://github.com/kushuel-pixel/ak3-connection-013/blob/906baa95d8a76691b0f2b828e49aedd6b5fbb621/submission018/EXIT_AND_RENAMING.md}{ACC-P000029} separates $S$ from $E_3$ under a height cap of 28.
+\href{https://github.com/kushuel-pixel/ak3-scored399-submission/blob/52a3ab75fdc9a35edd794ad485db2240ba9dcc15/AK3_SUBMISSION_2026-11-27_rev2/02_SUBMISSION_en.md}{ACC-P000034} gives a 44-move path from the official start to $S$.
+Here height is unrestricted. We count only moves that multiply the second word on the right by the first word or its inverse.
+
+Write $\nc{a}$ for the normal closure of $a$. Write $M_a(s,t)$ if, in $F/\nc{a}$, the image of $s$ is conjugate to the image of $t$ or $t^{-1}$.
+
+\noindent\textbf{Theorem 1 (four conditions for a return).}
+For every freely reduced word $w$, a path from $(w,b)$ to $E_3$ with exactly three second-row right multiplications exists if and only if there are $u,v\in F$ satisfying
+\[
+ M_b(w,u),\qquad M_u(b,v),\qquad M_v(u,b),\qquad M_b(v,f). \tag{1}
+\]
+A segment with one counted move admits a quotient test on its endpoints. Applying this test to three successive segments gives (1). Conversely, witnesses for (1) give move sequences for the segments, which concatenate to the desired path. \src{SecondMixQuestion.lean}{Lean proof.}
+
+\sect{2\quad Which exponents pass the last condition?}
+\noindent\textbf{Theorem 2 (terminal exponents).} For every integer $n$,
+\[
+ \boxed{\ M_b(x^n y,f)\quad\Longleftrightarrow\quad n=2^k\text{ for some integer } k\geq 0.\ }
+\]
+For example, $v=x^4y$ passes the last condition. A return using this $v$ still requires a single $u$ satisfying the other three conditions.
+
+A word is primitive if it belongs to a free basis. The $y$-exponent sums of $b$ and $f$ are $0$ and $-1$, so any $v$ satisfying $M_b(v,f)$ has $y$-exponent sum $\pm1$. If $v$ is primitive, invert it if necessary to give it exponent-sum vector $(n,1)$. The word $x^n y$ belongs to the basis $(x,x^n y)$. In rank two, primitive elements with the same exponent-sum vector are conjugate, so Theorem~2 applies to this oriented $v$. This step uses \href{https://doi.org/10.1007/BF01457113}{Nielsen's theorem (1917)}, stated in [2, Theorem~1, p.~1927].
+
+\newpage
+\sect{3\quad Why only powers of two survive}
+\noindent\textbf{Doubling.} In the quotient by $b=1$, the relation $y^{-4}xy^4=x^2$ makes $x^n y$ conjugate to $x^{2n}y$. With $h=x^2y^{-4}$, the free-group identity $hfh^{-1}=b(xy)^{-1}$ gives the case $n=1$. Repeated doubling supplies every positive power of two.
+
+\noindent\textbf{Odd prime factors.} For each odd prime $p$, use a permutation action on $4p-3$ points: a base layer $\mathbb F_p$ and three copies of its nonzero elements. On the base layer $x$ translates by one and fixes every point off that layer. The permutation $y$ fixes zero. From each nonzero base point $z$, it visits the three copies of $z$ in order, then returns to the base at $z/2$. This action satisfies $y^{-4}xy^4=x^2$. If $p\mid n$, then $x^n y$ acts as $y$ and has a fixed point, whereas $xy$ has none. In the quotient by $b=1$, the identity above makes $f$ conjugate to $(xy)^{-1}$. Conjugation and inversion preserve the existence of a fixed point, so the terminal condition fails. Taking $p=3$ also excludes $n=0$.
+
+\noindent\textbf{Sign.} On $\{0,\ldots,6\}$, let $x$ act by $i\mapsto i+1\pmod 7$ and let $y$ be the cycle $(1\;5\;2\;3\;4\;6)$. Again $b$ acts trivially. Here $(x^{-1}y)^6$ is the identity, while $f^6$ moves zero. Thus $n=-1$ fails, and the doubling equivalence excludes all integers $n=-2^k$ with $k\geq 0$. This proves Theorem~2. \src{TerminalPowers.lean}{Lean proof.}
+
+\sect{4\quad Application to 72 starting pairs at height 44}
+Let $K=\nc{f}$. Among freely reduced words $w$ equal to $f$ in $F/[K,K]$, all 120 of length at most 32 are conjugate to $f$ in $F$. At length 33, exactly 72 of the 239 matching words lie outside its conjugacy class. The pairs $(w,b)$ for those 72 words have height $33+11=44$. Any return from one of them requires at least three second-row right multiplications. \src{check_first_conjugacy.py}{Enumeration.}
+
+Let $\ell_c(z)$ be the minimum reduced length in the conjugacy class of $z$. For each of the 72 starting pairs, any witnesses $u,v$ for (1) satisfy
+\[
+              \max\{\ell_c(u),\ell_c(v)\}\ \geq\ 17 .
+\]
+Conjugating or inverting $u$ and $v$ independently preserves (1). Orient both to have $y$-exponent sum $+1$. The second condition then forces their $x$-exponent sums to differ by one. Enumerate one cyclic representative per class through length 16. In any representation killing $u$, distinct cycle types for $b$ and $v$ rule out the second condition. A representation killing $v$ tests the third condition in the same way.
+
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}\toprule
+Filter & Survivors \\ \midrule
+Cyclic representatives of length $\leq16$ with $y$-exponent sum $+1$ & 395,731 words \\
+Finite-image tests at the two ends & 64 choices for $u$, 363 for $v$ \\
+Pairs with $x$-exponent sums differing by one & 5,861 pairs \\
+Pairs surviving both middle tests & 0 pairs \\ \bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{Verification and open questions.}
+Python checks the enumeration of starting words through length 33 and the two covering tables through cyclic length 16. Lean checks the exclusion of all 5,861 pairs and deduces the bound from the two coverage hypotheses. It remains open whether any of the 72 pairs admits a three-multiplication return, whether 17 is attained, and whether $S$ can reach $E_3$. \src{check_intermediates.py}{Table checks.} \src{ShortCentral.lean}{Lean certificate and conditional bound.}
+
+\sect{References}
+{\small\raggedright\noindent [1] A. Shehper et al., \href{https://arxiv.org/abs/2408.15332v2}{\emph{What makes math problems hard for reinforcement learning: a case study}},\linebreak arXiv:2408.15332v2 (2025).\par
+\noindent [2] M. Cordes et al., \href{https://doi.org/10.1093/imrn/rnv370}{\emph{Random Nilpotent Groups I}}, Int. Math. Res. Not. 2018 (7), 1921--1953, Theorem~1 (p.~1927).}
+\end{document}
