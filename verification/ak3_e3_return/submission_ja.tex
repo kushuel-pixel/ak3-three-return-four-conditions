@@ -1,0 +1,88 @@
+% Compile with XeLaTeX (Noto Serif CJK JP and Noto Sans CJK JP).
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs,xcolor,hyperref}
+\setmainfont{Noto Serif CJK JP}
+\setsansfont{Noto Sans CJK JP}
+\newfontfamily\referencefont{Liberation Serif}
+\XeTeXlinebreaklocale "ja"
+\XeTeXlinebreakskip=0pt plus 1pt
+\definecolor{ink}{HTML}{173F58}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={AK(3) の三回帰還と二の冪}}
+\newcommand{\sectionline}[1]{\par\medskip\noindent{\sffamily\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\codefile}[2]{\href{https://github.com/kushuel-pixel/vesta-lean-verification/blob/bb58423f80d79896a883850958e8381d0e086277/verification/ak3_e3_return/#1}{#2}}
+\newcommand{\proofstep}[1]{\noindent{\sffamily\bfseries #1}\quad}
+\newcommand{\nc}[1]{\langle\!\langle #1\rangle\!\rangle}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\linespread{1.09}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\sffamily\bfseries\LARGE AK(3) の三回帰還と二の冪}\par
+\smallskip
+{\large 四つの商条件による帰還の特徴づけと末尾指数の分類}
+\end{center}
+
+\noindent\textbf{要旨}\quad
+自由群の任意の自由簡約語 $w$ について、語対 $(w,b_4)$ から $E_3$ へ、第二語への右乗算をちょうど三回使って帰還できるための必要十分条件を与える。二つの中間語を選び、商における符号付き共役を四か所で照合する。最後の中間語を $x^n y$ とすると、末尾の条件を通る整数は $1,2,4,8,\ldots$ で尽くされる。両定理を Lean で証明した。高さ44の72組への応用として、中間語の巡回簡約長の下界17を Python の全列挙と Lean の証明から導く。
+
+\sectionline{1　どの帰還を数えるか}
+$F=\langle x,y\rangle$ を階数2の自由群とし、
+\[
+ f=x^{-1}y^3xy^{-4},\qquad b_j=x^2y^{-j}x^{-1}y^j,\qquad b=b_4
+\]
+とおく。動機は、語対 $S=(f,b_5)$ から $E_3=(f,b)$ に到達できるかという問題である。各手では、一方の語を反転する、生成元かその逆元で共役する、または他方の語かその逆元を右から掛け、自由簡約する。高さは二語の自由簡約長の和である。Akbulut--Kirby 族に対する長さ減少の研究には [1] がある。
+
+既報 \href{https://github.com/kushuel-pixel/ak3-connection-013/tree/906baa95d8a76691b0f2b828e49aedd6b5fbb621}{ACC-P000029} は高さ28以下で $S$ と $E_3$ が別の連結成分に属することを示した。\href{https://github.com/kushuel-pixel/ak3-scored399-submission/blob/52a3ab75fdc9a35edd794ad485db2240ba9dcc15/README.md}{ACC-P000034} は公式始点から $S$ への44手の経路を与えた。本稿では途中の高さを自由にし、第二語に第一語またはその逆元を右から掛ける回数を固定する。
+
+$\nc{a}$ を $a$ の正規閉包とし、$F/\nc{a}$ で $s$ の像が $t$ または $t^{-1}$ の像と共役であることを $M_a(s,t)$ と書く。
+
+\noindent\textbf{定理1（三回帰還の特徴づけ）}\quad 任意の自由簡約語 $w$ について、$(w,b)$ から $E_3$ へ第二語への右乗算をちょうど三回使う経路が存在することと、次の四条件を同時に満たす $u,v\in F$ が存在することは同値である。
+\[
+ M_b(w,u),\qquad M_u(b,v),\qquad M_v(u,b),\qquad M_b(v,f). \tag{1}
+\]
+証明では、指定した右乗算を一回使う区間の両端を商で照合する。三回分の区間をつなぐと (1) が得られ、逆に (1) の証人から各区間の操作列を構成して連結できる。\codefile{SecondMixQuestion.lean}{〔三回帰還の同値定理〕}
+
+\sectionline{2　最後の条件を満たす整数}
+\noindent\textbf{定理2（末尾指数の完全分類）}\quad 任意の整数 $n$ に対して
+\[
+ \boxed{\ M_b(x^n y,f)\quad\Longleftrightarrow\quad \exists\, k\in\mathbb Z_{\ge0},\quad n=2^k.\ }
+\]
+例えば $v=x^4 y$ は末尾の条件を通る。この $v$ で帰還を示すには、残る三条件を同時に満たす $u$ が要る。
+
+原始語とは自由基底の一員にできる語をいう。$b$ の $y$ 指数和は0、$f$ のそれは $-1$ なので、末尾の条件を満たす $v$ の $y$ 指数和は $\pm1$ である。ここで $v$ が原始語の場合には、必要なら反転して指数和ベクトルを $(n,1)$ にそろえる。$x^n y$ も $(x,x^n y)$ という自由基底の一員である。階数2では同じ指数和ベクトルをもつ原始語は共役なので、この向きの $v$ に定理2を適用できる。この帰結には \href{https://doi.org/10.1007/BF01457113}{Nielsen (1917)} の定理を用いた。文献 [2] の1927頁、定理1にこの形の記述がある。
+
+\newpage
+\sectionline{3　なぜ二の冪だけが残るのか}
+\proofstep{倍化する。} $b=1$ とした商では $y^{-4}xy^4=x^2$ なので、$y^{-4}$ による共役は $x^n y$ を $x^{2n}y$ に移す。また $h=x^2y^{-4}$ とおくと、自由群で $hfh^{-1}=b(xy)^{-1}$ である。したがって $n=1$ は条件を満たし、共役を繰り返してすべての正の二冪が得られる。
+
+\proofstep{奇素因数を除く。} 奇素数 $p$ ごとに $4p-3$ 点への置換作用を作る。台集合は $\mathbb F_p$ と、非零元のコピー三組からなる。$x$ は最初の層で $z\mapsto z+1$ と作用し、他の点を固定する。$y$ は $0$ を固定し、非零の $z$ を三つのコピーへ順に送り、最後に最初の層の $z/2$ に戻す。この作用で $y^{-4}xy^4=x^2$ が成り立つ。$p\mid n$ なら $x^n y$ の像は $y$ となり固定点をもつが、$xy$ は固定点をもたない。先ほどの等式を $b=1$ の商に移すと $f$ は $(xy)^{-1}$ と共役である。共役と反転は固定点の有無を保つので、この $n$ は末尾の条件を満たさない。$p=3$ とすれば $n=0$ も除かれる。
+
+\proofstep{符号を決める。} $\{0,\ldots,6\}$ 上で $x$ を $i\mapsto i+1\pmod 7$、$y$ を巡回置換 $(1\;5\;2\;3\;4\;6)$ とする。この作用でも $b$ は消える。$(x^{-1}y)^6$ は恒等置換で、$f^6$ は $0$ を動かすので $n=-1$ は除かれる。倍化の同値性により負の二冪もすべて除かれ、定理が従う。\codefile{TerminalPowers.lean}{〔Lean の定理 \texttt{terminal\_iff}〕}
+
+\sectionline{4　高さ44の72組への応用}
+$K=\nc{f}$ とおく。$F/[K,K]$ で $f$ と一致する自由簡約語 $w$ は、長さ32以下では全120語が $f$ と共役である。長さ33で一致する239語のうち72語が共役類から外れる。これらの $(w,b)$ は高さ $33+11=44$ であり、帰還には第二語への右乗算が少なくとも三回要る。\codefile{check_first_conjugacy.py}{〔出発語の列挙と検算〕}
+
+巡回簡約長 $\ell_c(z)$ は、$z$ の共役類で達成される最短の自由簡約長である。高さ44の72組のいずれについても、(1) の証人があれば
+\[
+                    \max\{\ell_c(u),\ell_c(v)\}\ \geq\ 17 .
+\]
+四条件は $u,v$ を個別に共役・反転しても保たれる。両者の $y$ 指数和を $+1$ にそろえると、第二条件から $x$ 指数和の差が $\pm1$ になる。そこで長さ16以下の巡回代表を一度ずつ数えた。例えば、$u$ を恒等置換に写す表現で $b$ と $v$ の巡回型が異なれば、第二条件は成立しない。$v$ を消す表現では同様に第三条件を検査できる。
+\begin{center}\small
+\begin{tabular}{lr}\toprule
+検査の段階 & 残った数 \\ \midrule
+$y$ 指数和が $+1$ の長さ16以下の巡回代表 & 395,731 語 \\
+両端の有限表現での検査を通る $u$ と $v$ & それぞれ 64 語、363 語 \\
+$x$ 指数和の差が $\pm1$ となる $(u,v)$ & 5,861 組 \\
+中央の二条件のどちらでも排除できなかった組 & 0 組 \\ \bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{検証範囲と未解決点}\quad
+Python で長さ33までの出発語と長さ16までの巡回代表を全列挙し、両端の有限表現での検査を通る語を64語・363語の表と照合した。表から得た5,861組の排除は、同梱の \texttt{ShortCentral.lean} で Lean のカーネルが検証する。この72組からの三回帰還の存在、長さ17での下界の達成、元の $S$ から $E_3$ への到達はいずれも未解決である。\codefile{IntermediateBounds.lean}{〔中間語の条件〕}\,\codefile{check_intermediates.py}{〔列挙と置換表現の検算〕}
+\sectionline{参考文献}
+{\small\referencefont\raggedright\noindent
+[1] A. Shehper et al., \href{https://arxiv.org/abs/2408.15332}{\textit{What makes math problems hard for reinforcement learning: a case study}},\linebreak arXiv:2408.15332v2 (2025).\par
+\noindent [2] M. Cordes et al., \href{https://doi.org/10.1093/imrn/rnv370}{\textit{Random Nilpotent Groups I}}, Int. Math. Res. Not. 2018 (7), 1921--1953, Theorem 1 (p. 1927).\par}
+\end{document}

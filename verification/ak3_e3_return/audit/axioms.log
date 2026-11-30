@@ -1,0 +1,40 @@
+AK3.E3ReturnQuestion.SecondMixQuestion.three_iff (w : Verify.AtomicSemantics.Word) (red : FreeGroup.IsReduced w) :
+  have b := FreeGroup.mk E3.2;
+  have f₀ := FreeGroup.mk f;
+  SecondMixQuestion.Exact 3 (w, E3.2) E3 ↔
+    ∃ u v,
+      MiddleQuotients.Modulo b (FreeGroup.mk w) u ∧
+        MiddleQuotients.Modulo u b v ∧ MiddleQuotients.Modulo v u b ∧ MiddleQuotients.Modulo b v f₀
+'AK3.E3ReturnQuestion.SecondMixQuestion.three_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+AK3.E3ReturnQuestion.TerminalPowers.terminal_iff (n : ℤ) :
+  MiddleQuotients.Modulo (SurvivingPivots.pivot 4) (Verify.x ^ n * Verify.y) Candidate.AK3AtomicInvariants.r3 ↔
+    ∃ k, n = 2 ^ k
+'AK3.E3ReturnQuestion.TerminalPowers.terminal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Verify.AtomicSemantics.eval_wordRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.E3ReturnQuestion.SecondMix.modulo_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+AK3.E3ReturnQuestion.ShortCentral.table_sizes :
+  ShortCentral.first.length = 64 ∧
+    ShortCentral.last.length = 363 ∧
+      (List.map (fun i => (ShortCentral.neighbors i).length) ShortCentral.first).sum = 5861
+'AK3.E3ReturnQuestion.ShortCentral.table_sizes' depends on axioms: [propext]
+AK3.E3ReturnQuestion.ShortCentral.excluded {i j : ℕ} (hi : i ∈ ShortCentral.first) (hj : j ∈ ShortCentral.last)
+  (w : Verify.F) :
+  ¬IntermediateBounds.Witness w (FreeGroup.mk (ShortCentral.word i)) (FreeGroup.mk (ShortCentral.word j))
+'AK3.E3ReturnQuestion.ShortCentral.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+AK3.E3ReturnQuestion.ShortCentral.length_bound_of_outer_cover {w : Verify.F}
+  (left :
+    ∀ (a : Verify.AtomicSemantics.Word),
+      List.length a ≤ 16 →
+        MiddleQuotients.Modulo (SurvivingPivots.pivot 4) w (FreeGroup.mk a) →
+          ShortCentral.Represented ShortCentral.first (FreeGroup.mk a))
+  (right :
+    ∀ (b : Verify.AtomicSemantics.Word),
+      List.length b ≤ 16 →
+        MiddleQuotients.Modulo (SurvivingPivots.pivot 4) (FreeGroup.mk b) Candidate.AK3AtomicInvariants.r3 →
+          ShortCentral.Represented ShortCentral.last (FreeGroup.mk b))
+  {u v : Verify.F} (h : IntermediateBounds.Witness w u v) (a b : Verify.AtomicSemantics.Word)
+  (hu : Candidate.AK3AtomicInvariants.SignedConj u (FreeGroup.mk a))
+  (hv : Candidate.AK3AtomicInvariants.SignedConj v (FreeGroup.mk b)) : 17 ≤ List.length a ∨ 17 ≤ List.length b
+'AK3.E3ReturnQuestion.ShortCentral.length_bound_of_outer_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

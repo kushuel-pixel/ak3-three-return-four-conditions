@@ -1,0 +1,1702 @@
+inside_changed_length,retained_length,cancelled_pairs_outward,new_total,changed_word,retained_word,moves_from_standard_to_inside
+1,1,0,3,x,y,
+1,2,0,5,x,yx,4
+1,2,1,3,x,Xy,1 4 1
+1,3,0,7,x,xyX,10
+1,3,1,5,x,Xyx,11
+1,4,0,9,x,yyxY,4 12
+1,4,1,7,x,Xyxx,4 11
+1,5,0,11,x,xxyXX,10 10
+1,5,1,9,x,XXyxx,11 11
+1,6,0,13,x,yyyxYY,4 12 12
+1,6,1,11,x,XXyxxx,4 11 11
+1,7,0,15,x,xxxyXXX,10 10 10
+1,7,1,13,x,XXXyxxx,11 11 11
+1,8,0,17,x,yyyyxYYY,4 12 12 12
+1,8,1,15,x,XXXyxxxx,4 11 11 11
+1,9,0,19,x,xxxxyXXXX,10 10 10 10
+1,9,1,17,x,XXXXyxxxx,11 11 11 11
+1,10,0,21,x,yyyyyxYYYY,4 12 12 12 12
+1,10,1,19,x,XXXXyxxxxx,4 11 11 11 11
+1,11,0,23,x,xxxxxyXXXXX,10 10 10 10 10
+1,11,1,21,x,XXXXXyxxxxx,11 11 11 11 11
+1,12,0,25,x,yyyyyyxYYYYY,4 12 12 12 12 12
+1,12,1,23,x,XXXXXyxxxxxx,4 11 11 11 11 11
+1,13,0,27,x,xxxxxxyXXXXXX,10 10 10 10 10 10
+1,13,1,25,x,XXXXXXyxxxxxx,11 11 11 11 11 11
+1,14,0,29,x,yyyyyyyxYYYYYY,4 12 12 12 12 12 12
+1,14,1,27,x,XXXXXXyxxxxxxx,4 11 11 11 11 11 11
+1,15,0,31,x,xxxxxxxyXXXXXXX,10 10 10 10 10 10 10
+1,15,1,29,x,XXXXXXXyxxxxxxx,11 11 11 11 11 11 11
+1,16,0,33,x,yyyyyyyyxYYYYYYY,4 12 12 12 12 12 12 12
+1,16,1,31,x,XXXXXXXyxxxxxxxx,4 11 11 11 11 11 11 11
+1,17,0,35,x,xxxxxxxxyXXXXXXXX,10 10 10 10 10 10 10 10
+1,17,1,33,x,XXXXXXXXyxxxxxxxx,11 11 11 11 11 11 11 11
+1,18,0,37,x,yyyyyyyyyxYYYYYYYY,4 12 12 12 12 12 12 12 12
+1,18,1,35,x,XXXXXXXXyxxxxxxxxx,4 11 11 11 11 11 11 11 11
+1,19,0,39,x,xxxxxxxxxyXXXXXXXXX,10 10 10 10 10 10 10 10 10
+1,19,1,37,x,XXXXXXXXXyxxxxxxxxx,11 11 11 11 11 11 11 11 11
+1,20,0,41,x,yyyyyyyyyyxYYYYYYYYY,4 12 12 12 12 12 12 12 12 12
+1,20,1,39,x,XXXXXXXXXyxxxxxxxxxx,4 11 11 11 11 11 11 11 11 11
+1,21,0,43,x,xxxxxxxxxxyXXXXXXXXXX,10 10 10 10 10 10 10 10 10 10
+1,21,1,41,x,XXXXXXXXXXyxxxxxxxxxx,11 11 11 11 11 11 11 11 11 11
+1,22,0,45,x,yyyyyyyyyyyxYYYYYYYYYY,4 12 12 12 12 12 12 12 12 12 12
+1,22,1,43,x,XXXXXXXXXXyxxxxxxxxxxx,4 11 11 11 11 11 11 11 11 11 11
+1,23,0,47,x,xxxxxxxxxxxyXXXXXXXXXXX,10 10 10 10 10 10 10 10 10 10 10
+1,23,1,45,x,XXXXXXXXXXXyxxxxxxxxxxx,11 11 11 11 11 11 11 11 11 11 11
+1,24,0,49,x,yyyyyyyyyyyyxYYYYYYYYYYY,4 12 12 12 12 12 12 12 12 12 12 12
+1,24,1,47,x,XXXXXXXXXXXyxxxxxxxxxxxx,4 11 11 11 11 11 11 11 11 11 11 11
+1,25,0,51,x,xxxxxxxxxxxxyXXXXXXXXXXXX,10 10 10 10 10 10 10 10 10 10 10 10
+1,25,1,49,x,XXXXXXXXXXXXyxxxxxxxxxxxx,11 11 11 11 11 11 11 11 11 11 11 11
+1,26,0,53,x,yyyyyyyyyyyyyxYYYYYYYYYYYY,4 12 12 12 12 12 12 12 12 12 12 12 12
+1,26,1,51,x,XXXXXXXXXXXXyxxxxxxxxxxxxx,4 11 11 11 11 11 11 11 11 11 11 11 11
+1,27,0,55,x,xxxxxxxxxxxxxyXXXXXXXXXXXXX,10 10 10 10 10 10 10 10 10 10 10 10 10
+1,27,1,53,x,XXXXXXXXXXXXXyxxxxxxxxxxxxx,11 11 11 11 11 11 11 11 11 11 11 11 11
+2,1,0,4,xy,y,2
+2,1,1,2,xy,Y,2 1
+2,3,0,8,xy,xyX,2 10
+2,3,1,6,yx,Xyx,0 3 0 11
+2,3,2,4,yx,XYx,11 2 1
+2,5,0,12,xy,xxyXX,2 10 10
+2,5,1,10,xy,YxyXy,2 10 13
+2,5,2,8,xy,YXyxy,2 11 13
+2,7,0,16,xy,xxxyXXX,2 10 10 10
+2,7,1,14,xy,YxxyXXy,2 10 10 13
+2,7,2,12,xy,YXXyxxy,2 11 11 13
+2,9,0,20,xy,xxxxyXXXX,2 10 10 10 10
+2,9,1,18,xy,YxxxyXXXy,2 10 10 10 13
+2,9,2,16,xy,YXXXyxxxy,2 11 11 11 13
+2,11,0,24,xy,xxxxxyXXXXX,2 10 10 10 10 10
+2,11,1,22,xy,YxxxxyXXXXy,2 10 10 10 10 13
+2,11,2,20,xy,YXXXXyxxxxy,2 11 11 11 11 13
+2,13,0,28,xy,xxxxxxyXXXXXX,2 10 10 10 10 10 10
+2,13,1,26,xy,YxxxxxyXXXXXy,2 10 10 10 10 10 13
+2,13,2,24,xy,YXXXXXyxxxxxy,2 11 11 11 11 11 13
+2,15,0,32,xy,xxxxxxxyXXXXXXX,2 10 10 10 10 10 10 10
+2,15,1,30,xy,YxxxxxxyXXXXXXy,2 10 10 10 10 10 10 13
+2,15,2,28,xy,YXXXXXXyxxxxxxy,2 11 11 11 11 11 11 13
+2,17,0,36,xy,xxxxxxxxyXXXXXXXX,2 10 10 10 10 10 10 10 10
+2,17,1,34,xy,YxxxxxxxyXXXXXXXy,2 10 10 10 10 10 10 10 13
+2,17,2,32,xy,YXXXXXXXyxxxxxxxy,2 11 11 11 11 11 11 11 13
+2,19,0,40,xy,xxxxxxxxxyXXXXXXXXX,2 10 10 10 10 10 10 10 10 10
+2,19,1,38,xy,YxxxxxxxxyXXXXXXXXy,2 10 10 10 10 10 10 10 10 13
+2,19,2,36,xy,YXXXXXXXXyxxxxxxxxy,2 11 11 11 11 11 11 11 11 13
+2,21,0,44,xy,xxxxxxxxxxyXXXXXXXXXX,2 10 10 10 10 10 10 10 10 10 10
+2,21,1,42,xy,YxxxxxxxxxyXXXXXXXXXy,2 10 10 10 10 10 10 10 10 10 13
+2,21,2,40,xy,YXXXXXXXXXyxxxxxxxxxy,2 11 11 11 11 11 11 11 11 11 13
+2,23,0,48,xy,xxxxxxxxxxxyXXXXXXXXXXX,2 10 10 10 10 10 10 10 10 10 10 10
+2,23,1,46,xy,YxxxxxxxxxxyXXXXXXXXXXy,2 10 10 10 10 10 10 10 10 10 10 13
+2,23,2,44,xy,YXXXXXXXXXXyxxxxxxxxxxy,2 11 11 11 11 11 11 11 11 11 11 13
+2,25,0,52,xy,xxxxxxxxxxxxyXXXXXXXXXXXX,2 10 10 10 10 10 10 10 10 10 10 10 10
+2,25,1,50,xy,YxxxxxxxxxxxyXXXXXXXXXXXy,2 10 10 10 10 10 10 10 10 10 10 10 13
+2,25,2,48,xy,YXXXXXXXXXXXyxxxxxxxxxxxy,2 11 11 11 11 11 11 11 11 11 11 11 13
+3,1,0,5,xyy,y,2 2
+3,1,1,3,xyy,Y,2 2 1
+3,2,0,7,Yxy,yx,4 9
+3,2,1,5,yxY,yx,4 8
+3,2,2,3,xyx,XY,4 2 1
+3,3,0,9,xyy,xyX,2 2 10
+3,3,1,7,yyx,Xyx,0 3 3 0 11
+3,3,2,5,yyx,XYx,0 3 0 11 2 1
+3,4,0,11,yxY,Xyxx,4 8 11
+3,4,1,9,yxY,yyxY,4 8 12
+3,4,2,7,yxY,yXXX,5 5 5 8
+3,4,3,5,yxx,XXYx,4 11 2 1
+3,5,0,13,xyy,xxyXX,2 2 10 10
+3,5,1,11,xyy,YxyXy,2 2 10 13
+3,5,2,9,yxy,YXyxy,0 3 0 2 11 13
+3,5,3,7,yxy,YXYxy,2 11 13 2 1
+3,6,0,15,yxY,XXyxxx,4 8 11 11
+3,6,1,13,yxY,yyyxYY,4 8 12 12
+3,6,2,11,yxY,yXyxxY,4 8 11 12
+3,6,3,9,Yxy,YXyxxy,4 9 11 13
+3,7,0,17,xyy,xxxyXXX,2 2 10 10 10
+3,7,1,15,xyy,YxxyXXy,2 2 10 10 13
+3,7,2,13,xyy,YYxyXyy,2 2 10 13 13
+3,7,3,11,xyy,YYXyxyy,2 2 11 13 13
+3,8,0,19,yxY,XXXyxxxx,4 8 11 11 11
+3,8,1,17,yxY,yyyyxYYY,4 8 12 12 12
+3,8,2,15,yxY,yXXyxxxY,4 8 11 11 12
+3,8,3,13,Yxy,YXyyxYxy,4 9 12 11 13
+3,9,0,21,xyy,xxxxyXXXX,2 2 10 10 10 10
+3,9,1,19,xyy,YxxxyXXXy,2 2 10 10 10 13
+3,9,2,17,xyy,YYxxyXXyy,2 2 10 10 13 13
+3,9,3,15,xyy,YYXXyxxyy,2 2 11 11 13 13
+3,10,0,23,yxY,XXXXyxxxxx,4 8 11 11 11 11
+3,10,1,21,yxY,yyyyyxYYYY,4 8 12 12 12 12
+3,10,2,19,yxY,yXXXyxxxxY,4 8 11 11 11 12
+3,10,3,17,yxY,yXYXyxxyxY,4 8 11 13 11 12
+3,11,0,25,xyy,xxxxxyXXXXX,2 2 10 10 10 10 10
+3,11,1,23,xyy,YxxxxyXXXXy,2 2 10 10 10 10 13
+3,11,2,21,xyy,YYxxxyXXXyy,2 2 10 10 10 13 13
+3,11,3,19,xyy,YYXXXyxxxyy,2 2 11 11 11 13 13
+3,12,0,27,yxY,XXXXXyxxxxxx,4 8 11 11 11 11 11
+3,12,1,25,yxY,yyyyyyxYYYYY,4 8 12 12 12 12 12
+3,12,2,23,yxY,yXXXXyxxxxxY,4 8 11 11 11 11 12
+3,12,3,21,yxY,yXYXXyxxxyxY,4 8 11 11 13 11 12
+3,13,0,29,xyy,xxxxxxyXXXXXX,2 2 10 10 10 10 10 10
+3,13,1,27,xyy,YxxxxxyXXXXXy,2 2 10 10 10 10 10 13
+3,13,2,25,xyy,YYxxxxyXXXXyy,2 2 10 10 10 10 13 13
+3,13,3,23,xyy,YYXXXXyxxxxyy,2 2 11 11 11 11 13 13
+3,14,0,31,yxY,XXXXXXyxxxxxxx,4 8 11 11 11 11 11 11
+3,14,1,29,yxY,yyyyyyyxYYYYYY,4 8 12 12 12 12 12 12
+3,14,2,27,yxY,yXXXXXyxxxxxxY,4 8 11 11 11 11 11 12
+3,14,3,25,yxY,yXYXXXyxxxxyxY,4 8 11 11 11 13 11 12
+3,15,0,33,xyy,xxxxxxxyXXXXXXX,2 2 10 10 10 10 10 10 10
+3,15,1,31,xyy,YxxxxxxyXXXXXXy,2 2 10 10 10 10 10 10 13
+3,15,2,29,xyy,YYxxxxxyXXXXXyy,2 2 10 10 10 10 10 13 13
+3,15,3,27,xyy,YYXXXXXyxxxxxyy,2 2 11 11 11 11 11 13 13
+3,16,0,35,yxY,XXXXXXXyxxxxxxxx,4 8 11 11 11 11 11 11 11
+3,16,1,33,yxY,yyyyyyyyxYYYYYYY,4 8 12 12 12 12 12 12 12
+3,16,2,31,yxY,yXXXXXXyxxxxxxxY,4 8 11 11 11 11 11 11 12
+3,16,3,29,yxY,yXYXXXXyxxxxxyxY,4 8 11 11 11 11 13 11 12
+3,17,0,37,xyy,xxxxxxxxyXXXXXXXX,2 2 10 10 10 10 10 10 10 10
+3,17,1,35,xyy,YxxxxxxxyXXXXXXXy,2 2 10 10 10 10 10 10 10 13
+3,17,2,33,xyy,YYxxxxxxyXXXXXXyy,2 2 10 10 10 10 10 10 13 13
+3,17,3,31,xyy,YYXXXXXXyxxxxxxyy,2 2 11 11 11 11 11 11 13 13
+3,18,0,39,yxY,XXXXXXXXyxxxxxxxxx,4 8 11 11 11 11 11 11 11 11
+3,18,1,37,yxY,yyyyyyyyyxYYYYYYYY,4 8 12 12 12 12 12 12 12 12
+3,18,2,35,yxY,yXXXXXXXyxxxxxxxxY,4 8 11 11 11 11 11 11 11 12
+3,18,3,33,yxY,yXYXXXXXyxxxxxxyxY,4 8 11 11 11 11 11 13 11 12
+3,19,0,41,xyy,xxxxxxxxxyXXXXXXXXX,2 2 10 10 10 10 10 10 10 10 10
+3,19,1,39,xyy,YxxxxxxxxyXXXXXXXXy,2 2 10 10 10 10 10 10 10 10 13
+3,19,2,37,xyy,YYxxxxxxxyXXXXXXXyy,2 2 10 10 10 10 10 10 10 13 13
+3,19,3,35,xyy,YYXXXXXXXyxxxxxxxyy,2 2 11 11 11 11 11 11 11 13 13
+3,20,0,43,yxY,XXXXXXXXXyxxxxxxxxxx,4 8 11 11 11 11 11 11 11 11 11
+3,20,1,41,yxY,yyyyyyyyyyxYYYYYYYYY,4 8 12 12 12 12 12 12 12 12 12
+3,20,2,39,yxY,yXXXXXXXXyxxxxxxxxxY,4 8 11 11 11 11 11 11 11 11 12
+3,20,3,37,yxY,yXYXXXXXXyxxxxxxxyxY,4 8 11 11 11 11 11 11 13 11 12
+3,21,0,45,xyy,xxxxxxxxxxyXXXXXXXXXX,2 2 10 10 10 10 10 10 10 10 10 10
+3,21,1,43,xyy,YxxxxxxxxxyXXXXXXXXXy,2 2 10 10 10 10 10 10 10 10 10 13
+3,21,2,41,xyy,YYxxxxxxxxyXXXXXXXXyy,2 2 10 10 10 10 10 10 10 10 13 13
+3,21,3,39,xyy,YYXXXXXXXXyxxxxxxxxyy,2 2 11 11 11 11 11 11 11 11 13 13
+3,22,0,47,yxY,XXXXXXXXXXyxxxxxxxxxxx,4 8 11 11 11 11 11 11 11 11 11 11
+3,22,1,45,yxY,yyyyyyyyyyyxYYYYYYYYYY,4 8 12 12 12 12 12 12 12 12 12 12
+3,22,2,43,yxY,yXXXXXXXXXyxxxxxxxxxxY,4 8 11 11 11 11 11 11 11 11 11 12
+3,22,3,41,yxY,yXYXXXXXXXyxxxxxxxxyxY,4 8 11 11 11 11 11 11 11 13 11 12
+3,23,0,49,xyy,xxxxxxxxxxxyXXXXXXXXXXX,2 2 10 10 10 10 10 10 10 10 10 10 10
+3,23,1,47,xyy,YxxxxxxxxxxyXXXXXXXXXXy,2 2 10 10 10 10 10 10 10 10 10 10 13
+3,23,2,45,xyy,YYxxxxxxxxxyXXXXXXXXXyy,2 2 10 10 10 10 10 10 10 10 10 13 13
+3,23,3,43,xyy,YYXXXXXXXXXyxxxxxxxxxyy,2 2 11 11 11 11 11 11 11 11 11 13 13
+3,24,0,51,yxY,XXXXXXXXXXXyxxxxxxxxxxxx,4 8 11 11 11 11 11 11 11 11 11 11 11
+3,24,1,49,yxY,yyyyyyyyyyyyxYYYYYYYYYYY,4 8 12 12 12 12 12 12 12 12 12 12 12
+3,24,2,47,yxY,yXXXXXXXXXXyxxxxxxxxxxxY,4 8 11 11 11 11 11 11 11 11 11 11 12
+3,24,3,45,yxY,yXYXXXXXXXXyxxxxxxxxxyxY,4 8 11 11 11 11 11 11 11 11 13 11 12
+3,25,0,53,xyy,xxxxxxxxxxxxyXXXXXXXXXXXX,2 2 10 10 10 10 10 10 10 10 10 10 10 10
+3,25,1,51,xyy,YxxxxxxxxxxxyXXXXXXXXXXXy,2 2 10 10 10 10 10 10 10 10 10 10 10 13
+3,25,2,49,xyy,YYxxxxxxxxxxyXXXXXXXXXXyy,2 2 10 10 10 10 10 10 10 10 10 10 13 13
+3,25,3,47,xyy,YYXXXXXXXXXXyxxxxxxxxxxyy,2 2 11 11 11 11 11 11 11 11 11 11 13 13
+4,1,0,6,xyyy,y,2 2 2
+4,1,1,4,xyyy,Y,2 2 2 1
+4,3,0,10,xyyy,xyX,2 2 2 10
+4,3,1,8,yyyx,Xyx,0 3 3 3 0 11
+4,3,2,6,yyyx,XYx,0 3 3 0 11 2 1
+4,3,3,4,xxyX,xYX,10 2 1
+4,5,0,14,xyyy,xxyXX,2 2 2 10 10
+4,5,1,12,xyyy,YxyXy,2 2 2 10 13
+4,5,2,10,yyxy,YXyxy,0 3 3 0 2 11 13
+4,5,3,8,yyxy,YXYxy,0 3 0 2 11 13 2 1
+4,5,4,6,Xyxx,XXYxx,11 11 2 1
+4,7,0,18,xyyy,xxxyXXX,2 2 2 10 10 10
+4,7,1,16,xyyy,YxxyXXy,2 2 2 10 10 13
+4,7,2,14,xyyy,YYxyXyy,2 2 2 10 13 13
+4,7,3,12,yxyy,YYXyxyy,0 3 0 2 2 11 13 13
+4,7,4,10,yxyy,YYXYxyy,2 2 11 13 13 2 1
+4,9,0,22,xyyy,xxxxyXXXX,2 2 2 10 10 10 10
+4,9,1,20,xyyy,YxxxyXXXy,2 2 2 10 10 10 13
+4,9,2,18,xyyy,YYxxyXXyy,2 2 2 10 10 13 13
+4,9,3,16,xyyy,YYYxyXyyy,2 2 2 10 13 13 13
+4,9,4,14,xyyy,YYYXyxyyy,2 2 2 11 13 13 13
+4,11,0,26,xyyy,xxxxxyXXXXX,2 2 2 10 10 10 10 10
+4,11,1,24,xyyy,YxxxxyXXXXy,2 2 2 10 10 10 10 13
+4,11,2,22,xyyy,YYxxxyXXXyy,2 2 2 10 10 10 13 13
+4,11,3,20,xyyy,YYYxxyXXyyy,2 2 2 10 10 13 13 13
+4,11,4,18,xyyy,YYYXXyxxyyy,2 2 2 11 11 13 13 13
+4,13,0,30,xyyy,xxxxxxyXXXXXX,2 2 2 10 10 10 10 10 10
+4,13,1,28,xyyy,YxxxxxyXXXXXy,2 2 2 10 10 10 10 10 13
+4,13,2,26,xyyy,YYxxxxyXXXXyy,2 2 2 10 10 10 10 13 13
+4,13,3,24,xyyy,YYYxxxyXXXyyy,2 2 2 10 10 10 13 13 13
+4,13,4,22,xyyy,YYYXXXyxxxyyy,2 2 2 11 11 11 13 13 13
+4,15,0,34,xyyy,xxxxxxxyXXXXXXX,2 2 2 10 10 10 10 10 10 10
+4,15,1,32,xyyy,YxxxxxxyXXXXXXy,2 2 2 10 10 10 10 10 10 13
+4,15,2,30,xyyy,YYxxxxxyXXXXXyy,2 2 2 10 10 10 10 10 13 13
+4,15,3,28,xyyy,YYYxxxxyXXXXyyy,2 2 2 10 10 10 10 13 13 13
+4,15,4,26,xyyy,YYYXXXXyxxxxyyy,2 2 2 11 11 11 11 13 13 13
+4,17,0,38,xyyy,xxxxxxxxyXXXXXXXX,2 2 2 10 10 10 10 10 10 10 10
+4,17,1,36,xyyy,YxxxxxxxyXXXXXXXy,2 2 2 10 10 10 10 10 10 10 13
+4,17,2,34,xyyy,YYxxxxxxyXXXXXXyy,2 2 2 10 10 10 10 10 10 13 13
+4,17,3,32,xyyy,YYYxxxxxyXXXXXyyy,2 2 2 10 10 10 10 10 13 13 13
+4,17,4,30,xyyy,YYYXXXXXyxxxxxyyy,2 2 2 11 11 11 11 11 13 13 13
+4,19,0,42,xyyy,xxxxxxxxxyXXXXXXXXX,2 2 2 10 10 10 10 10 10 10 10 10
+4,19,1,40,xyyy,YxxxxxxxxyXXXXXXXXy,2 2 2 10 10 10 10 10 10 10 10 13
+4,19,2,38,xyyy,YYxxxxxxxyXXXXXXXyy,2 2 2 10 10 10 10 10 10 10 13 13
+4,19,3,36,xyyy,YYYxxxxxxyXXXXXXyyy,2 2 2 10 10 10 10 10 10 13 13 13
+4,19,4,34,xyyy,YYYXXXXXXyxxxxxxyyy,2 2 2 11 11 11 11 11 11 13 13 13
+4,21,0,46,xyyy,xxxxxxxxxxyXXXXXXXXXX,2 2 2 10 10 10 10 10 10 10 10 10 10
+4,21,1,44,xyyy,YxxxxxxxxxyXXXXXXXXXy,2 2 2 10 10 10 10 10 10 10 10 10 13
+4,21,2,42,xyyy,YYxxxxxxxxyXXXXXXXXyy,2 2 2 10 10 10 10 10 10 10 10 13 13
+4,21,3,40,xyyy,YYYxxxxxxxyXXXXXXXyyy,2 2 2 10 10 10 10 10 10 10 13 13 13
+4,21,4,38,xyyy,YYYXXXXXXXyxxxxxxxyyy,2 2 2 11 11 11 11 11 11 11 13 13 13
+4,23,0,50,xyyy,xxxxxxxxxxxyXXXXXXXXXXX,2 2 2 10 10 10 10 10 10 10 10 10 10 10
+4,23,1,48,xyyy,YxxxxxxxxxxyXXXXXXXXXXy,2 2 2 10 10 10 10 10 10 10 10 10 10 13
+4,23,2,46,xyyy,YYxxxxxxxxxyXXXXXXXXXyy,2 2 2 10 10 10 10 10 10 10 10 10 13 13
+4,23,3,44,xyyy,YYYxxxxxxxxyXXXXXXXXyyy,2 2 2 10 10 10 10 10 10 10 10 13 13 13
+4,23,4,42,xyyy,YYYXXXXXXXXyxxxxxxxxyyy,2 2 2 11 11 11 11 11 11 11 11 13 13 13
+5,1,0,7,xyyyy,y,2 2 2 2
+5,1,1,5,xyyyy,Y,2 2 2 2 1
+5,2,0,9,YYxyy,yx,4 9 9
+5,2,1,7,yyxYY,yx,4 8 8
+5,2,2,5,Yxyyx,XY,4 9 2 1
+5,3,0,11,xyyyy,xyX,2 2 2 2 10
+5,3,1,9,yyyyx,Xyx,0 3 3 3 3 0 11
+5,3,2,7,yyyyx,XYx,0 3 3 3 0 11 2 1
+5,3,3,5,xyxyX,xYX,2 10 2 1
+5,4,0,13,yyxYY,Xyxx,4 8 8 11
+5,4,1,11,YYxyy,Yxyy,1 5 1 9 9 13
+5,4,2,9,yyxYY,yyxY,4 8 8 12
+5,4,3,7,yxyxY,yXYY,4 8 12 2 1
+5,4,4,5,xyyxY,yXYY,4 12 2 1
+5,5,0,15,xyyyy,xxyXX,2 2 2 2 10 10
+5,5,1,13,xyyyy,YxyXy,2 2 2 2 10 13
+5,5,2,11,yyyxy,YXyxy,0 3 3 3 0 2 11 13
+5,5,3,9,yyyxy,YXYxy,0 3 3 0 2 11 13 2 1
+5,5,4,7,xxyXy,YxYXy,2 10 13 2 1
+5,6,0,17,yyxYY,XXyxxx,4 8 8 11 11
+5,6,1,15,yyxYY,yXyxxY,4 8 8 11 12
+5,6,2,13,yyxYY,yyyxYY,4 8 8 12 12
+5,6,3,11,yyxYY,yyXXXY,5 5 5 8 8 12
+5,6,4,9,yyxxY,yXXYxY,4 8 11 12 2 1
+5,6,5,7,Xyxxx,XXXYxx,4 11 11 2 1
+5,7,0,19,xyyyy,xxxyXXX,2 2 2 2 10 10 10
+5,7,1,17,xyyyy,YxxyXXy,2 2 2 2 10 10 13
+5,7,2,15,xyyyy,YYxyXyy,2 2 2 2 10 13 13
+5,7,3,13,yyxyy,YYXyxyy,0 3 3 0 2 2 11 13 13
+5,7,4,11,yyxyy,YYXYxyy,0 3 0 2 2 11 13 13 2 1
+5,7,5,9,Xyxxy,YXXYxxy,2 11 11 13 2 1
+5,8,0,21,yyxYY,XXXyxxxx,4 8 8 11 11 11
+5,8,1,19,yyxYY,yXXyxxxY,4 8 8 11 11 12
+5,8,2,17,yyxYY,yyyyxYYY,4 8 8 12 12 12
+5,8,3,15,yyxYY,yyXyxxYY,4 8 8 11 12 12
+5,8,4,13,YYxyy,YYXyxxyy,4 9 9 11 13 13
+5,8,5,11,yxYxy,YXyXYYxy,4 9 12 11 13 2 1
+5,9,0,23,xyyyy,xxxxyXXXX,2 2 2 2 10 10 10 10
+5,9,1,21,xyyyy,YxxxyXXXy,2 2 2 2 10 10 10 13
+5,9,2,19,xyyyy,YYxxyXXyy,2 2 2 2 10 10 13 13
+5,9,3,17,xyyyy,YYYxyXyyy,2 2 2 2 10 13 13 13
+5,9,4,15,yxyyy,YYYXyxyyy,0 3 0 2 2 2 11 13 13 13
+5,9,5,13,yxyyy,YYYXYxyyy,2 2 2 11 13 13 13 2 1
+5,10,0,25,yyxYY,XXXXyxxxxx,4 8 8 11 11 11 11
+5,10,1,23,yyxYY,yXXXyxxxxY,4 8 8 11 11 11 12
+5,10,2,21,yyxYY,yyyyyxYYYY,4 8 8 12 12 12 12
+5,10,3,19,yyxYY,yyXXyxxxYY,4 8 8 11 11 12 12
+5,10,4,17,yyxYY,yyXYxyyxYY,1 5 1 8 8 13 11 12 12
+5,10,5,15,YYxyy,YYXyyxYxyy,4 9 9 12 11 13 13
+5,11,0,27,xyyyy,xxxxxyXXXXX,2 2 2 2 10 10 10 10 10
+5,11,1,25,xyyyy,YxxxxyXXXXy,2 2 2 2 10 10 10 10 13
+5,11,2,23,xyyyy,YYxxxyXXXyy,2 2 2 2 10 10 10 13 13
+5,11,3,21,xyyyy,YYYxxyXXyyy,2 2 2 2 10 10 13 13 13
+5,11,4,19,xyyyy,YYYYxyXyyyy,2 2 2 2 10 13 13 13 13
+5,11,5,17,xyyyy,YYYYXyxyyyy,2 2 2 2 11 13 13 13 13
+5,12,0,29,yyxYY,XXXXXyxxxxxx,4 8 8 11 11 11 11 11
+5,12,1,27,yyxYY,yXXXXyxxxxxY,4 8 8 11 11 11 11 12
+5,12,2,25,yyxYY,yyyyyyxYYYYY,4 8 8 12 12 12 12 12
+5,12,3,23,yyxYY,yyXXXyxxxxYY,4 8 8 11 11 11 12 12
+5,12,4,21,yyxYY,yyXYXyxxyxYY,4 8 8 11 13 11 12 12
+5,12,5,19,YYxyy,YYXyyyxYYxyy,4 9 9 12 12 11 13 13
+5,13,0,31,xyyyy,xxxxxxyXXXXXX,2 2 2 2 10 10 10 10 10 10
+5,13,1,29,xyyyy,YxxxxxyXXXXXy,2 2 2 2 10 10 10 10 10 13
+5,13,2,27,xyyyy,YYxxxxyXXXXyy,2 2 2 2 10 10 10 10 13 13
+5,13,3,25,xyyyy,YYYxxxyXXXyyy,2 2 2 2 10 10 10 13 13 13
+5,13,4,23,xyyyy,YYYYxxyXXyyyy,2 2 2 2 10 10 13 13 13 13
+5,13,5,21,xyyyy,YYYYXXyxxyyyy,2 2 2 2 11 11 13 13 13 13
+5,14,0,33,yyxYY,XXXXXXyxxxxxxx,4 8 8 11 11 11 11 11 11
+5,14,1,31,yyxYY,yXXXXXyxxxxxxY,4 8 8 11 11 11 11 11 12
+5,14,2,29,yyxYY,yyyyyyyxYYYYYY,4 8 8 12 12 12 12 12 12
+5,14,3,27,yyxYY,yyXXXXyxxxxxYY,4 8 8 11 11 11 11 12 12
+5,14,4,25,yyxYY,yyXYXXyxxxyxYY,4 8 8 11 11 13 11 12 12
+5,14,5,23,yyxYY,yyXYYXyxxyyxYY,4 8 8 11 13 13 11 12 12
+5,15,0,35,xyyyy,xxxxxxxyXXXXXXX,2 2 2 2 10 10 10 10 10 10 10
+5,15,1,33,xyyyy,YxxxxxxyXXXXXXy,2 2 2 2 10 10 10 10 10 10 13
+5,15,2,31,xyyyy,YYxxxxxyXXXXXyy,2 2 2 2 10 10 10 10 10 13 13
+5,15,3,29,xyyyy,YYYxxxxyXXXXyyy,2 2 2 2 10 10 10 10 13 13 13
+5,15,4,27,xyyyy,YYYYxxxyXXXyyyy,2 2 2 2 10 10 10 13 13 13 13
+5,15,5,25,xyyyy,YYYYXXXyxxxyyyy,2 2 2 2 11 11 11 13 13 13 13
+5,16,0,37,yyxYY,XXXXXXXyxxxxxxxx,4 8 8 11 11 11 11 11 11 11
+5,16,1,35,yyxYY,yXXXXXXyxxxxxxxY,4 8 8 11 11 11 11 11 11 12
+5,16,2,33,yyxYY,yyyyyyyyxYYYYYYY,4 8 8 12 12 12 12 12 12 12
+5,16,3,31,yyxYY,yyXXXXXyxxxxxxYY,4 8 8 11 11 11 11 11 12 12
+5,16,4,29,yyxYY,yyXYXXXyxxxxyxYY,4 8 8 11 11 11 13 11 12 12
+5,16,5,27,yyxYY,yyXYYXXyxxxyyxYY,4 8 8 11 11 13 13 11 12 12
+5,17,0,39,xyyyy,xxxxxxxxyXXXXXXXX,2 2 2 2 10 10 10 10 10 10 10 10
+5,17,1,37,xyyyy,YxxxxxxxyXXXXXXXy,2 2 2 2 10 10 10 10 10 10 10 13
+5,17,2,35,xyyyy,YYxxxxxxyXXXXXXyy,2 2 2 2 10 10 10 10 10 10 13 13
+5,17,3,33,xyyyy,YYYxxxxxyXXXXXyyy,2 2 2 2 10 10 10 10 10 13 13 13
+5,17,4,31,xyyyy,YYYYxxxxyXXXXyyyy,2 2 2 2 10 10 10 10 13 13 13 13
+5,17,5,29,xyyyy,YYYYXXXXyxxxxyyyy,2 2 2 2 11 11 11 11 13 13 13 13
+5,18,0,41,yyxYY,XXXXXXXXyxxxxxxxxx,4 8 8 11 11 11 11 11 11 11 11
+5,18,1,39,yyxYY,yXXXXXXXyxxxxxxxxY,4 8 8 11 11 11 11 11 11 11 12
+5,18,2,37,yyxYY,yyyyyyyyyxYYYYYYYY,4 8 8 12 12 12 12 12 12 12 12
+5,18,3,35,yyxYY,yyXXXXXXyxxxxxxxYY,4 8 8 11 11 11 11 11 11 12 12
+5,18,4,33,yyxYY,yyXYXXXXyxxxxxyxYY,4 8 8 11 11 11 11 13 11 12 12
+5,18,5,31,yyxYY,yyXYYXXXyxxxxyyxYY,4 8 8 11 11 11 13 13 11 12 12
+5,19,0,43,xyyyy,xxxxxxxxxyXXXXXXXXX,2 2 2 2 10 10 10 10 10 10 10 10 10
+5,19,1,41,xyyyy,YxxxxxxxxyXXXXXXXXy,2 2 2 2 10 10 10 10 10 10 10 10 13
+5,19,2,39,xyyyy,YYxxxxxxxyXXXXXXXyy,2 2 2 2 10 10 10 10 10 10 10 13 13
+5,19,3,37,xyyyy,YYYxxxxxxyXXXXXXyyy,2 2 2 2 10 10 10 10 10 10 13 13 13
+5,19,4,35,xyyyy,YYYYxxxxxyXXXXXyyyy,2 2 2 2 10 10 10 10 10 13 13 13 13
+5,19,5,33,xyyyy,YYYYXXXXXyxxxxxyyyy,2 2 2 2 11 11 11 11 11 13 13 13 13
+5,20,0,45,yyxYY,XXXXXXXXXyxxxxxxxxxx,4 8 8 11 11 11 11 11 11 11 11 11
+5,20,1,43,yyxYY,yXXXXXXXXyxxxxxxxxxY,4 8 8 11 11 11 11 11 11 11 11 12
+5,20,2,41,yyxYY,yyyyyyyyyyxYYYYYYYYY,4 8 8 12 12 12 12 12 12 12 12 12
+5,20,3,39,yyxYY,yyXXXXXXXyxxxxxxxxYY,4 8 8 11 11 11 11 11 11 11 12 12
+5,20,4,37,yyxYY,yyXYXXXXXyxxxxxxyxYY,4 8 8 11 11 11 11 11 13 11 12 12
+5,20,5,35,yyxYY,yyXYYXXXXyxxxxxyyxYY,4 8 8 11 11 11 11 13 13 11 12 12
+5,21,0,47,xyyyy,xxxxxxxxxxyXXXXXXXXXX,2 2 2 2 10 10 10 10 10 10 10 10 10 10
+5,21,1,45,xyyyy,YxxxxxxxxxyXXXXXXXXXy,2 2 2 2 10 10 10 10 10 10 10 10 10 13
+5,21,2,43,xyyyy,YYxxxxxxxxyXXXXXXXXyy,2 2 2 2 10 10 10 10 10 10 10 10 13 13
+5,21,3,41,xyyyy,YYYxxxxxxxyXXXXXXXyyy,2 2 2 2 10 10 10 10 10 10 10 13 13 13
+5,21,4,39,xyyyy,YYYYxxxxxxyXXXXXXyyyy,2 2 2 2 10 10 10 10 10 10 13 13 13 13
+5,21,5,37,xyyyy,YYYYXXXXXXyxxxxxxyyyy,2 2 2 2 11 11 11 11 11 11 13 13 13 13
+5,22,0,49,yyxYY,XXXXXXXXXXyxxxxxxxxxxx,4 8 8 11 11 11 11 11 11 11 11 11 11
+5,22,1,47,yyxYY,yXXXXXXXXXyxxxxxxxxxxY,4 8 8 11 11 11 11 11 11 11 11 11 12
+5,22,2,45,yyxYY,yyyyyyyyyyyxYYYYYYYYYY,4 8 8 12 12 12 12 12 12 12 12 12 12
+5,22,3,43,yyxYY,yyXXXXXXXXyxxxxxxxxxYY,4 8 8 11 11 11 11 11 11 11 11 12 12
+5,22,4,41,yyxYY,yyXYXXXXXXyxxxxxxxyxYY,4 8 8 11 11 11 11 11 11 13 11 12 12
+5,22,5,39,yyxYY,yyXYYXXXXXyxxxxxxyyxYY,4 8 8 11 11 11 11 11 13 13 11 12 12
+5,23,0,51,xyyyy,xxxxxxxxxxxyXXXXXXXXXXX,2 2 2 2 10 10 10 10 10 10 10 10 10 10 10
+5,23,1,49,xyyyy,YxxxxxxxxxxyXXXXXXXXXXy,2 2 2 2 10 10 10 10 10 10 10 10 10 10 13
+5,23,2,47,xyyyy,YYxxxxxxxxxyXXXXXXXXXyy,2 2 2 2 10 10 10 10 10 10 10 10 10 13 13
+5,23,3,45,xyyyy,YYYxxxxxxxxyXXXXXXXXyyy,2 2 2 2 10 10 10 10 10 10 10 10 13 13 13
+5,23,4,43,xyyyy,YYYYxxxxxxxyXXXXXXXyyyy,2 2 2 2 10 10 10 10 10 10 10 13 13 13 13
+5,23,5,41,xyyyy,YYYYXXXXXXXyxxxxxxxyyyy,2 2 2 2 11 11 11 11 11 11 11 13 13 13 13
+6,1,0,8,xyyyyy,y,2 2 2 2 2
+6,1,1,6,xyyyyy,Y,2 2 2 2 2 1
+6,3,0,12,xyyyyy,xyX,2 2 2 2 2 10
+6,3,1,10,yyyyyx,Xyx,0 3 3 3 3 3 0 11
+6,3,2,8,yyyyyx,XYx,0 3 3 3 3 0 11 2 1
+6,3,3,6,xyyxyX,xYX,2 2 10 2 1
+6,5,0,16,xyyyyy,xxyXX,2 2 2 2 2 10 10
+6,5,1,14,xyyyyy,YxyXy,2 2 2 2 2 10 13
+6,5,2,12,yyyyxy,YXyxy,0 3 3 3 3 0 2 11 13
+6,5,3,10,yyyyxy,YXYxy,0 3 3 3 0 2 11 13 2 1
+6,5,4,8,xyxyXy,YxYXy,2 2 10 13 2 1
+6,5,5,6,xxxyXX,xxYXX,10 10 2 1
+6,7,0,20,xyyyyy,xxxyXXX,2 2 2 2 2 10 10 10
+6,7,1,18,xyyyyy,YxxyXXy,2 2 2 2 2 10 10 13
+6,7,2,16,xyyyyy,YYxyXyy,2 2 2 2 2 10 13 13
+6,7,3,14,yyyxyy,YYXyxyy,0 3 3 3 0 2 2 11 13 13
+6,7,4,12,yyyxyy,YYXYxyy,0 3 3 0 2 2 11 13 13 2 1
+6,7,5,10,xxyXyy,YYxYXyy,2 2 10 13 13 2 1
+6,7,6,8,XXyxxx,XXXYxxx,11 11 11 2 1
+6,9,0,24,xyyyyy,xxxxyXXXX,2 2 2 2 2 10 10 10 10
+6,9,1,22,xyyyyy,YxxxyXXXy,2 2 2 2 2 10 10 10 13
+6,9,2,20,xyyyyy,YYxxyXXyy,2 2 2 2 2 10 10 13 13
+6,9,3,18,xyyyyy,YYYxyXyyy,2 2 2 2 2 10 13 13 13
+6,9,4,16,yyxyyy,YYYXyxyyy,0 3 3 0 2 2 2 11 13 13 13
+6,9,5,14,yyxyyy,YYYXYxyyy,0 3 0 2 2 2 11 13 13 13 2 1
+6,9,6,12,Xyxxyy,YYXXYxxyy,2 2 11 11 13 13 2 1
+6,11,0,28,xyyyyy,xxxxxyXXXXX,2 2 2 2 2 10 10 10 10 10
+6,11,1,26,xyyyyy,YxxxxyXXXXy,2 2 2 2 2 10 10 10 10 13
+6,11,2,24,xyyyyy,YYxxxyXXXyy,2 2 2 2 2 10 10 10 13 13
+6,11,3,22,xyyyyy,YYYxxyXXyyy,2 2 2 2 2 10 10 13 13 13
+6,11,4,20,xyyyyy,YYYYxyXyyyy,2 2 2 2 2 10 13 13 13 13
+6,11,5,18,yxyyyy,YYYYXyxyyyy,0 3 0 2 2 2 2 11 13 13 13 13
+6,11,6,16,yxyyyy,YYYYXYxyyyy,2 2 2 2 11 13 13 13 13 2 1
+6,13,0,32,xyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 10 10 10 10 10 10
+6,13,1,30,xyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 10 10 10 10 10 13
+6,13,2,28,xyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 10 10 10 10 13 13
+6,13,3,26,xyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 10 10 10 13 13 13
+6,13,4,24,xyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 10 10 13 13 13 13
+6,13,5,22,xyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 10 13 13 13 13 13
+6,13,6,20,xyyyyy,YYYYYXyxyyyyy,2 2 2 2 2 11 13 13 13 13 13
+6,15,0,36,xyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 10 10 10 10 10 10 10
+6,15,1,34,xyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 10 10 10 10 10 10 13
+6,15,2,32,xyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 10 10 10 10 10 13 13
+6,15,3,30,xyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 10 10 10 10 13 13 13
+6,15,4,28,xyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 10 10 10 13 13 13 13
+6,15,5,26,xyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 10 10 13 13 13 13 13
+6,15,6,24,xyyyyy,YYYYYXXyxxyyyyy,2 2 2 2 2 11 11 13 13 13 13 13
+6,17,0,40,xyyyyy,xxxxxxxxyXXXXXXXX,2 2 2 2 2 10 10 10 10 10 10 10 10
+6,17,1,38,xyyyyy,YxxxxxxxyXXXXXXXy,2 2 2 2 2 10 10 10 10 10 10 10 13
+6,17,2,36,xyyyyy,YYxxxxxxyXXXXXXyy,2 2 2 2 2 10 10 10 10 10 10 13 13
+6,17,3,34,xyyyyy,YYYxxxxxyXXXXXyyy,2 2 2 2 2 10 10 10 10 10 13 13 13
+6,17,4,32,xyyyyy,YYYYxxxxyXXXXyyyy,2 2 2 2 2 10 10 10 10 13 13 13 13
+6,17,5,30,xyyyyy,YYYYYxxxyXXXyyyyy,2 2 2 2 2 10 10 10 13 13 13 13 13
+6,17,6,28,xyyyyy,YYYYYXXXyxxxyyyyy,2 2 2 2 2 11 11 11 13 13 13 13 13
+6,19,0,44,xyyyyy,xxxxxxxxxyXXXXXXXXX,2 2 2 2 2 10 10 10 10 10 10 10 10 10
+6,19,1,42,xyyyyy,YxxxxxxxxyXXXXXXXXy,2 2 2 2 2 10 10 10 10 10 10 10 10 13
+6,19,2,40,xyyyyy,YYxxxxxxxyXXXXXXXyy,2 2 2 2 2 10 10 10 10 10 10 10 13 13
+6,19,3,38,xyyyyy,YYYxxxxxxyXXXXXXyyy,2 2 2 2 2 10 10 10 10 10 10 13 13 13
+6,19,4,36,xyyyyy,YYYYxxxxxyXXXXXyyyy,2 2 2 2 2 10 10 10 10 10 13 13 13 13
+6,19,5,34,xyyyyy,YYYYYxxxxyXXXXyyyyy,2 2 2 2 2 10 10 10 10 13 13 13 13 13
+6,19,6,32,xyyyyy,YYYYYXXXXyxxxxyyyyy,2 2 2 2 2 11 11 11 11 13 13 13 13 13
+6,21,0,48,xyyyyy,xxxxxxxxxxyXXXXXXXXXX,2 2 2 2 2 10 10 10 10 10 10 10 10 10 10
+6,21,1,46,xyyyyy,YxxxxxxxxxyXXXXXXXXXy,2 2 2 2 2 10 10 10 10 10 10 10 10 10 13
+6,21,2,44,xyyyyy,YYxxxxxxxxyXXXXXXXXyy,2 2 2 2 2 10 10 10 10 10 10 10 10 13 13
+6,21,3,42,xyyyyy,YYYxxxxxxxyXXXXXXXyyy,2 2 2 2 2 10 10 10 10 10 10 10 13 13 13
+6,21,4,40,xyyyyy,YYYYxxxxxxyXXXXXXyyyy,2 2 2 2 2 10 10 10 10 10 10 13 13 13 13
+6,21,5,38,xyyyyy,YYYYYxxxxxyXXXXXyyyyy,2 2 2 2 2 10 10 10 10 10 13 13 13 13 13
+6,21,6,36,xyyyyy,YYYYYXXXXXyxxxxxyyyyy,2 2 2 2 2 11 11 11 11 11 13 13 13 13 13
+7,1,0,9,xyyyyyy,y,2 2 2 2 2 2
+7,1,1,7,xyyyyyy,Y,2 2 2 2 2 2 1
+7,2,0,11,YYYxyyy,yx,4 9 9 9
+7,2,1,9,yyyxYYY,yx,4 8 8 8
+7,2,2,7,YYxyyyx,XY,4 9 9 2 1
+7,3,0,13,xyyyyyy,xyX,2 2 2 2 2 2 10
+7,3,1,11,yyyyyyx,Xyx,0 3 3 3 3 3 3 0 11
+7,3,2,9,yyyyyyx,XYx,0 3 3 3 3 3 0 11 2 1
+7,3,3,7,xyyyxyX,xYX,2 2 2 10 2 1
+7,4,0,15,yyyxYYY,Xyxx,4 8 8 8 11
+7,4,1,13,YYYxyyy,Yxyy,1 5 1 9 9 9 13
+7,4,2,11,yyyxYYY,yyxY,4 8 8 8 12
+7,4,3,9,YYxyxyy,YYXy,1 5 1 9 9 13 2 1
+7,4,4,7,yxYXyxx,XXYx,4 8 11 2 1
+7,5,0,17,xyyyyyy,xxyXX,2 2 2 2 2 2 10 10
+7,5,1,15,xyyyyyy,YxyXy,2 2 2 2 2 2 10 13
+7,5,2,13,yyyyyxy,YXyxy,0 3 3 3 3 3 0 2 11 13
+7,5,3,11,yyyyyxy,YXYxy,0 3 3 3 3 0 2 11 13 2 1
+7,5,4,9,xyyxyXy,YxYXy,2 2 2 10 13 2 1
+7,5,5,7,xyxxyXX,xxYXX,2 10 10 2 1
+7,6,0,19,yyyxYYY,XXyxxx,4 8 8 8 11 11
+7,6,1,17,yyyxYYY,yXyxxY,4 8 8 8 11 12
+7,6,2,15,YYYxyyy,YYxyyy,1 5 1 9 9 9 13 13
+7,6,3,13,yyyxYYY,yyyxYY,4 8 8 8 12 12
+7,6,4,11,yyxyxYY,yyXYYY,4 8 8 12 12 2 1
+7,6,5,9,yxyyxYY,yyXYYY,4 8 12 12 2 1
+7,6,6,7,xyyyxYY,yyXYYY,4 12 12 2 1
+7,7,0,21,xyyyyyy,xxxyXXX,2 2 2 2 2 2 10 10 10
+7,7,1,19,xyyyyyy,YxxyXXy,2 2 2 2 2 2 10 10 13
+7,7,2,17,xyyyyyy,YYxyXyy,2 2 2 2 2 2 10 13 13
+7,7,3,15,yyyyxyy,YYXyxyy,0 3 3 3 3 0 2 2 11 13 13
+7,7,4,13,yyyyxyy,YYXYxyy,0 3 3 3 0 2 2 11 13 13 2 1
+7,7,5,11,xyxyXyy,YYxYXyy,2 2 2 10 13 13 2 1
+7,7,6,9,xxxyXXy,YxxYXXy,2 10 10 13 2 1
+7,8,0,23,yyyxYYY,XXXyxxxx,4 8 8 8 11 11 11
+7,8,1,21,yyyxYYY,yXXyxxxY,4 8 8 8 11 11 12
+7,8,2,19,yyyxYYY,yyXyxxYY,4 8 8 8 11 12 12
+7,8,3,17,yyyxYYY,yyyyxYYY,4 8 8 8 12 12 12
+7,8,4,15,yyyxYYY,yyyXXXYY,5 5 5 8 8 12 8 12
+7,8,5,13,yyyxxYY,yyXXYxYY,4 8 8 11 12 12 2 1
+7,8,6,11,yXyxxxY,yXXXYxxY,4 8 11 11 12 2 1
+7,8,7,9,XXyxxxx,XXXXYxxx,4 11 11 11 2 1
+7,9,0,25,xyyyyyy,xxxxyXXXX,2 2 2 2 2 2 10 10 10 10
+7,9,1,23,xyyyyyy,YxxxyXXXy,2 2 2 2 2 2 10 10 10 13
+7,9,2,21,xyyyyyy,YYxxyXXyy,2 2 2 2 2 2 10 10 13 13
+7,9,3,19,xyyyyyy,YYYxyXyyy,2 2 2 2 2 2 10 13 13 13
+7,9,4,17,yyyxyyy,YYYXyxyyy,0 3 3 3 0 2 2 2 11 13 13 13
+7,9,5,15,yyyxyyy,YYYXYxyyy,0 3 3 0 2 2 2 11 13 13 13 2 1
+7,9,6,13,xxyXyyy,YYYxYXyyy,2 2 2 10 13 13 13 2 1
+7,9,7,11,XXyxxxy,YXXXYxxxy,2 11 11 11 13 2 1
+7,10,0,27,yyyxYYY,XXXXyxxxxx,4 8 8 8 11 11 11 11
+7,10,1,25,yyyxYYY,yXXXyxxxxY,4 8 8 8 11 11 11 12
+7,10,2,23,yyyxYYY,yyXXyxxxYY,4 8 8 8 11 11 12 12
+7,10,3,21,yyyxYYY,yyyyyxYYYY,4 8 8 8 12 12 12 12
+7,10,4,19,yyyxYYY,yyyXyxxYYY,4 8 8 8 11 12 12 12
+7,10,5,17,YYYxyyy,YYYXyxxyyy,4 9 9 9 11 13 13 13
+7,10,6,15,yxyyxYY,yyXYYXyxYY,1 5 1 8 8 13 11 12 12 2 1
+7,10,7,13,XyxxyxY,yXYXXYxyxY,4 8 11 13 11 12 2 1
+7,11,0,29,xyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 10 10 10 10 10
+7,11,1,27,xyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 10 10 10 10 13
+7,11,2,25,xyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 10 10 10 13 13
+7,11,3,23,xyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 10 10 13 13 13
+7,11,4,21,xyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 10 13 13 13 13
+7,11,5,19,yyxyyyy,YYYYXyxyyyy,0 3 3 0 2 2 2 2 11 13 13 13 13
+7,11,6,17,yyxyyyy,YYYYXYxyyyy,0 3 0 2 2 2 2 11 13 13 13 13 2 1
+7,11,7,15,Xyxxyyy,YYYXXYxxyyy,2 2 2 11 11 13 13 13 2 1
+7,12,0,31,yyyxYYY,XXXXXyxxxxxx,4 8 8 8 11 11 11 11 11
+7,12,1,29,yyyxYYY,yXXXXyxxxxxY,4 8 8 8 11 11 11 11 12
+7,12,2,27,yyyxYYY,yyXXXyxxxxYY,4 8 8 8 11 11 11 12 12
+7,12,3,25,yyyxYYY,yyyyyyxYYYYY,4 8 8 8 12 12 12 12 12
+7,12,4,23,yyyxYYY,yyyXXyxxxYYY,4 8 8 8 11 11 12 12 12
+7,12,5,21,yyyxYYY,yyyXYxyyxYYY,1 5 1 8 8 8 13 11 12 12 12
+7,12,6,19,YYYxyyy,YYYXyyxYxyyy,4 9 9 9 12 11 13 13 13
+7,12,7,17,yxYYxyy,YYXyyXYYYxyy,4 9 9 12 12 11 13 13 2 1
+7,13,0,33,xyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 10 10 10 10 10 10
+7,13,1,31,xyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 10 10 10 10 10 13
+7,13,2,29,xyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 10 10 10 10 13 13
+7,13,3,27,xyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 10 10 10 13 13 13
+7,13,4,25,xyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 10 10 13 13 13 13
+7,13,5,23,xyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 10 13 13 13 13 13
+7,13,6,21,yxyyyyy,YYYYYXyxyyyyy,0 3 0 2 2 2 2 2 11 13 13 13 13 13
+7,13,7,19,yxyyyyy,YYYYYXYxyyyyy,2 2 2 2 2 11 13 13 13 13 13 2 1
+7,14,0,35,yyyxYYY,XXXXXXyxxxxxxx,4 8 8 8 11 11 11 11 11 11
+7,14,1,33,yyyxYYY,yXXXXXyxxxxxxY,4 8 8 8 11 11 11 11 11 12
+7,14,2,31,yyyxYYY,yyXXXXyxxxxxYY,4 8 8 8 11 11 11 11 12 12
+7,14,3,29,yyyxYYY,yyyyyyyxYYYYYY,4 8 8 8 12 12 12 12 12 12
+7,14,4,27,yyyxYYY,yyyXXXyxxxxYYY,4 8 8 8 11 11 11 12 12 12
+7,14,5,25,yyyxYYY,yyyXYXyxxyxYYY,4 8 8 8 11 13 11 12 12 12
+7,14,6,23,yyyxYYY,yyyXYYxyyyxYYY,1 5 1 8 8 8 13 13 11 12 12 12
+7,14,7,21,YYYxyyy,YYYXyyyxYYxyyy,4 9 9 9 12 12 11 13 13 13
+7,15,0,37,xyyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 2 10 10 10 10 10 10 10
+7,15,1,35,xyyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 2 10 10 10 10 10 10 13
+7,15,2,33,xyyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 2 10 10 10 10 10 13 13
+7,15,3,31,xyyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 2 10 10 10 10 13 13 13
+7,15,4,29,xyyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 2 10 10 10 13 13 13 13
+7,15,5,27,xyyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 2 10 10 13 13 13 13 13
+7,15,6,25,xyyyyyy,YYYYYYxyXyyyyyy,2 2 2 2 2 2 10 13 13 13 13 13 13
+7,15,7,23,xyyyyyy,YYYYYYXyxyyyyyy,2 2 2 2 2 2 11 13 13 13 13 13 13
+7,16,0,39,yyyxYYY,XXXXXXXyxxxxxxxx,4 8 8 8 11 11 11 11 11 11 11
+7,16,1,37,yyyxYYY,yXXXXXXyxxxxxxxY,4 8 8 8 11 11 11 11 11 11 12
+7,16,2,35,yyyxYYY,yyXXXXXyxxxxxxYY,4 8 8 8 11 11 11 11 11 12 12
+7,16,3,33,yyyxYYY,yyyyyyyyxYYYYYYY,4 8 8 8 12 12 12 12 12 12 12
+7,16,4,31,yyyxYYY,yyyXXXXyxxxxxYYY,4 8 8 8 11 11 11 11 12 12 12
+7,16,5,29,yyyxYYY,yyyXYXXyxxxyxYYY,4 8 8 8 11 11 13 11 12 12 12
+7,16,6,27,yyyxYYY,yyyXYYXyxxyyxYYY,4 8 8 8 11 13 13 11 12 12 12
+7,16,7,25,YYYxyyy,YYYXyyyyxYYYxyyy,4 9 9 9 12 12 12 11 13 13 13
+7,17,0,41,xyyyyyy,xxxxxxxxyXXXXXXXX,2 2 2 2 2 2 10 10 10 10 10 10 10 10
+7,17,1,39,xyyyyyy,YxxxxxxxyXXXXXXXy,2 2 2 2 2 2 10 10 10 10 10 10 10 13
+7,17,2,37,xyyyyyy,YYxxxxxxyXXXXXXyy,2 2 2 2 2 2 10 10 10 10 10 10 13 13
+7,17,3,35,xyyyyyy,YYYxxxxxyXXXXXyyy,2 2 2 2 2 2 10 10 10 10 10 13 13 13
+7,17,4,33,xyyyyyy,YYYYxxxxyXXXXyyyy,2 2 2 2 2 2 10 10 10 10 13 13 13 13
+7,17,5,31,xyyyyyy,YYYYYxxxyXXXyyyyy,2 2 2 2 2 2 10 10 10 13 13 13 13 13
+7,17,6,29,xyyyyyy,YYYYYYxxyXXyyyyyy,2 2 2 2 2 2 10 10 13 13 13 13 13 13
+7,17,7,27,xyyyyyy,YYYYYYXXyxxyyyyyy,2 2 2 2 2 2 11 11 13 13 13 13 13 13
+7,18,0,43,yyyxYYY,XXXXXXXXyxxxxxxxxx,4 8 8 8 11 11 11 11 11 11 11 11
+7,18,1,41,yyyxYYY,yXXXXXXXyxxxxxxxxY,4 8 8 8 11 11 11 11 11 11 11 12
+7,18,2,39,yyyxYYY,yyXXXXXXyxxxxxxxYY,4 8 8 8 11 11 11 11 11 11 12 12
+7,18,3,37,yyyxYYY,yyyyyyyyyxYYYYYYYY,4 8 8 8 12 12 12 12 12 12 12 12
+7,18,4,35,yyyxYYY,yyyXXXXXyxxxxxxYYY,4 8 8 8 11 11 11 11 11 12 12 12
+7,18,5,33,yyyxYYY,yyyXYXXXyxxxxyxYYY,4 8 8 8 11 11 11 13 11 12 12 12
+7,18,6,31,yyyxYYY,yyyXYYXXyxxxyyxYYY,4 8 8 8 11 11 13 13 11 12 12 12
+7,18,7,29,yyyxYYY,yyyXYYYXyxxyyyxYYY,4 8 8 8 11 13 13 13 11 12 12 12
+7,19,0,45,xyyyyyy,xxxxxxxxxyXXXXXXXXX,2 2 2 2 2 2 10 10 10 10 10 10 10 10 10
+7,19,1,43,xyyyyyy,YxxxxxxxxyXXXXXXXXy,2 2 2 2 2 2 10 10 10 10 10 10 10 10 13
+7,19,2,41,xyyyyyy,YYxxxxxxxyXXXXXXXyy,2 2 2 2 2 2 10 10 10 10 10 10 10 13 13
+7,19,3,39,xyyyyyy,YYYxxxxxxyXXXXXXyyy,2 2 2 2 2 2 10 10 10 10 10 10 13 13 13
+7,19,4,37,xyyyyyy,YYYYxxxxxyXXXXXyyyy,2 2 2 2 2 2 10 10 10 10 10 13 13 13 13
+7,19,5,35,xyyyyyy,YYYYYxxxxyXXXXyyyyy,2 2 2 2 2 2 10 10 10 10 13 13 13 13 13
+7,19,6,33,xyyyyyy,YYYYYYxxxyXXXyyyyyy,2 2 2 2 2 2 10 10 10 13 13 13 13 13 13
+7,19,7,31,xyyyyyy,YYYYYYXXXyxxxyyyyyy,2 2 2 2 2 2 11 11 11 13 13 13 13 13 13
+7,20,0,47,yyyxYYY,XXXXXXXXXyxxxxxxxxxx,4 8 8 8 11 11 11 11 11 11 11 11 11
+7,20,1,45,yyyxYYY,yXXXXXXXXyxxxxxxxxxY,4 8 8 8 11 11 11 11 11 11 11 11 12
+7,20,2,43,yyyxYYY,yyXXXXXXXyxxxxxxxxYY,4 8 8 8 11 11 11 11 11 11 11 12 12
+7,20,3,41,yyyxYYY,yyyyyyyyyyxYYYYYYYYY,4 8 8 8 12 12 12 12 12 12 12 12 12
+7,20,4,39,yyyxYYY,yyyXXXXXXyxxxxxxxYYY,4 8 8 8 11 11 11 11 11 11 12 12 12
+7,20,5,37,yyyxYYY,yyyXYXXXXyxxxxxyxYYY,4 8 8 8 11 11 11 11 13 11 12 12 12
+7,20,6,35,yyyxYYY,yyyXYYXXXyxxxxyyxYYY,4 8 8 8 11 11 11 13 13 11 12 12 12
+7,20,7,33,yyyxYYY,yyyXYYYXXyxxxyyyxYYY,4 8 8 8 11 11 13 13 13 11 12 12 12
+7,21,0,49,xyyyyyy,xxxxxxxxxxyXXXXXXXXXX,2 2 2 2 2 2 10 10 10 10 10 10 10 10 10 10
+7,21,1,47,xyyyyyy,YxxxxxxxxxyXXXXXXXXXy,2 2 2 2 2 2 10 10 10 10 10 10 10 10 10 13
+7,21,2,45,xyyyyyy,YYxxxxxxxxyXXXXXXXXyy,2 2 2 2 2 2 10 10 10 10 10 10 10 10 13 13
+7,21,3,43,xyyyyyy,YYYxxxxxxxyXXXXXXXyyy,2 2 2 2 2 2 10 10 10 10 10 10 10 13 13 13
+7,21,4,41,xyyyyyy,YYYYxxxxxxyXXXXXXyyyy,2 2 2 2 2 2 10 10 10 10 10 10 13 13 13 13
+7,21,5,39,xyyyyyy,YYYYYxxxxxyXXXXXyyyyy,2 2 2 2 2 2 10 10 10 10 10 13 13 13 13 13
+7,21,6,37,xyyyyyy,YYYYYYxxxxyXXXXyyyyyy,2 2 2 2 2 2 10 10 10 10 13 13 13 13 13 13
+7,21,7,35,xyyyyyy,YYYYYYXXXXyxxxxyyyyyy,2 2 2 2 2 2 11 11 11 11 13 13 13 13 13 13
+8,1,0,10,xyyyyyyy,y,2 2 2 2 2 2 2
+8,1,1,8,xyyyyyyy,Y,2 2 2 2 2 2 2 1
+8,3,0,14,xyyyyyyy,xyX,2 2 2 2 2 2 2 10
+8,3,1,12,yyyyyyyx,Xyx,0 3 3 3 3 3 3 3 0 11
+8,3,2,10,yyyyyyyx,XYx,0 3 3 3 3 3 3 0 11 2 1
+8,3,3,8,xyyyyxyX,xYX,2 2 2 2 10 2 1
+8,5,0,18,xyyyyyyy,xxyXX,2 2 2 2 2 2 2 10 10
+8,5,1,16,xyyyyyyy,YxyXy,2 2 2 2 2 2 2 10 13
+8,5,2,14,yyyyyyxy,YXyxy,0 3 3 3 3 3 3 0 2 11 13
+8,5,3,12,yyyyyyxy,YXYxy,0 3 3 3 3 3 0 2 11 13 2 1
+8,5,4,10,xyyyxyXy,YxYXy,2 2 2 2 10 13 2 1
+8,5,5,8,xyyxxyXX,xxYXX,2 2 10 10 2 1
+8,7,0,22,xyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 10 10 10
+8,7,1,20,xyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 10 10 13
+8,7,2,18,xyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 10 13 13
+8,7,3,16,yyyyyxyy,YYXyxyy,0 3 3 3 3 3 0 2 2 11 13 13
+8,7,4,14,yyyyyxyy,YYXYxyy,0 3 3 3 3 0 2 2 11 13 13 2 1
+8,7,5,12,xyyxyXyy,YYxYXyy,2 2 2 2 10 13 13 2 1
+8,7,6,10,xyxxyXXy,YxxYXXy,2 2 10 10 13 2 1
+8,7,7,8,xxxxyXXX,xxxYXXX,10 10 10 2 1
+8,9,0,26,xyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 10 10 10 10
+8,9,1,24,xyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 10 10 10 13
+8,9,2,22,xyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 10 10 13 13
+8,9,3,20,xyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 10 13 13 13
+8,9,4,18,yyyyxyyy,YYYXyxyyy,0 3 3 3 3 0 2 2 2 11 13 13 13
+8,9,5,16,yyyyxyyy,YYYXYxyyy,0 3 3 3 0 2 2 2 11 13 13 13 2 1
+8,9,6,14,xyxyXyyy,YYYxYXyyy,2 2 2 2 10 13 13 13 2 1
+8,9,7,12,xxxyXXyy,YYxxYXXyy,2 2 10 10 13 13 2 1
+8,9,8,10,XXXyxxxx,XXXXYxxxx,11 11 11 11 2 1
+8,11,0,30,xyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 10 10 10 10 10
+8,11,1,28,xyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 10 10 10 10 13
+8,11,2,26,xyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 10 10 10 13 13
+8,11,3,24,xyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 10 10 13 13 13
+8,11,4,22,xyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 10 13 13 13 13
+8,11,5,20,yyyxyyyy,YYYYXyxyyyy,0 3 3 3 0 2 2 2 2 11 13 13 13 13
+8,11,6,18,yyyxyyyy,YYYYXYxyyyy,0 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+8,11,7,16,xxyXyyyy,YYYYxYXyyyy,2 2 2 2 10 13 13 13 13 2 1
+8,11,8,14,XXyxxxyy,YYXXXYxxxyy,2 2 11 11 11 13 13 2 1
+8,13,0,34,xyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 10 10 10 10 10 10
+8,13,1,32,xyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 10 10 10 10 10 13
+8,13,2,30,xyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 10 10 10 10 13 13
+8,13,3,28,xyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 10 10 10 13 13 13
+8,13,4,26,xyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 10 10 13 13 13 13
+8,13,5,24,xyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 10 13 13 13 13 13
+8,13,6,22,yyxyyyyy,YYYYYXyxyyyyy,0 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+8,13,7,20,yyxyyyyy,YYYYYXYxyyyyy,0 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+8,13,8,18,Xyxxyyyy,YYYYXXYxxyyyy,2 2 2 2 11 11 13 13 13 13 2 1
+8,15,0,38,xyyyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 2 2 10 10 10 10 10 10 10
+8,15,1,36,xyyyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 2 2 10 10 10 10 10 10 13
+8,15,2,34,xyyyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 2 2 10 10 10 10 10 13 13
+8,15,3,32,xyyyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 2 2 10 10 10 10 13 13 13
+8,15,4,30,xyyyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 2 2 10 10 10 13 13 13 13
+8,15,5,28,xyyyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 2 2 10 10 13 13 13 13 13
+8,15,6,26,xyyyyyyy,YYYYYYxyXyyyyyy,2 2 2 2 2 2 2 10 13 13 13 13 13 13
+8,15,7,24,yxyyyyyy,YYYYYYXyxyyyyyy,0 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13
+8,15,8,22,yxyyyyyy,YYYYYYXYxyyyyyy,2 2 2 2 2 2 11 13 13 13 13 13 13 2 1
+8,17,0,42,xyyyyyyy,xxxxxxxxyXXXXXXXX,2 2 2 2 2 2 2 10 10 10 10 10 10 10 10
+8,17,1,40,xyyyyyyy,YxxxxxxxyXXXXXXXy,2 2 2 2 2 2 2 10 10 10 10 10 10 10 13
+8,17,2,38,xyyyyyyy,YYxxxxxxyXXXXXXyy,2 2 2 2 2 2 2 10 10 10 10 10 10 13 13
+8,17,3,36,xyyyyyyy,YYYxxxxxyXXXXXyyy,2 2 2 2 2 2 2 10 10 10 10 10 13 13 13
+8,17,4,34,xyyyyyyy,YYYYxxxxyXXXXyyyy,2 2 2 2 2 2 2 10 10 10 10 13 13 13 13
+8,17,5,32,xyyyyyyy,YYYYYxxxyXXXyyyyy,2 2 2 2 2 2 2 10 10 10 13 13 13 13 13
+8,17,6,30,xyyyyyyy,YYYYYYxxyXXyyyyyy,2 2 2 2 2 2 2 10 10 13 13 13 13 13 13
+8,17,7,28,xyyyyyyy,YYYYYYYxyXyyyyyyy,2 2 2 2 2 2 2 10 13 13 13 13 13 13 13
+8,17,8,26,xyyyyyyy,YYYYYYYXyxyyyyyyy,2 2 2 2 2 2 2 11 13 13 13 13 13 13 13
+8,19,0,46,xyyyyyyy,xxxxxxxxxyXXXXXXXXX,2 2 2 2 2 2 2 10 10 10 10 10 10 10 10 10
+8,19,1,44,xyyyyyyy,YxxxxxxxxyXXXXXXXXy,2 2 2 2 2 2 2 10 10 10 10 10 10 10 10 13
+8,19,2,42,xyyyyyyy,YYxxxxxxxyXXXXXXXyy,2 2 2 2 2 2 2 10 10 10 10 10 10 10 13 13
+8,19,3,40,xyyyyyyy,YYYxxxxxxyXXXXXXyyy,2 2 2 2 2 2 2 10 10 10 10 10 10 13 13 13
+8,19,4,38,xyyyyyyy,YYYYxxxxxyXXXXXyyyy,2 2 2 2 2 2 2 10 10 10 10 10 13 13 13 13
+8,19,5,36,xyyyyyyy,YYYYYxxxxyXXXXyyyyy,2 2 2 2 2 2 2 10 10 10 10 13 13 13 13 13
+8,19,6,34,xyyyyyyy,YYYYYYxxxyXXXyyyyyy,2 2 2 2 2 2 2 10 10 10 13 13 13 13 13 13
+8,19,7,32,xyyyyyyy,YYYYYYYxxyXXyyyyyyy,2 2 2 2 2 2 2 10 10 13 13 13 13 13 13 13
+8,19,8,30,xyyyyyyy,YYYYYYYXXyxxyyyyyyy,2 2 2 2 2 2 2 11 11 13 13 13 13 13 13 13
+9,1,0,11,xyyyyyyyy,y,2 2 2 2 2 2 2 2
+9,1,1,9,xyyyyyyyy,Y,2 2 2 2 2 2 2 2 1
+9,2,0,13,YYYYxyyyy,yx,4 9 9 9 9
+9,2,1,11,yyyyxYYYY,yx,4 8 8 8 8
+9,2,2,9,YYYxyyyyx,XY,4 9 9 9 2 1
+9,3,0,15,xyyyyyyyy,xyX,2 2 2 2 2 2 2 2 10
+9,3,1,13,yyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 0 11
+9,3,2,11,yyyyyyyyx,XYx,0 3 3 3 3 3 3 3 0 11 2 1
+9,3,3,9,xyyyyyxyX,xYX,2 2 2 2 2 10 2 1
+9,4,0,17,yyyyxYYYY,Xyxx,4 8 8 8 8 11
+9,4,1,15,YYYYxyyyy,Yxyy,1 5 1 9 9 9 9 13
+9,4,2,13,yyyyxYYYY,yyxY,4 8 8 8 8 12
+9,4,3,11,YYYxyyxyy,YYXy,1 5 1 9 9 9 13 2 1
+9,4,4,9,yyxYYXyxx,XXYx,4 8 8 11 2 1
+9,5,0,19,xyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 10 10
+9,5,1,17,xyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 10 13
+9,5,2,15,yyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 0 2 11 13
+9,5,3,13,yyyyyyyxy,YXYxy,0 3 3 3 3 3 3 0 2 11 13 2 1
+9,5,4,11,xyyyyxyXy,YxYXy,2 2 2 2 2 10 13 2 1
+9,5,5,9,xyyyxxyXX,xxYXX,2 2 2 10 10 2 1
+9,6,0,21,yyyyxYYYY,XXyxxx,4 8 8 8 8 11 11
+9,6,1,19,yyyyxYYYY,yXyxxY,4 8 8 8 8 11 12
+9,6,2,17,YYYYxyyyy,YYxyyy,1 5 1 9 9 9 9 13 13
+9,6,3,15,yyyyxYYYY,yyyxYY,4 8 8 8 8 12 12
+9,6,4,13,YYYxyxyyy,YYYXyy,1 5 1 9 9 9 13 13 2 1
+9,6,5,11,yyxYXyxxY,yXXYxY,4 8 8 11 12 2 1
+9,6,6,9,yxYXXyxxx,XXXYxx,4 8 11 11 2 1
+9,7,0,23,xyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 10 10 10
+9,7,1,21,xyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 10 10 13
+9,7,2,19,xyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 10 13 13
+9,7,3,17,yyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 0 2 2 11 13 13
+9,7,4,15,yyyyyyxyy,YYXYxyy,0 3 3 3 3 3 0 2 2 11 13 13 2 1
+9,7,5,13,xyyyxyXyy,YYxYXyy,2 2 2 2 2 10 13 13 2 1
+9,7,6,11,xyyxxyXXy,YxxYXXy,2 2 2 10 10 13 2 1
+9,7,7,9,xyxxxyXXX,xxxYXXX,2 10 10 10 2 1
+9,8,0,25,yyyyxYYYY,XXXyxxxx,4 8 8 8 8 11 11 11
+9,8,1,23,yyyyxYYYY,yXXyxxxY,4 8 8 8 8 11 11 12
+9,8,2,21,yyyyxYYYY,yyXyxxYY,4 8 8 8 8 11 12 12
+9,8,3,19,YYYYxyyyy,YYYxyyyy,1 5 1 9 9 9 9 13 13 13
+9,8,4,17,yyyyxYYYY,yyyyxYYY,4 8 8 8 8 12 12 12
+9,8,5,15,yyyxyxYYY,yyyXYYYY,4 8 8 8 12 12 12 2 1
+9,8,6,13,yyxyyxYYY,yyyXYYYY,4 8 8 12 12 12 2 1
+9,8,7,11,yxyyyxYYY,yyyXYYYY,4 8 12 12 12 2 1
+9,8,8,9,xyyyyxYYY,yyyXYYYY,4 12 12 12 2 1
+9,9,0,27,xyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 10 10 10 10
+9,9,1,25,xyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 10 10 10 13
+9,9,2,23,xyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 10 10 13 13
+9,9,3,21,xyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 10 13 13 13
+9,9,4,19,yyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 0 2 2 2 11 13 13 13
+9,9,5,17,yyyyyxyyy,YYYXYxyyy,0 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+9,9,6,15,xyyxyXyyy,YYYxYXyyy,2 2 2 2 2 10 13 13 13 2 1
+9,9,7,13,xyxxyXXyy,YYxxYXXyy,2 2 2 10 10 13 13 2 1
+9,9,8,11,xxxxyXXXy,YxxxYXXXy,2 10 10 10 13 2 1
+9,10,0,29,yyyyxYYYY,XXXXyxxxxx,4 8 8 8 8 11 11 11 11
+9,10,1,27,yyyyxYYYY,yXXXyxxxxY,4 8 8 8 8 11 11 11 12
+9,10,2,25,yyyyxYYYY,yyXXyxxxYY,4 8 8 8 8 11 11 12 12
+9,10,3,23,yyyyxYYYY,yyyXyxxYYY,4 8 8 8 8 11 12 12 12
+9,10,4,21,yyyyxYYYY,yyyyyxYYYY,4 8 8 8 8 12 12 12 12
+9,10,5,19,yyyyxYYYY,yyyyXXXYYY,5 5 5 8 8 12 8 12 8 12
+9,10,6,17,yyyyxxYYY,yyyXXYxYYY,4 8 8 8 11 12 12 12 2 1
+9,10,7,15,yyXyxxxYY,yyXXXYxxYY,4 8 8 11 11 12 12 2 1
+9,10,8,13,yXXyxxxxY,yXXXXYxxxY,4 8 11 11 11 12 2 1
+9,10,9,11,XXXyxxxxx,XXXXXYxxxx,4 11 11 11 11 2 1
+9,11,0,31,xyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 10 10 10 10 10
+9,11,1,29,xyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 10 10 10 10 13
+9,11,2,27,xyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 10 10 10 13 13
+9,11,3,25,xyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 10 10 13 13 13
+9,11,4,23,xyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13
+9,11,5,21,yyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+9,11,6,19,yyyyxyyyy,YYYYXYxyyyy,0 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+9,11,7,17,xyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 10 13 13 13 13 2 1
+9,11,8,15,xxxyXXyyy,YYYxxYXXyyy,2 2 2 10 10 13 13 13 2 1
+9,11,9,13,XXXyxxxxy,YXXXXYxxxxy,2 11 11 11 11 13 2 1
+9,12,0,33,yyyyxYYYY,XXXXXyxxxxxx,4 8 8 8 8 11 11 11 11 11
+9,12,1,31,yyyyxYYYY,yXXXXyxxxxxY,4 8 8 8 8 11 11 11 11 12
+9,12,2,29,yyyyxYYYY,yyXXXyxxxxYY,4 8 8 8 8 11 11 11 12 12
+9,12,3,27,yyyyxYYYY,yyyXXyxxxYYY,4 8 8 8 8 11 11 12 12 12
+9,12,4,25,yyyyxYYYY,yyyyyyxYYYYY,4 8 8 8 8 12 12 12 12 12
+9,12,5,23,yyyyxYYYY,yyyyXyxxYYYY,4 8 8 8 8 11 12 12 12 12
+9,12,6,21,YYYYxyyyy,YYYYXyxxyyyy,4 9 9 9 9 11 13 13 13 13
+9,12,7,19,yyxyyxYYY,yyyXYYXyxYYY,1 5 1 8 8 8 13 11 12 12 12 2 1
+9,12,8,17,yXyxxyxYY,yyXYXXYxyxYY,4 8 8 11 13 11 12 12 2 1
+9,12,9,15,XXyxxxyxY,yXYXXXYxxyxY,4 8 11 11 13 11 12 2 1
+9,13,0,35,xyyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 2 10 10 10 10 10 10
+9,13,1,33,xyyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 2 10 10 10 10 10 13
+9,13,2,31,xyyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 2 10 10 10 10 13 13
+9,13,3,29,xyyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 2 10 10 10 13 13 13
+9,13,4,27,xyyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 2 10 10 13 13 13 13
+9,13,5,25,xyyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13 13
+9,13,6,23,yyyxyyyyy,YYYYYXyxyyyyy,0 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+9,13,7,21,yyyxyyyyy,YYYYYXYxyyyyy,0 3 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+9,13,8,19,xxyXyyyyy,YYYYYxYXyyyyy,2 2 2 2 2 10 13 13 13 13 13 2 1
+9,13,9,17,XXyxxxyyy,YYYXXXYxxxyyy,2 2 2 11 11 11 13 13 13 2 1
+9,14,0,37,yyyyxYYYY,XXXXXXyxxxxxxx,4 8 8 8 8 11 11 11 11 11 11
+9,14,1,35,yyyyxYYYY,yXXXXXyxxxxxxY,4 8 8 8 8 11 11 11 11 11 12
+9,14,2,33,yyyyxYYYY,yyXXXXyxxxxxYY,4 8 8 8 8 11 11 11 11 12 12
+9,14,3,31,yyyyxYYYY,yyyXXXyxxxxYYY,4 8 8 8 8 11 11 11 12 12 12
+9,14,4,29,yyyyxYYYY,yyyyyyyxYYYYYY,4 8 8 8 8 12 12 12 12 12 12
+9,14,5,27,yyyyxYYYY,yyyyXXyxxxYYYY,4 8 8 8 8 11 11 12 12 12 12
+9,14,6,25,yyyyxYYYY,yyyyXYxyyxYYYY,1 5 1 8 8 8 8 13 11 12 12 12 12
+9,14,7,23,YYYYxyyyy,YYYYXyyxYxyyyy,4 9 9 9 9 12 11 13 13 13 13
+9,14,8,21,yxyyyxYYY,yyyXYYYXyyxYYY,1 5 1 8 8 8 13 13 11 12 12 12 2 1
+9,14,9,19,XyxxyyxYY,yyXYYXXYxyyxYY,4 8 8 11 13 13 11 12 12 2 1
+9,15,0,39,xyyyyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 2 2 2 10 10 10 10 10 10 10
+9,15,1,37,xyyyyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 2 2 2 10 10 10 10 10 10 13
+9,15,2,35,xyyyyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 2 2 2 10 10 10 10 10 13 13
+9,15,3,33,xyyyyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 2 2 2 10 10 10 10 13 13 13
+9,15,4,31,xyyyyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 2 2 2 10 10 10 13 13 13 13
+9,15,5,29,xyyyyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 2 2 2 10 10 13 13 13 13 13
+9,15,6,27,xyyyyyyyy,YYYYYYxyXyyyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13 13 13
+9,15,7,25,yyxyyyyyy,YYYYYYXyxyyyyyy,0 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13
+9,15,8,23,yyxyyyyyy,YYYYYYXYxyyyyyy,0 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13 2 1
+9,15,9,21,Xyxxyyyyy,YYYYYXXYxxyyyyy,2 2 2 2 2 11 11 13 13 13 13 13 2 1
+9,16,0,41,yyyyxYYYY,XXXXXXXyxxxxxxxx,4 8 8 8 8 11 11 11 11 11 11 11
+9,16,1,39,yyyyxYYYY,yXXXXXXyxxxxxxxY,4 8 8 8 8 11 11 11 11 11 11 12
+9,16,2,37,yyyyxYYYY,yyXXXXXyxxxxxxYY,4 8 8 8 8 11 11 11 11 11 12 12
+9,16,3,35,yyyyxYYYY,yyyXXXXyxxxxxYYY,4 8 8 8 8 11 11 11 11 12 12 12
+9,16,4,33,yyyyxYYYY,yyyyyyyyxYYYYYYY,4 8 8 8 8 12 12 12 12 12 12 12
+9,16,5,31,yyyyxYYYY,yyyyXXXyxxxxYYYY,4 8 8 8 8 11 11 11 12 12 12 12
+9,16,6,29,yyyyxYYYY,yyyyXYXyxxyxYYYY,4 8 8 8 8 11 13 11 12 12 12 12
+9,16,7,27,yyyyxYYYY,yyyyXYYxyyyxYYYY,1 5 1 8 8 8 8 13 13 11 12 12 12 12
+9,16,8,25,YYYYxyyyy,YYYYXyyyxYYxyyyy,4 9 9 9 9 12 12 11 13 13 13 13
+9,16,9,23,yxYYYxyyy,YYYXyyyXYYYYxyyy,4 9 9 9 12 12 12 11 13 13 13 2 1
+9,17,0,43,xyyyyyyyy,xxxxxxxxyXXXXXXXX,2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 10
+9,17,1,41,xyyyyyyyy,YxxxxxxxyXXXXXXXy,2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 13
+9,17,2,39,xyyyyyyyy,YYxxxxxxyXXXXXXyy,2 2 2 2 2 2 2 2 10 10 10 10 10 10 13 13
+9,17,3,37,xyyyyyyyy,YYYxxxxxyXXXXXyyy,2 2 2 2 2 2 2 2 10 10 10 10 10 13 13 13
+9,17,4,35,xyyyyyyyy,YYYYxxxxyXXXXyyyy,2 2 2 2 2 2 2 2 10 10 10 10 13 13 13 13
+9,17,5,33,xyyyyyyyy,YYYYYxxxyXXXyyyyy,2 2 2 2 2 2 2 2 10 10 10 13 13 13 13 13
+9,17,6,31,xyyyyyyyy,YYYYYYxxyXXyyyyyy,2 2 2 2 2 2 2 2 10 10 13 13 13 13 13 13
+9,17,7,29,xyyyyyyyy,YYYYYYYxyXyyyyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13 13 13 13
+9,17,8,27,yxyyyyyyy,YYYYYYYXyxyyyyyyy,0 3 0 2 2 2 2 2 2 2 11 13 13 13 13 13 13 13
+9,17,9,25,yxyyyyyyy,YYYYYYYXYxyyyyyyy,2 2 2 2 2 2 2 11 13 13 13 13 13 13 13 2 1
+9,18,0,45,yyyyxYYYY,XXXXXXXXyxxxxxxxxx,4 8 8 8 8 11 11 11 11 11 11 11 11
+9,18,1,43,yyyyxYYYY,yXXXXXXXyxxxxxxxxY,4 8 8 8 8 11 11 11 11 11 11 11 12
+9,18,2,41,yyyyxYYYY,yyXXXXXXyxxxxxxxYY,4 8 8 8 8 11 11 11 11 11 11 12 12
+9,18,3,39,yyyyxYYYY,yyyXXXXXyxxxxxxYYY,4 8 8 8 8 11 11 11 11 11 12 12 12
+9,18,4,37,yyyyxYYYY,yyyyyyyyyxYYYYYYYY,4 8 8 8 8 12 12 12 12 12 12 12 12
+9,18,5,35,yyyyxYYYY,yyyyXXXXyxxxxxYYYY,4 8 8 8 8 11 11 11 11 12 12 12 12
+9,18,6,33,yyyyxYYYY,yyyyXYXXyxxxyxYYYY,4 8 8 8 8 11 11 13 11 12 12 12 12
+9,18,7,31,yyyyxYYYY,yyyyXYYXyxxyyxYYYY,4 8 8 8 8 11 13 13 11 12 12 12 12
+9,18,8,29,yyyyxYYYY,yyyyXYYYxyyyyxYYYY,1 5 1 8 8 8 8 13 13 13 11 12 12 12 12
+9,18,9,27,YYYYxyyyy,YYYYXyyyyxYYYxyyyy,4 9 9 9 9 12 12 12 11 13 13 13 13
+9,19,0,47,xyyyyyyyy,xxxxxxxxxyXXXXXXXXX,2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 10 10
+9,19,1,45,xyyyyyyyy,YxxxxxxxxyXXXXXXXXy,2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 10 13
+9,19,2,43,xyyyyyyyy,YYxxxxxxxyXXXXXXXyy,2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 13 13
+9,19,3,41,xyyyyyyyy,YYYxxxxxxyXXXXXXyyy,2 2 2 2 2 2 2 2 10 10 10 10 10 10 13 13 13
+9,19,4,39,xyyyyyyyy,YYYYxxxxxyXXXXXyyyy,2 2 2 2 2 2 2 2 10 10 10 10 10 13 13 13 13
+9,19,5,37,xyyyyyyyy,YYYYYxxxxyXXXXyyyyy,2 2 2 2 2 2 2 2 10 10 10 10 13 13 13 13 13
+9,19,6,35,xyyyyyyyy,YYYYYYxxxyXXXyyyyyy,2 2 2 2 2 2 2 2 10 10 10 13 13 13 13 13 13
+9,19,7,33,xyyyyyyyy,YYYYYYYxxyXXyyyyyyy,2 2 2 2 2 2 2 2 10 10 13 13 13 13 13 13 13
+9,19,8,31,xyyyyyyyy,YYYYYYYYxyXyyyyyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13 13 13 13 13
+9,19,9,29,xyyyyyyyy,YYYYYYYYXyxyyyyyyyy,2 2 2 2 2 2 2 2 11 13 13 13 13 13 13 13 13
+10,1,0,12,xyyyyyyyyy,y,2 2 2 2 2 2 2 2 2
+10,1,1,10,xyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 1
+10,3,0,16,xyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 10
+10,3,1,14,yyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 0 11
+10,3,2,12,yyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 0 11 2 1
+10,3,3,10,xyyyyyyxyX,xYX,2 2 2 2 2 2 10 2 1
+10,5,0,20,xyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 10 10
+10,5,1,18,xyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 10 13
+10,5,2,16,yyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 0 2 11 13
+10,5,3,14,yyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 0 2 11 13 2 1
+10,5,4,12,xyyyyyxyXy,YxYXy,2 2 2 2 2 2 10 13 2 1
+10,5,5,10,xyyyyxxyXX,xxYXX,2 2 2 2 10 10 2 1
+10,7,0,24,xyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 10 10 10
+10,7,1,22,xyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 10 10 13
+10,7,2,20,xyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 10 13 13
+10,7,3,18,yyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 0 2 2 11 13 13
+10,7,4,16,yyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+10,7,5,14,xyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 10 13 13 2 1
+10,7,6,12,xyyyxxyXXy,YxxYXXy,2 2 2 2 10 10 13 2 1
+10,7,7,10,xyyxxxyXXX,xxxYXXX,2 2 10 10 10 2 1
+10,9,0,28,xyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 10 10 10 10
+10,9,1,26,xyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 10 10 10 13
+10,9,2,24,xyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 10 10 13 13
+10,9,3,22,xyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 10 13 13 13
+10,9,4,20,yyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+10,9,5,18,yyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+10,9,6,16,xyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 10 13 13 13 2 1
+10,9,7,14,xyyxxyXXyy,YYxxYXXyy,2 2 2 2 10 10 13 13 2 1
+10,9,8,12,xyxxxyXXXy,YxxxYXXXy,2 2 10 10 10 13 2 1
+10,9,9,10,xxxxxyXXXX,xxxxYXXXX,10 10 10 10 2 1
+10,11,0,32,xyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 10 10 10 10 10
+10,11,1,30,xyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 10 10 10 10 13
+10,11,2,28,xyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 10 10 10 13 13
+10,11,3,26,xyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 10 10 13 13 13
+10,11,4,24,xyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 13
+10,11,5,22,yyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+10,11,6,20,yyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+10,11,7,18,xyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 10 13 13 13 13 2 1
+10,11,8,16,xyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 10 10 13 13 13 2 1
+10,11,9,14,xxxxyXXXyy,YYxxxYXXXyy,2 2 10 10 10 13 13 2 1
+10,11,10,12,XXXXyxxxxx,XXXXXYxxxxx,11 11 11 11 11 2 1
+10,13,0,36,xyyyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 2 2 10 10 10 10 10 10
+10,13,1,34,xyyyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 2 2 10 10 10 10 10 13
+10,13,2,32,xyyyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 2 2 10 10 10 10 13 13
+10,13,3,30,xyyyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 2 2 10 10 10 13 13 13
+10,13,4,28,xyyyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 2 2 10 10 13 13 13 13
+10,13,5,26,xyyyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 13 13
+10,13,6,24,yyyyxyyyyy,YYYYYXyxyyyyy,0 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+10,13,7,22,yyyyxyyyyy,YYYYYXYxyyyyy,0 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+10,13,8,20,xyxyXyyyyy,YYYYYxYXyyyyy,2 2 2 2 2 2 10 13 13 13 13 13 2 1
+10,13,9,18,xxxyXXyyyy,YYYYxxYXXyyyy,2 2 2 2 10 10 13 13 13 13 2 1
+10,13,10,16,XXXyxxxxyy,YYXXXXYxxxxyy,2 2 11 11 11 11 13 13 2 1
+10,15,0,40,xyyyyyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10
+10,15,1,38,xyyyyyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 13
+10,15,2,36,xyyyyyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 2 2 2 2 10 10 10 10 10 13 13
+10,15,3,34,xyyyyyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 2 2 2 2 10 10 10 10 13 13 13
+10,15,4,32,xyyyyyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 2 2 2 2 10 10 10 13 13 13 13
+10,15,5,30,xyyyyyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 2 2 2 2 10 10 13 13 13 13 13
+10,15,6,28,xyyyyyyyyy,YYYYYYxyXyyyyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 13
+10,15,7,26,yyyxyyyyyy,YYYYYYXyxyyyyyy,0 3 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13
+10,15,8,24,yyyxyyyyyy,YYYYYYXYxyyyyyy,0 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13 2 1
+10,15,9,22,xxyXyyyyyy,YYYYYYxYXyyyyyy,2 2 2 2 2 2 10 13 13 13 13 13 13 2 1
+10,15,10,20,XXyxxxyyyy,YYYYXXXYxxxyyyy,2 2 2 2 11 11 11 13 13 13 13 2 1
+10,17,0,44,xyyyyyyyyy,xxxxxxxxyXXXXXXXX,2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 10
+10,17,1,42,xyyyyyyyyy,YxxxxxxxyXXXXXXXy,2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 13
+10,17,2,40,xyyyyyyyyy,YYxxxxxxyXXXXXXyy,2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 13 13
+10,17,3,38,xyyyyyyyyy,YYYxxxxxyXXXXXyyy,2 2 2 2 2 2 2 2 2 10 10 10 10 10 13 13 13
+10,17,4,36,xyyyyyyyyy,YYYYxxxxyXXXXyyyy,2 2 2 2 2 2 2 2 2 10 10 10 10 13 13 13 13
+10,17,5,34,xyyyyyyyyy,YYYYYxxxyXXXyyyyy,2 2 2 2 2 2 2 2 2 10 10 10 13 13 13 13 13
+10,17,6,32,xyyyyyyyyy,YYYYYYxxyXXyyyyyy,2 2 2 2 2 2 2 2 2 10 10 13 13 13 13 13 13
+10,17,7,30,xyyyyyyyyy,YYYYYYYxyXyyyyyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 13 13
+10,17,8,28,yyxyyyyyyy,YYYYYYYXyxyyyyyyy,0 3 3 0 2 2 2 2 2 2 2 11 13 13 13 13 13 13 13
+10,17,9,26,yyxyyyyyyy,YYYYYYYXYxyyyyyyy,0 3 0 2 2 2 2 2 2 2 11 13 13 13 13 13 13 13 2 1
+10,17,10,24,Xyxxyyyyyy,YYYYYYXXYxxyyyyyy,2 2 2 2 2 2 11 11 13 13 13 13 13 13 2 1
+11,1,0,13,xyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2
+11,1,1,11,xyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 1
+11,2,0,15,YYYYYxyyyyy,yx,4 9 9 9 9 9
+11,2,1,13,yyyyyxYYYYY,yx,4 8 8 8 8 8
+11,2,2,11,YYYYxyyyyyx,XY,4 9 9 9 9 2 1
+11,3,0,17,xyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 10
+11,3,1,15,yyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 0 11
+11,3,2,13,yyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 0 11 2 1
+11,3,3,11,xyyyyyyyxyX,xYX,2 2 2 2 2 2 2 10 2 1
+11,4,0,19,yyyyyxYYYYY,Xyxx,4 8 8 8 8 8 11
+11,4,1,17,YYYYYxyyyyy,Yxyy,1 5 1 9 9 9 9 9 13
+11,4,2,15,yyyyyxYYYYY,yyxY,4 8 8 8 8 8 12
+11,4,3,13,YYYYxyyyxyy,YYXy,1 5 1 9 9 9 9 13 2 1
+11,4,4,11,yyyxYYYXyxx,XXYx,4 8 8 8 11 2 1
+11,5,0,21,xyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 10 10
+11,5,1,19,xyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 10 13
+11,5,2,17,yyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 0 2 11 13
+11,5,3,15,yyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+11,5,4,13,xyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 10 13 2 1
+11,5,5,11,xyyyyyxxyXX,xxYXX,2 2 2 2 2 10 10 2 1
+11,6,0,23,yyyyyxYYYYY,XXyxxx,4 8 8 8 8 8 11 11
+11,6,1,21,yyyyyxYYYYY,yXyxxY,4 8 8 8 8 8 11 12
+11,6,2,19,YYYYYxyyyyy,YYxyyy,1 5 1 9 9 9 9 9 13 13
+11,6,3,17,yyyyyxYYYYY,yyyxYY,4 8 8 8 8 8 12 12
+11,6,4,15,YYYYxyyxyyy,YYYXyy,1 5 1 9 9 9 9 13 13 2 1
+11,6,5,13,yyyxYYXyxxY,yXXYxY,4 8 8 8 11 12 2 1
+11,6,6,11,yyxYYXXyxxx,XXXYxx,4 8 8 11 11 2 1
+11,7,0,25,xyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 10 10 10
+11,7,1,23,xyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 10 10 13
+11,7,2,21,xyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 10 13 13
+11,7,3,19,yyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+11,7,4,17,yyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+11,7,5,15,xyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 10 13 13 2 1
+11,7,6,13,xyyyyxxyXXy,YxxYXXy,2 2 2 2 2 10 10 13 2 1
+11,7,7,11,xyyyxxxyXXX,xxxYXXX,2 2 2 10 10 10 2 1
+11,8,0,27,yyyyyxYYYYY,XXXyxxxx,4 8 8 8 8 8 11 11 11
+11,8,1,25,yyyyyxYYYYY,yXXyxxxY,4 8 8 8 8 8 11 11 12
+11,8,2,23,yyyyyxYYYYY,yyXyxxYY,4 8 8 8 8 8 11 12 12
+11,8,3,21,YYYYYxyyyyy,YYYxyyyy,1 5 1 9 9 9 9 9 13 13 13
+11,8,4,19,yyyyyxYYYYY,yyyyxYYY,4 8 8 8 8 8 12 12 12
+11,8,5,17,YYYYxyxyyyy,YYYYXyyy,1 5 1 9 9 9 9 13 13 13 2 1
+11,8,6,15,yyyxYXyxxYY,yyXXYxYY,4 8 8 8 11 12 12 2 1
+11,8,7,13,yyxYXXyxxxY,yXXXYxxY,4 8 8 11 11 12 2 1
+11,8,8,11,yxYXXXyxxxx,XXXXYxxx,4 8 11 11 11 2 1
+11,9,0,29,xyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 10 10 10 10
+11,9,1,27,xyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 10 10 10 13
+11,9,2,25,xyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 10 10 13 13
+11,9,3,23,xyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13
+11,9,4,21,yyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+11,9,5,19,yyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+11,9,6,17,xyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 10 13 13 13 2 1
+11,9,7,15,xyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 10 10 13 13 2 1
+11,9,8,13,xyyxxxyXXXy,YxxxYXXXy,2 2 2 10 10 10 13 2 1
+11,9,9,11,xyxxxxyXXXX,xxxxYXXXX,2 10 10 10 10 2 1
+11,10,0,31,yyyyyxYYYYY,XXXXyxxxxx,4 8 8 8 8 8 11 11 11 11
+11,10,1,29,yyyyyxYYYYY,yXXXyxxxxY,4 8 8 8 8 8 11 11 11 12
+11,10,2,27,yyyyyxYYYYY,yyXXyxxxYY,4 8 8 8 8 8 11 11 12 12
+11,10,3,25,yyyyyxYYYYY,yyyXyxxYYY,4 8 8 8 8 8 11 12 12 12
+11,10,4,23,YYYYYxyyyyy,YYYYxyyyyy,1 5 1 9 9 9 9 9 13 13 13 13
+11,10,5,21,yyyyyxYYYYY,yyyyyxYYYY,4 8 8 8 8 8 12 12 12 12
+11,10,6,19,yyyyxyxYYYY,yyyyXYYYYY,4 8 8 8 8 12 12 12 12 2 1
+11,10,7,17,yyyxyyxYYYY,yyyyXYYYYY,4 8 8 8 12 12 12 12 2 1
+11,10,8,15,yyxyyyxYYYY,yyyyXYYYYY,4 8 8 12 12 12 12 2 1
+11,10,9,13,yxyyyyxYYYY,yyyyXYYYYY,4 8 12 12 12 12 2 1
+11,10,10,11,xyyyyyxYYYY,yyyyXYYYYY,4 12 12 12 12 2 1
+11,11,0,33,xyyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10
+11,11,1,31,xyyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 13
+11,11,2,29,xyyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 2 10 10 10 13 13
+11,11,3,27,xyyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 2 10 10 13 13 13
+11,11,4,25,xyyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13 13
+11,11,5,23,yyyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+11,11,6,21,yyyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+11,11,7,19,xyyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 2 10 13 13 13 13 2 1
+11,11,8,17,xyyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 2 10 10 13 13 13 2 1
+11,11,9,15,xyxxxyXXXyy,YYxxxYXXXyy,2 2 2 10 10 10 13 13 2 1
+11,11,10,13,xxxxxyXXXXy,YxxxxYXXXXy,2 10 10 10 10 13 2 1
+11,12,0,35,yyyyyxYYYYY,XXXXXyxxxxxx,4 8 8 8 8 8 11 11 11 11 11
+11,12,1,33,yyyyyxYYYYY,yXXXXyxxxxxY,4 8 8 8 8 8 11 11 11 11 12
+11,12,2,31,yyyyyxYYYYY,yyXXXyxxxxYY,4 8 8 8 8 8 11 11 11 12 12
+11,12,3,29,yyyyyxYYYYY,yyyXXyxxxYYY,4 8 8 8 8 8 11 11 12 12 12
+11,12,4,27,yyyyyxYYYYY,yyyyXyxxYYYY,4 8 8 8 8 8 11 12 12 12 12
+11,12,5,25,yyyyyxYYYYY,yyyyyyxYYYYY,4 8 8 8 8 8 12 12 12 12 12
+11,12,6,23,yyyyyxYYYYY,yyyyyXXXYYYY,5 5 5 8 8 12 8 12 8 12 8 12
+11,12,7,21,yyyyyxxYYYY,yyyyXXYxYYYY,4 8 8 8 8 11 12 12 12 12 2 1
+11,12,8,19,yyyXyxxxYYY,yyyXXXYxxYYY,4 8 8 8 11 11 12 12 12 2 1
+11,12,9,17,yyXXyxxxxYY,yyXXXXYxxxYY,4 8 8 11 11 11 12 12 2 1
+11,12,10,15,yXXXyxxxxxY,yXXXXXYxxxxY,4 8 11 11 11 11 12 2 1
+11,12,11,13,XXXXyxxxxxx,XXXXXXYxxxxx,4 11 11 11 11 11 2 1
+11,13,0,37,xyyyyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10
+11,13,1,35,xyyyyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13
+11,13,2,33,xyyyyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13
+11,13,3,31,xyyyyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13
+11,13,4,29,xyyyyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13
+11,13,5,27,xyyyyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13
+11,13,6,25,yyyyyxyyyyy,YYYYYXyxyyyyy,0 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+11,13,7,23,yyyyyxyyyyy,YYYYYXYxyyyyy,0 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+11,13,8,21,xyyxyXyyyyy,YYYYYxYXyyyyy,2 2 2 2 2 2 2 10 13 13 13 13 13 2 1
+11,13,9,19,xyxxyXXyyyy,YYYYxxYXXyyyy,2 2 2 2 2 10 10 13 13 13 13 2 1
+11,13,10,17,xxxxyXXXyyy,YYYxxxYXXXyyy,2 2 2 10 10 10 13 13 13 2 1
+11,13,11,15,XXXXyxxxxxy,YXXXXXYxxxxxy,2 11 11 11 11 11 13 2 1
+11,14,0,39,yyyyyxYYYYY,XXXXXXyxxxxxxx,4 8 8 8 8 8 11 11 11 11 11 11
+11,14,1,37,yyyyyxYYYYY,yXXXXXyxxxxxxY,4 8 8 8 8 8 11 11 11 11 11 12
+11,14,2,35,yyyyyxYYYYY,yyXXXXyxxxxxYY,4 8 8 8 8 8 11 11 11 11 12 12
+11,14,3,33,yyyyyxYYYYY,yyyXXXyxxxxYYY,4 8 8 8 8 8 11 11 11 12 12 12
+11,14,4,31,yyyyyxYYYYY,yyyyXXyxxxYYYY,4 8 8 8 8 8 11 11 12 12 12 12
+11,14,5,29,yyyyyxYYYYY,yyyyyyyxYYYYYY,4 8 8 8 8 8 12 12 12 12 12 12
+11,14,6,27,yyyyyxYYYYY,yyyyyXyxxYYYYY,4 8 8 8 8 8 11 12 12 12 12 12
+11,14,7,25,YYYYYxyyyyy,YYYYYXyxxyyyyy,4 9 9 9 9 9 11 13 13 13 13 13
+11,14,8,23,yyyxyyxYYYY,yyyyXYYXyxYYYY,1 5 1 8 8 8 8 13 11 12 12 12 12 2 1
+11,14,9,21,yyXyxxyxYYY,yyyXYXXYxyxYYY,4 8 8 8 11 13 11 12 12 12 2 1
+11,14,10,19,yXXyxxxyxYY,yyXYXXXYxxyxYY,4 8 8 11 11 13 11 12 12 2 1
+11,14,11,17,XXXyxxxxyxY,yXYXXXXYxxxyxY,4 8 11 11 11 13 11 12 2 1
+11,15,0,41,xyyyyyyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10
+11,15,1,39,xyyyyyyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 13
+11,15,2,37,xyyyyyyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13 13
+11,15,3,35,xyyyyyyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13 13
+11,15,4,33,xyyyyyyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13 13
+11,15,5,31,xyyyyyyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13 13
+11,15,6,29,xyyyyyyyyyy,YYYYYYxyXyyyyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 13
+11,15,7,27,yyyyxyyyyyy,YYYYYYXyxyyyyyy,0 3 3 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13
+11,15,8,25,yyyyxyyyyyy,YYYYYYXYxyyyyyy,0 3 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13 2 1
+11,15,9,23,xyxyXyyyyyy,YYYYYYxYXyyyyyy,2 2 2 2 2 2 2 10 13 13 13 13 13 13 2 1
+11,15,10,21,xxxyXXyyyyy,YYYYYxxYXXyyyyy,2 2 2 2 2 10 10 13 13 13 13 13 2 1
+11,15,11,19,XXXyxxxxyyy,YYYXXXXYxxxxyyy,2 2 2 11 11 11 11 13 13 13 2 1
+11,16,0,43,yyyyyxYYYYY,XXXXXXXyxxxxxxxx,4 8 8 8 8 8 11 11 11 11 11 11 11
+11,16,1,41,yyyyyxYYYYY,yXXXXXXyxxxxxxxY,4 8 8 8 8 8 11 11 11 11 11 11 12
+11,16,2,39,yyyyyxYYYYY,yyXXXXXyxxxxxxYY,4 8 8 8 8 8 11 11 11 11 11 12 12
+11,16,3,37,yyyyyxYYYYY,yyyXXXXyxxxxxYYY,4 8 8 8 8 8 11 11 11 11 12 12 12
+11,16,4,35,yyyyyxYYYYY,yyyyXXXyxxxxYYYY,4 8 8 8 8 8 11 11 11 12 12 12 12
+11,16,5,33,yyyyyxYYYYY,yyyyyyyyxYYYYYYY,4 8 8 8 8 8 12 12 12 12 12 12 12
+11,16,6,31,yyyyyxYYYYY,yyyyyXXyxxxYYYYY,4 8 8 8 8 8 11 11 12 12 12 12 12
+11,16,7,29,yyyyyxYYYYY,yyyyyXYxyyxYYYYY,1 5 1 8 8 8 8 8 13 11 12 12 12 12 12
+11,16,8,27,YYYYYxyyyyy,YYYYYXyyxYxyyyyy,4 9 9 9 9 9 12 11 13 13 13 13 13
+11,16,9,25,yyxyyyxYYYY,yyyyXYYYXyyxYYYY,1 5 1 8 8 8 8 13 13 11 12 12 12 12 2 1
+11,16,10,23,yXyxxyyxYYY,yyyXYYXXYxyyxYYY,4 8 8 8 11 13 13 11 12 12 12 2 1
+11,16,11,21,XXyxxxyyxYY,yyXYYXXXYxxyyxYY,4 8 8 11 11 13 13 11 12 12 2 1
+11,17,0,45,xyyyyyyyyyy,xxxxxxxxyXXXXXXXX,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 10
+11,17,1,43,xyyyyyyyyyy,YxxxxxxxyXXXXXXXy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10 13
+11,17,2,41,xyyyyyyyyyy,YYxxxxxxyXXXXXXyy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 13 13
+11,17,3,39,xyyyyyyyyyy,YYYxxxxxyXXXXXyyy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13 13 13
+11,17,4,37,xyyyyyyyyyy,YYYYxxxxyXXXXyyyy,2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13 13 13
+11,17,5,35,xyyyyyyyyyy,YYYYYxxxyXXXyyyyy,2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13 13 13
+11,17,6,33,xyyyyyyyyyy,YYYYYYxxyXXyyyyyy,2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13 13 13
+11,17,7,31,xyyyyyyyyyy,YYYYYYYxyXyyyyyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 13 13
+11,17,8,29,yyyxyyyyyyy,YYYYYYYXyxyyyyyyy,0 3 3 3 0 2 2 2 2 2 2 2 11 13 13 13 13 13 13 13
+11,17,9,27,yyyxyyyyyyy,YYYYYYYXYxyyyyyyy,0 3 3 0 2 2 2 2 2 2 2 11 13 13 13 13 13 13 13 2 1
+11,17,10,25,xxyXyyyyyyy,YYYYYYYxYXyyyyyyy,2 2 2 2 2 2 2 10 13 13 13 13 13 13 13 2 1
+11,17,11,23,XXyxxxyyyyy,YYYYYXXXYxxxyyyyy,2 2 2 2 2 11 11 11 13 13 13 13 13 2 1
+12,1,0,14,xyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2
+12,1,1,12,xyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 1
+12,3,0,18,xyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 10
+12,3,1,16,yyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 0 11
+12,3,2,14,yyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+12,3,3,12,xyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 10 2 1
+12,5,0,22,xyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 10 10
+12,5,1,20,xyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 10 13
+12,5,2,18,yyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+12,5,3,16,yyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+12,5,4,14,xyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 10 13 2 1
+12,5,5,12,xyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 10 10 2 1
+12,7,0,26,xyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 10 10 10
+12,7,1,24,xyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 10 10 13
+12,7,2,22,xyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13
+12,7,3,20,yyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+12,7,4,18,yyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+12,7,5,16,xyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 10 13 13 2 1
+12,7,6,14,xyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 10 10 13 2 1
+12,7,7,12,xyyyyxxxyXXX,xxxYXXX,2 2 2 2 10 10 10 2 1
+12,9,0,30,xyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+12,9,1,28,xyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+12,9,2,26,xyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+12,9,3,24,xyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+12,9,4,22,yyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+12,9,5,20,yyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+12,9,6,18,xyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 10 13 13 13 2 1
+12,9,7,16,xyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 10 10 13 13 2 1
+12,9,8,14,xyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 10 10 10 13 2 1
+12,9,9,12,xyyxxxxyXXXX,xxxxYXXXX,2 2 10 10 10 10 2 1
+12,11,0,34,xyyyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10
+12,11,1,32,xyyyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13
+12,11,2,30,xyyyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13
+12,11,3,28,xyyyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13
+12,11,4,26,xyyyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13
+12,11,5,24,yyyyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+12,11,6,22,yyyyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+12,11,7,20,xyyyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13 2 1
+12,11,8,18,xyyyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 2 2 10 10 13 13 13 2 1
+12,11,9,16,xyyxxxyXXXyy,YYxxxYXXXyy,2 2 2 2 10 10 10 13 13 2 1
+12,11,10,14,xyxxxxyXXXXy,YxxxxYXXXXy,2 2 10 10 10 10 13 2 1
+12,11,11,12,xxxxxxyXXXXX,xxxxxYXXXXX,10 10 10 10 10 2 1
+12,13,0,38,xyyyyyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10
+12,13,1,36,xyyyyyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13
+12,13,2,34,xyyyyyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13
+12,13,3,32,xyyyyyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13
+12,13,4,30,xyyyyyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13
+12,13,5,28,xyyyyyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13
+12,13,6,26,yyyyyyxyyyyy,YYYYYXyxyyyyy,0 3 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+12,13,7,24,yyyyyyxyyyyy,YYYYYXYxyyyyy,0 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+12,13,8,22,xyyyxyXyyyyy,YYYYYxYXyyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13 13 2 1
+12,13,9,20,xyyxxyXXyyyy,YYYYxxYXXyyyy,2 2 2 2 2 2 10 10 13 13 13 13 2 1
+12,13,10,18,xyxxxyXXXyyy,YYYxxxYXXXyyy,2 2 2 2 10 10 10 13 13 13 2 1
+12,13,11,16,xxxxxyXXXXyy,YYxxxxYXXXXyy,2 2 10 10 10 10 13 13 2 1
+12,13,12,14,XXXXXyxxxxxx,XXXXXXYxxxxxx,11 11 11 11 11 11 2 1
+12,15,0,42,xyyyyyyyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10
+12,15,1,40,xyyyyyyyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 13
+12,15,2,38,xyyyyyyyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13 13
+12,15,3,36,xyyyyyyyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13 13
+12,15,4,34,xyyyyyyyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13 13
+12,15,5,32,xyyyyyyyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13 13
+12,15,6,30,xyyyyyyyyyyy,YYYYYYxyXyyyyyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 13
+12,15,7,28,yyyyyxyyyyyy,YYYYYYXyxyyyyyy,0 3 3 3 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13
+12,15,8,26,yyyyyxyyyyyy,YYYYYYXYxyyyyyy,0 3 3 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13 2 1
+12,15,9,24,xyyxyXyyyyyy,YYYYYYxYXyyyyyy,2 2 2 2 2 2 2 2 10 13 13 13 13 13 13 2 1
+12,15,10,22,xyxxyXXyyyyy,YYYYYxxYXXyyyyy,2 2 2 2 2 2 10 10 13 13 13 13 13 2 1
+12,15,11,20,xxxxyXXXyyyy,YYYYxxxYXXXyyyy,2 2 2 2 10 10 10 13 13 13 13 2 1
+12,15,12,18,XXXXyxxxxxyy,YYXXXXXYxxxxxyy,2 2 11 11 11 11 11 13 13 2 1
+13,1,0,15,xyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2
+13,1,1,13,xyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 1
+13,2,0,17,YYYYYYxyyyyyy,yx,4 9 9 9 9 9 9
+13,2,1,15,yyyyyyxYYYYYY,yx,4 8 8 8 8 8 8
+13,2,2,13,YYYYYxyyyyyyx,XY,4 9 9 9 9 9 2 1
+13,3,0,19,xyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 10
+13,3,1,17,yyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+13,3,2,15,yyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+13,3,3,13,xyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 10 2 1
+13,4,0,21,yyyyyyxYYYYYY,Xyxx,4 8 8 8 8 8 8 11
+13,4,1,19,YYYYYYxyyyyyy,Yxyy,1 5 1 9 9 9 9 9 9 13
+13,4,2,17,yyyyyyxYYYYYY,yyxY,4 8 8 8 8 8 8 12
+13,4,3,15,YYYYYxyyyyxyy,YYXy,1 5 1 9 9 9 9 9 13 2 1
+13,4,4,13,yyyyxYYYYXyxx,XXYx,4 8 8 8 8 11 2 1
+13,5,0,23,xyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10
+13,5,1,21,xyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 10 13
+13,5,2,19,yyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+13,5,3,17,yyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+13,5,4,15,xyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 10 13 2 1
+13,5,5,13,xyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 10 10 2 1
+13,6,0,25,yyyyyyxYYYYYY,XXyxxx,4 8 8 8 8 8 8 11 11
+13,6,1,23,yyyyyyxYYYYYY,yXyxxY,4 8 8 8 8 8 8 11 12
+13,6,2,21,YYYYYYxyyyyyy,YYxyyy,1 5 1 9 9 9 9 9 9 13 13
+13,6,3,19,yyyyyyxYYYYYY,yyyxYY,4 8 8 8 8 8 8 12 12
+13,6,4,17,YYYYYxyyyxyyy,YYYXyy,1 5 1 9 9 9 9 9 13 13 2 1
+13,6,5,15,yyyyxYYYXyxxY,yXXYxY,4 8 8 8 8 11 12 2 1
+13,6,6,13,yyyxYYYXXyxxx,XXXYxx,4 8 8 8 11 11 2 1
+13,7,0,27,xyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+13,7,1,25,xyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+13,7,2,23,xyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+13,7,3,21,yyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+13,7,4,19,yyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+13,7,5,17,xyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 10 13 13 2 1
+13,7,6,15,xyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 10 10 13 2 1
+13,7,7,13,xyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 10 10 10 2 1
+13,8,0,29,yyyyyyxYYYYYY,XXXyxxxx,4 8 8 8 8 8 8 11 11 11
+13,8,1,27,yyyyyyxYYYYYY,yXXyxxxY,4 8 8 8 8 8 8 11 11 12
+13,8,2,25,yyyyyyxYYYYYY,yyXyxxYY,4 8 8 8 8 8 8 11 12 12
+13,8,3,23,YYYYYYxyyyyyy,YYYxyyyy,1 5 1 9 9 9 9 9 9 13 13 13
+13,8,4,21,yyyyyyxYYYYYY,yyyyxYYY,4 8 8 8 8 8 8 12 12 12
+13,8,5,19,YYYYYxyyxyyyy,YYYYXyyy,1 5 1 9 9 9 9 9 13 13 13 2 1
+13,8,6,17,yyyyxYYXyxxYY,yyXXYxYY,4 8 8 8 8 11 12 12 2 1
+13,8,7,15,yyyxYYXXyxxxY,yXXXYxxY,4 8 8 8 11 11 12 2 1
+13,8,8,13,yyxYYXXXyxxxx,XXXXYxxx,4 8 8 11 11 11 2 1
+13,9,0,31,xyyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+13,9,1,29,xyyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+13,9,2,27,xyyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+13,9,3,25,xyyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+13,9,4,23,yyyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+13,9,5,21,yyyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+13,9,6,19,xyyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 2 1
+13,9,7,17,xyyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 2 10 10 13 13 2 1
+13,9,8,15,xyyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 2 10 10 10 13 2 1
+13,9,9,13,xyyyxxxxyXXXX,xxxxYXXXX,2 2 2 10 10 10 10 2 1
+13,10,0,33,yyyyyyxYYYYYY,XXXXyxxxxx,4 8 8 8 8 8 8 11 11 11 11
+13,10,1,31,yyyyyyxYYYYYY,yXXXyxxxxY,4 8 8 8 8 8 8 11 11 11 12
+13,10,2,29,yyyyyyxYYYYYY,yyXXyxxxYY,4 8 8 8 8 8 8 11 11 12 12
+13,10,3,27,yyyyyyxYYYYYY,yyyXyxxYYY,4 8 8 8 8 8 8 11 12 12 12
+13,10,4,25,YYYYYYxyyyyyy,YYYYxyyyyy,1 5 1 9 9 9 9 9 9 13 13 13 13
+13,10,5,23,yyyyyyxYYYYYY,yyyyyxYYYY,4 8 8 8 8 8 8 12 12 12 12
+13,10,6,21,YYYYYxyxyyyyy,YYYYYXyyyy,1 5 1 9 9 9 9 9 13 13 13 13 2 1
+13,10,7,19,yyyyxYXyxxYYY,yyyXXYxYYY,4 8 8 8 8 11 12 12 12 2 1
+13,10,8,17,yyyxYXXyxxxYY,yyXXXYxxYY,4 8 8 8 11 11 12 12 2 1
+13,10,9,15,yyxYXXXyxxxxY,yXXXXYxxxY,4 8 8 11 11 11 12 2 1
+13,10,10,13,yxYXXXXyxxxxx,XXXXXYxxxx,4 8 11 11 11 11 2 1
+13,11,0,35,xyyyyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10
+13,11,1,33,xyyyyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13
+13,11,2,31,xyyyyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13
+13,11,3,29,xyyyyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13
+13,11,4,27,xyyyyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13
+13,11,5,25,yyyyyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+13,11,6,23,yyyyyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+13,11,7,21,xyyyyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 13 2 1
+13,11,8,19,xyyyyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 2 2 2 10 10 13 13 13 2 1
+13,11,9,17,xyyyxxxyXXXyy,YYxxxYXXXyy,2 2 2 2 2 10 10 10 13 13 2 1
+13,11,10,15,xyyxxxxyXXXXy,YxxxxYXXXXy,2 2 2 10 10 10 10 13 2 1
+13,11,11,13,xyxxxxxyXXXXX,xxxxxYXXXXX,2 10 10 10 10 10 2 1
+13,12,0,37,yyyyyyxYYYYYY,XXXXXyxxxxxx,4 8 8 8 8 8 8 11 11 11 11 11
+13,12,1,35,yyyyyyxYYYYYY,yXXXXyxxxxxY,4 8 8 8 8 8 8 11 11 11 11 12
+13,12,2,33,yyyyyyxYYYYYY,yyXXXyxxxxYY,4 8 8 8 8 8 8 11 11 11 12 12
+13,12,3,31,yyyyyyxYYYYYY,yyyXXyxxxYYY,4 8 8 8 8 8 8 11 11 12 12 12
+13,12,4,29,yyyyyyxYYYYYY,yyyyXyxxYYYY,4 8 8 8 8 8 8 11 12 12 12 12
+13,12,5,27,YYYYYYxyyyyyy,YYYYYxyyyyyy,1 5 1 9 9 9 9 9 9 13 13 13 13 13
+13,12,6,25,yyyyyyxYYYYYY,yyyyyyxYYYYY,4 8 8 8 8 8 8 12 12 12 12 12
+13,12,7,23,yyyyyxyxYYYYY,yyyyyXYYYYYY,4 8 8 8 8 8 12 12 12 12 12 2 1
+13,12,8,21,yyyyxyyxYYYYY,yyyyyXYYYYYY,4 8 8 8 8 12 12 12 12 12 2 1
+13,12,9,19,yyyxyyyxYYYYY,yyyyyXYYYYYY,4 8 8 8 12 12 12 12 12 2 1
+13,12,10,17,yyxyyyyxYYYYY,yyyyyXYYYYYY,4 8 8 12 12 12 12 12 2 1
+13,12,11,15,yxyyyyyxYYYYY,yyyyyXYYYYYY,4 8 12 12 12 12 12 2 1
+13,12,12,13,xyyyyyyxYYYYY,yyyyyXYYYYYY,4 12 12 12 12 12 2 1
+13,13,0,39,xyyyyyyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10
+13,13,1,37,xyyyyyyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13
+13,13,2,35,xyyyyyyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13
+13,13,3,33,xyyyyyyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13
+13,13,4,31,xyyyyyyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13
+13,13,5,29,xyyyyyyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13
+13,13,6,27,yyyyyyyxyyyyy,YYYYYXyxyyyyy,0 3 3 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+13,13,7,25,yyyyyyyxyyyyy,YYYYYXYxyyyyy,0 3 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+13,13,8,23,xyyyyxyXyyyyy,YYYYYxYXyyyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 2 1
+13,13,9,21,xyyyxxyXXyyyy,YYYYxxYXXyyyy,2 2 2 2 2 2 2 10 10 13 13 13 13 2 1
+13,13,10,19,xyyxxxyXXXyyy,YYYxxxYXXXyyy,2 2 2 2 2 10 10 10 13 13 13 2 1
+13,13,11,17,xyxxxxyXXXXyy,YYxxxxYXXXXyy,2 2 2 10 10 10 10 13 13 2 1
+13,13,12,15,xxxxxxyXXXXXy,YxxxxxYXXXXXy,2 10 10 10 10 10 13 2 1
+13,14,0,41,yyyyyyxYYYYYY,XXXXXXyxxxxxxx,4 8 8 8 8 8 8 11 11 11 11 11 11
+13,14,1,39,yyyyyyxYYYYYY,yXXXXXyxxxxxxY,4 8 8 8 8 8 8 11 11 11 11 11 12
+13,14,2,37,yyyyyyxYYYYYY,yyXXXXyxxxxxYY,4 8 8 8 8 8 8 11 11 11 11 12 12
+13,14,3,35,yyyyyyxYYYYYY,yyyXXXyxxxxYYY,4 8 8 8 8 8 8 11 11 11 12 12 12
+13,14,4,33,yyyyyyxYYYYYY,yyyyXXyxxxYYYY,4 8 8 8 8 8 8 11 11 12 12 12 12
+13,14,5,31,yyyyyyxYYYYYY,yyyyyXyxxYYYYY,4 8 8 8 8 8 8 11 12 12 12 12 12
+13,14,6,29,yyyyyyxYYYYYY,yyyyyyyxYYYYYY,4 8 8 8 8 8 8 12 12 12 12 12 12
+13,14,7,27,yyyyyyxYYYYYY,yyyyyyXXXYYYYY,5 5 5 8 8 12 8 12 8 12 8 12 8 12
+13,14,8,25,yyyyyyxxYYYYY,yyyyyXXYxYYYYY,4 8 8 8 8 8 11 12 12 12 12 12 2 1
+13,14,9,23,yyyyXyxxxYYYY,yyyyXXXYxxYYYY,4 8 8 8 8 11 11 12 12 12 12 2 1
+13,14,10,21,yyyXXyxxxxYYY,yyyXXXXYxxxYYY,4 8 8 8 11 11 11 12 12 12 2 1
+13,14,11,19,yyXXXyxxxxxYY,yyXXXXXYxxxxYY,4 8 8 11 11 11 11 12 12 2 1
+13,14,12,17,yXXXXyxxxxxxY,yXXXXXXYxxxxxY,4 8 11 11 11 11 11 12 2 1
+13,14,13,15,XXXXXyxxxxxxx,XXXXXXXYxxxxxx,4 11 11 11 11 11 11 2 1
+13,15,0,43,xyyyyyyyyyyyy,xxxxxxxyXXXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 10
+13,15,1,41,xyyyyyyyyyyyy,YxxxxxxyXXXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10 13
+13,15,2,39,xyyyyyyyyyyyy,YYxxxxxyXXXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13 13
+13,15,3,37,xyyyyyyyyyyyy,YYYxxxxyXXXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13 13
+13,15,4,35,xyyyyyyyyyyyy,YYYYxxxyXXXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13 13
+13,15,5,33,xyyyyyyyyyyyy,YYYYYxxyXXyyyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13 13
+13,15,6,31,xyyyyyyyyyyyy,YYYYYYxyXyyyyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 13
+13,15,7,29,yyyyyyxyyyyyy,YYYYYYXyxyyyyyy,0 3 3 3 3 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13
+13,15,8,27,yyyyyyxyyyyyy,YYYYYYXYxyyyyyy,0 3 3 3 3 3 0 2 2 2 2 2 2 11 13 13 13 13 13 13 2 1
+13,15,9,25,xyyyxyXyyyyyy,YYYYYYxYXyyyyyy,2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 13 2 1
+13,15,10,23,xyyxxyXXyyyyy,YYYYYxxYXXyyyyy,2 2 2 2 2 2 2 10 10 13 13 13 13 13 2 1
+13,15,11,21,xyxxxyXXXyyyy,YYYYxxxYXXXyyyy,2 2 2 2 2 10 10 10 13 13 13 13 2 1
+13,15,12,19,xxxxxyXXXXyyy,YYYxxxxYXXXXyyy,2 2 2 10 10 10 10 13 13 13 2 1
+13,15,13,17,XXXXXyxxxxxxy,YXXXXXXYxxxxxxy,2 11 11 11 11 11 11 13 2 1
+14,1,0,16,xyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2
+14,1,1,14,xyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 1
+14,3,0,20,xyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 10
+14,3,1,18,yyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+14,3,2,16,yyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+14,3,3,14,xyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 10 2 1
+14,5,0,24,xyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+14,5,1,22,xyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+14,5,2,20,yyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+14,5,3,18,yyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+14,5,4,16,xyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 10 13 2 1
+14,5,5,14,xyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 10 10 2 1
+14,7,0,28,xyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+14,7,1,26,xyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+14,7,2,24,xyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+14,7,3,22,yyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+14,7,4,20,yyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+14,7,5,18,xyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+14,7,6,16,xyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 10 10 13 2 1
+14,7,7,14,xyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 10 10 10 2 1
+14,9,0,32,xyyyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+14,9,1,30,xyyyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+14,9,2,28,xyyyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+14,9,3,26,xyyyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+14,9,4,24,yyyyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+14,9,5,22,yyyyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+14,9,6,20,xyyyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13 2 1
+14,9,7,18,xyyyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 2 2 10 10 13 13 2 1
+14,9,8,16,xyyyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 2 2 10 10 10 13 2 1
+14,9,9,14,xyyyyxxxxyXXXX,xxxxYXXXX,2 2 2 2 10 10 10 10 2 1
+14,11,0,36,xyyyyyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10
+14,11,1,34,xyyyyyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13
+14,11,2,32,xyyyyyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13
+14,11,3,30,xyyyyyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13
+14,11,4,28,xyyyyyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13
+14,11,5,26,yyyyyyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+14,11,6,24,yyyyyyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+14,11,7,22,xyyyyyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 2 1
+14,11,8,20,xyyyyyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 2 2 2 2 10 10 13 13 13 2 1
+14,11,9,18,xyyyyxxxyXXXyy,YYxxxYXXXyy,2 2 2 2 2 2 10 10 10 13 13 2 1
+14,11,10,16,xyyyxxxxyXXXXy,YxxxxYXXXXy,2 2 2 2 10 10 10 10 13 2 1
+14,11,11,14,xyyxxxxxyXXXXX,xxxxxYXXXXX,2 2 10 10 10 10 10 2 1
+14,13,0,40,xyyyyyyyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10
+14,13,1,38,xyyyyyyyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13
+14,13,2,36,xyyyyyyyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13
+14,13,3,34,xyyyyyyyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13
+14,13,4,32,xyyyyyyyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13
+14,13,5,30,xyyyyyyyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13
+14,13,6,28,yyyyyyyyxyyyyy,YYYYYXyxyyyyy,0 3 3 3 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+14,13,7,26,yyyyyyyyxyyyyy,YYYYYXYxyyyyy,0 3 3 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+14,13,8,24,xyyyyyxyXyyyyy,YYYYYxYXyyyyy,2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 2 1
+14,13,9,22,xyyyyxxyXXyyyy,YYYYxxYXXyyyy,2 2 2 2 2 2 2 2 10 10 13 13 13 13 2 1
+14,13,10,20,xyyyxxxyXXXyyy,YYYxxxYXXXyyy,2 2 2 2 2 2 10 10 10 13 13 13 2 1
+14,13,11,18,xyyxxxxyXXXXyy,YYxxxxYXXXXyy,2 2 2 2 10 10 10 10 13 13 2 1
+14,13,12,16,xyxxxxxyXXXXXy,YxxxxxYXXXXXy,2 2 10 10 10 10 10 13 2 1
+14,13,13,14,xxxxxxxyXXXXXX,xxxxxxYXXXXXX,10 10 10 10 10 10 2 1
+15,1,0,17,xyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2
+15,1,1,15,xyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+15,2,0,19,YYYYYYYxyyyyyyy,yx,4 9 9 9 9 9 9 9
+15,2,1,17,yyyyyyyxYYYYYYY,yx,4 8 8 8 8 8 8 8
+15,2,2,15,YYYYYYxyyyyyyyx,XY,4 9 9 9 9 9 9 2 1
+15,3,0,21,xyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+15,3,1,19,yyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+15,3,2,17,yyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+15,3,3,15,xyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 10 2 1
+15,4,0,23,yyyyyyyxYYYYYYY,Xyxx,4 8 8 8 8 8 8 8 11
+15,4,1,21,YYYYYYYxyyyyyyy,Yxyy,1 5 1 9 9 9 9 9 9 9 13
+15,4,2,19,yyyyyyyxYYYYYYY,yyxY,4 8 8 8 8 8 8 8 12
+15,4,3,17,YYYYYYxyyyyyxyy,YYXy,1 5 1 9 9 9 9 9 9 13 2 1
+15,4,4,15,yyyyyxYYYYYXyxx,XXYx,4 8 8 8 8 8 11 2 1
+15,5,0,25,xyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+15,5,1,23,xyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+15,5,2,21,yyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+15,5,3,19,yyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+15,5,4,17,xyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+15,5,5,15,xyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 10 10 2 1
+15,6,0,27,yyyyyyyxYYYYYYY,XXyxxx,4 8 8 8 8 8 8 8 11 11
+15,6,1,25,yyyyyyyxYYYYYYY,yXyxxY,4 8 8 8 8 8 8 8 11 12
+15,6,2,23,YYYYYYYxyyyyyyy,YYxyyy,1 5 1 9 9 9 9 9 9 9 13 13
+15,6,3,21,yyyyyyyxYYYYYYY,yyyxYY,4 8 8 8 8 8 8 8 12 12
+15,6,4,19,YYYYYYxyyyyxyyy,YYYXyy,1 5 1 9 9 9 9 9 9 13 13 2 1
+15,6,5,17,yyyyyxYYYYXyxxY,yXXYxY,4 8 8 8 8 8 11 12 2 1
+15,6,6,15,yyyyxYYYYXXyxxx,XXXYxx,4 8 8 8 8 11 11 2 1
+15,7,0,29,xyyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+15,7,1,27,xyyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+15,7,2,25,xyyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+15,7,3,23,yyyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+15,7,4,21,yyyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+15,7,5,19,xyyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+15,7,6,17,xyyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 2 10 10 13 2 1
+15,7,7,15,xyyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 2 10 10 10 2 1
+15,8,0,31,yyyyyyyxYYYYYYY,XXXyxxxx,4 8 8 8 8 8 8 8 11 11 11
+15,8,1,29,yyyyyyyxYYYYYYY,yXXyxxxY,4 8 8 8 8 8 8 8 11 11 12
+15,8,2,27,yyyyyyyxYYYYYYY,yyXyxxYY,4 8 8 8 8 8 8 8 11 12 12
+15,8,3,25,YYYYYYYxyyyyyyy,YYYxyyyy,1 5 1 9 9 9 9 9 9 9 13 13 13
+15,8,4,23,yyyyyyyxYYYYYYY,yyyyxYYY,4 8 8 8 8 8 8 8 12 12 12
+15,8,5,21,YYYYYYxyyyxyyyy,YYYYXyyy,1 5 1 9 9 9 9 9 9 13 13 13 2 1
+15,8,6,19,yyyyyxYYYXyxxYY,yyXXYxYY,4 8 8 8 8 8 11 12 12 2 1
+15,8,7,17,yyyyxYYYXXyxxxY,yXXXYxxY,4 8 8 8 8 11 11 12 2 1
+15,8,8,15,yyyxYYYXXXyxxxx,XXXXYxxx,4 8 8 8 11 11 11 2 1
+15,9,0,33,xyyyyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+15,9,1,31,xyyyyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+15,9,2,29,xyyyyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+15,9,3,27,xyyyyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+15,9,4,25,yyyyyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+15,9,5,23,yyyyyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+15,9,6,21,xyyyyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 2 1
+15,9,7,19,xyyyyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 2 2 2 10 10 13 13 2 1
+15,9,8,17,xyyyyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 2 2 2 10 10 10 13 2 1
+15,9,9,15,xyyyyyxxxxyXXXX,xxxxYXXXX,2 2 2 2 2 10 10 10 10 2 1
+15,10,0,35,yyyyyyyxYYYYYYY,XXXXyxxxxx,4 8 8 8 8 8 8 8 11 11 11 11
+15,10,1,33,yyyyyyyxYYYYYYY,yXXXyxxxxY,4 8 8 8 8 8 8 8 11 11 11 12
+15,10,2,31,yyyyyyyxYYYYYYY,yyXXyxxxYY,4 8 8 8 8 8 8 8 11 11 12 12
+15,10,3,29,yyyyyyyxYYYYYYY,yyyXyxxYYY,4 8 8 8 8 8 8 8 11 12 12 12
+15,10,4,27,YYYYYYYxyyyyyyy,YYYYxyyyyy,1 5 1 9 9 9 9 9 9 9 13 13 13 13
+15,10,5,25,yyyyyyyxYYYYYYY,yyyyyxYYYY,4 8 8 8 8 8 8 8 12 12 12 12
+15,10,6,23,YYYYYYxyyxyyyyy,YYYYYXyyyy,1 5 1 9 9 9 9 9 9 13 13 13 13 2 1
+15,10,7,21,yyyyyxYYXyxxYYY,yyyXXYxYYY,4 8 8 8 8 8 11 12 12 12 2 1
+15,10,8,19,yyyyxYYXXyxxxYY,yyXXXYxxYY,4 8 8 8 8 11 11 12 12 2 1
+15,10,9,17,yyyxYYXXXyxxxxY,yXXXXYxxxY,4 8 8 8 11 11 11 12 2 1
+15,10,10,15,yyxYYXXXXyxxxxx,XXXXXYxxxx,4 8 8 11 11 11 11 2 1
+15,11,0,37,xyyyyyyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10
+15,11,1,35,xyyyyyyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13
+15,11,2,33,xyyyyyyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13
+15,11,3,31,xyyyyyyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13
+15,11,4,29,xyyyyyyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13
+15,11,5,27,yyyyyyyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+15,11,6,25,yyyyyyyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+15,11,7,23,xyyyyyyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 2 1
+15,11,8,21,xyyyyyyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 2 2 2 2 2 10 10 13 13 13 2 1
+15,11,9,19,xyyyyyxxxyXXXyy,YYxxxYXXXyy,2 2 2 2 2 2 2 10 10 10 13 13 2 1
+15,11,10,17,xyyyyxxxxyXXXXy,YxxxxYXXXXy,2 2 2 2 2 10 10 10 10 13 2 1
+15,11,11,15,xyyyxxxxxyXXXXX,xxxxxYXXXXX,2 2 2 10 10 10 10 10 2 1
+15,12,0,39,yyyyyyyxYYYYYYY,XXXXXyxxxxxx,4 8 8 8 8 8 8 8 11 11 11 11 11
+15,12,1,37,yyyyyyyxYYYYYYY,yXXXXyxxxxxY,4 8 8 8 8 8 8 8 11 11 11 11 12
+15,12,2,35,yyyyyyyxYYYYYYY,yyXXXyxxxxYY,4 8 8 8 8 8 8 8 11 11 11 12 12
+15,12,3,33,yyyyyyyxYYYYYYY,yyyXXyxxxYYY,4 8 8 8 8 8 8 8 11 11 12 12 12
+15,12,4,31,yyyyyyyxYYYYYYY,yyyyXyxxYYYY,4 8 8 8 8 8 8 8 11 12 12 12 12
+15,12,5,29,YYYYYYYxyyyyyyy,YYYYYxyyyyyy,1 5 1 9 9 9 9 9 9 9 13 13 13 13 13
+15,12,6,27,yyyyyyyxYYYYYYY,yyyyyyxYYYYY,4 8 8 8 8 8 8 8 12 12 12 12 12
+15,12,7,25,YYYYYYxyxyyyyyy,YYYYYYXyyyyy,1 5 1 9 9 9 9 9 9 13 13 13 13 13 2 1
+15,12,8,23,yyyyyxYXyxxYYYY,yyyyXXYxYYYY,4 8 8 8 8 8 11 12 12 12 12 2 1
+15,12,9,21,yyyyxYXXyxxxYYY,yyyXXXYxxYYY,4 8 8 8 8 11 11 12 12 12 2 1
+15,12,10,19,yyyxYXXXyxxxxYY,yyXXXXYxxxYY,4 8 8 8 11 11 11 12 12 2 1
+15,12,11,17,yyxYXXXXyxxxxxY,yXXXXXYxxxxY,4 8 8 11 11 11 11 12 2 1
+15,12,12,15,yxYXXXXXyxxxxxx,XXXXXXYxxxxx,4 8 11 11 11 11 11 2 1
+15,13,0,41,xyyyyyyyyyyyyyy,xxxxxxyXXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 10
+15,13,1,39,xyyyyyyyyyyyyyy,YxxxxxyXXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10 13
+15,13,2,37,xyyyyyyyyyyyyyy,YYxxxxyXXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13 13
+15,13,3,35,xyyyyyyyyyyyyyy,YYYxxxyXXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13 13
+15,13,4,33,xyyyyyyyyyyyyyy,YYYYxxyXXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 13
+15,13,5,31,xyyyyyyyyyyyyyy,YYYYYxyXyyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13
+15,13,6,29,yyyyyyyyyxyyyyy,YYYYYXyxyyyyy,0 3 3 3 3 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13
+15,13,7,27,yyyyyyyyyxyyyyy,YYYYYXYxyyyyy,0 3 3 3 3 3 3 3 3 0 2 2 2 2 2 11 13 13 13 13 13 2 1
+15,13,8,25,xyyyyyyxyXyyyyy,YYYYYxYXyyyyy,2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 13 2 1
+15,13,9,23,xyyyyyxxyXXyyyy,YYYYxxYXXyyyy,2 2 2 2 2 2 2 2 2 10 10 13 13 13 13 2 1
+15,13,10,21,xyyyyxxxyXXXyyy,YYYxxxYXXXyyy,2 2 2 2 2 2 2 10 10 10 13 13 13 2 1
+15,13,11,19,xyyyxxxxyXXXXyy,YYxxxxYXXXXyy,2 2 2 2 2 10 10 10 10 13 13 2 1
+15,13,12,17,xyyxxxxxyXXXXXy,YxxxxxYXXXXXy,2 2 2 10 10 10 10 10 13 2 1
+15,13,13,15,xyxxxxxxyXXXXXX,xxxxxxYXXXXXX,2 10 10 10 10 10 10 2 1
+16,1,0,18,xyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+16,1,1,16,xyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+16,3,0,22,xyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+16,3,1,20,yyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+16,3,2,18,yyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+16,3,3,16,xyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+16,5,0,26,xyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+16,5,1,24,xyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+16,5,2,22,yyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+16,5,3,20,yyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+16,5,4,18,xyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+16,5,5,16,xyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 10 10 2 1
+16,7,0,30,xyyyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+16,7,1,28,xyyyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+16,7,2,26,xyyyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+16,7,3,24,yyyyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+16,7,4,22,yyyyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+16,7,5,20,xyyyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+16,7,6,18,xyyyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 2 2 10 10 13 2 1
+16,7,7,16,xyyyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 2 2 10 10 10 2 1
+16,9,0,34,xyyyyyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+16,9,1,32,xyyyyyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+16,9,2,30,xyyyyyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+16,9,3,28,xyyyyyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+16,9,4,26,yyyyyyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+16,9,5,24,yyyyyyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+16,9,6,22,xyyyyyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 2 1
+16,9,7,20,xyyyyyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 2 2 2 2 10 10 13 13 2 1
+16,9,8,18,xyyyyyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 2 2 2 2 10 10 10 13 2 1
+16,9,9,16,xyyyyyyxxxxyXXXX,xxxxYXXXX,2 2 2 2 2 2 10 10 10 10 2 1
+16,11,0,38,xyyyyyyyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10
+16,11,1,36,xyyyyyyyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13
+16,11,2,34,xyyyyyyyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13
+16,11,3,32,xyyyyyyyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13
+16,11,4,30,xyyyyyyyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13
+16,11,5,28,yyyyyyyyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+16,11,6,26,yyyyyyyyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+16,11,7,24,xyyyyyyyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 2 1
+16,11,8,22,xyyyyyyyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 2 1
+16,11,9,20,xyyyyyyxxxyXXXyy,YYxxxYXXXyy,2 2 2 2 2 2 2 2 10 10 10 13 13 2 1
+16,11,10,18,xyyyyyxxxxyXXXXy,YxxxxYXXXXy,2 2 2 2 2 2 10 10 10 10 13 2 1
+16,11,11,16,xyyyyxxxxxyXXXXX,xxxxxYXXXXX,2 2 2 2 10 10 10 10 10 2 1
+17,1,0,19,xyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+17,1,1,17,xyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+17,2,0,21,YYYYYYYYxyyyyyyyy,yx,4 9 9 9 9 9 9 9 9
+17,2,1,19,yyyyyyyyxYYYYYYYY,yx,4 8 8 8 8 8 8 8 8
+17,2,2,17,YYYYYYYxyyyyyyyyx,XY,4 9 9 9 9 9 9 9 2 1
+17,3,0,23,xyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+17,3,1,21,yyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+17,3,2,19,yyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+17,3,3,17,xyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+17,4,0,25,yyyyyyyyxYYYYYYYY,Xyxx,4 8 8 8 8 8 8 8 8 11
+17,4,1,23,YYYYYYYYxyyyyyyyy,Yxyy,1 5 1 9 9 9 9 9 9 9 9 13
+17,4,2,21,yyyyyyyyxYYYYYYYY,yyxY,4 8 8 8 8 8 8 8 8 12
+17,4,3,19,YYYYYYYxyyyyyyxyy,YYXy,1 5 1 9 9 9 9 9 9 9 13 2 1
+17,4,4,17,yyyyyyxYYYYYYXyxx,XXYx,4 8 8 8 8 8 8 11 2 1
+17,5,0,27,xyyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+17,5,1,25,xyyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+17,5,2,23,yyyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+17,5,3,21,yyyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+17,5,4,19,xyyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+17,5,5,17,xyyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 2 10 10 2 1
+17,6,0,29,yyyyyyyyxYYYYYYYY,XXyxxx,4 8 8 8 8 8 8 8 8 11 11
+17,6,1,27,yyyyyyyyxYYYYYYYY,yXyxxY,4 8 8 8 8 8 8 8 8 11 12
+17,6,2,25,YYYYYYYYxyyyyyyyy,YYxyyy,1 5 1 9 9 9 9 9 9 9 9 13 13
+17,6,3,23,yyyyyyyyxYYYYYYYY,yyyxYY,4 8 8 8 8 8 8 8 8 12 12
+17,6,4,21,YYYYYYYxyyyyyxyyy,YYYXyy,1 5 1 9 9 9 9 9 9 9 13 13 2 1
+17,6,5,19,yyyyyyxYYYYYXyxxY,yXXYxY,4 8 8 8 8 8 8 11 12 2 1
+17,6,6,17,yyyyyxYYYYYXXyxxx,XXXYxx,4 8 8 8 8 8 11 11 2 1
+17,7,0,31,xyyyyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+17,7,1,29,xyyyyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+17,7,2,27,xyyyyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+17,7,3,25,yyyyyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+17,7,4,23,yyyyyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+17,7,5,21,xyyyyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+17,7,6,19,xyyyyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 2 2 2 10 10 13 2 1
+17,7,7,17,xyyyyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 2 2 2 10 10 10 2 1
+17,8,0,33,yyyyyyyyxYYYYYYYY,XXXyxxxx,4 8 8 8 8 8 8 8 8 11 11 11
+17,8,1,31,yyyyyyyyxYYYYYYYY,yXXyxxxY,4 8 8 8 8 8 8 8 8 11 11 12
+17,8,2,29,yyyyyyyyxYYYYYYYY,yyXyxxYY,4 8 8 8 8 8 8 8 8 11 12 12
+17,8,3,27,YYYYYYYYxyyyyyyyy,YYYxyyyy,1 5 1 9 9 9 9 9 9 9 9 13 13 13
+17,8,4,25,yyyyyyyyxYYYYYYYY,yyyyxYYY,4 8 8 8 8 8 8 8 8 12 12 12
+17,8,5,23,YYYYYYYxyyyyxyyyy,YYYYXyyy,1 5 1 9 9 9 9 9 9 9 13 13 13 2 1
+17,8,6,21,yyyyyyxYYYYXyxxYY,yyXXYxYY,4 8 8 8 8 8 8 11 12 12 2 1
+17,8,7,19,yyyyyxYYYYXXyxxxY,yXXXYxxY,4 8 8 8 8 8 11 11 12 2 1
+17,8,8,17,yyyyxYYYYXXXyxxxx,XXXXYxxx,4 8 8 8 8 11 11 11 2 1
+17,9,0,35,xyyyyyyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+17,9,1,33,xyyyyyyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+17,9,2,31,xyyyyyyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+17,9,3,29,xyyyyyyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+17,9,4,27,yyyyyyyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+17,9,5,25,yyyyyyyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+17,9,6,23,xyyyyyyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 2 1
+17,9,7,21,xyyyyyyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 2 1
+17,9,8,19,xyyyyyyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 2 2 2 2 2 10 10 10 13 2 1
+17,9,9,17,xyyyyyyyxxxxyXXXX,xxxxYXXXX,2 2 2 2 2 2 2 10 10 10 10 2 1
+17,10,0,37,yyyyyyyyxYYYYYYYY,XXXXyxxxxx,4 8 8 8 8 8 8 8 8 11 11 11 11
+17,10,1,35,yyyyyyyyxYYYYYYYY,yXXXyxxxxY,4 8 8 8 8 8 8 8 8 11 11 11 12
+17,10,2,33,yyyyyyyyxYYYYYYYY,yyXXyxxxYY,4 8 8 8 8 8 8 8 8 11 11 12 12
+17,10,3,31,yyyyyyyyxYYYYYYYY,yyyXyxxYYY,4 8 8 8 8 8 8 8 8 11 12 12 12
+17,10,4,29,YYYYYYYYxyyyyyyyy,YYYYxyyyyy,1 5 1 9 9 9 9 9 9 9 9 13 13 13 13
+17,10,5,27,yyyyyyyyxYYYYYYYY,yyyyyxYYYY,4 8 8 8 8 8 8 8 8 12 12 12 12
+17,10,6,25,YYYYYYYxyyyxyyyyy,YYYYYXyyyy,1 5 1 9 9 9 9 9 9 9 13 13 13 13 2 1
+17,10,7,23,yyyyyyxYYYXyxxYYY,yyyXXYxYYY,4 8 8 8 8 8 8 11 12 12 12 2 1
+17,10,8,21,yyyyyxYYYXXyxxxYY,yyXXXYxxYY,4 8 8 8 8 8 11 11 12 12 2 1
+17,10,9,19,yyyyxYYYXXXyxxxxY,yXXXXYxxxY,4 8 8 8 8 11 11 11 12 2 1
+17,10,10,17,yyyxYYYXXXXyxxxxx,XXXXXYxxxx,4 8 8 8 11 11 11 11 2 1
+17,11,0,39,xyyyyyyyyyyyyyyyy,xxxxxyXXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 10
+17,11,1,37,xyyyyyyyyyyyyyyyy,YxxxxyXXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10 13
+17,11,2,35,xyyyyyyyyyyyyyyyy,YYxxxyXXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 13
+17,11,3,33,xyyyyyyyyyyyyyyyy,YYYxxyXXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13
+17,11,4,31,xyyyyyyyyyyyyyyyy,YYYYxyXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13
+17,11,5,29,yyyyyyyyyyyyxyyyy,YYYYXyxyyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13
+17,11,6,27,yyyyyyyyyyyyxyyyy,YYYYXYxyyyy,0 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 2 11 13 13 13 13 2 1
+17,11,7,25,xyyyyyyyyyxyXyyyy,YYYYxYXyyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 13 2 1
+17,11,8,23,xyyyyyyyyxxyXXyyy,YYYxxYXXyyy,2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 13 2 1
+17,11,9,21,xyyyyyyyxxxyXXXyy,YYxxxYXXXyy,2 2 2 2 2 2 2 2 2 10 10 10 13 13 2 1
+17,11,10,19,xyyyyyyxxxxyXXXXy,YxxxxYXXXXy,2 2 2 2 2 2 2 10 10 10 10 13 2 1
+17,11,11,17,xyyyyyxxxxxyXXXXX,xxxxxYXXXXX,2 2 2 2 2 10 10 10 10 10 2 1
+18,1,0,20,xyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+18,1,1,18,xyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+18,3,0,24,xyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+18,3,1,22,yyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+18,3,2,20,yyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+18,3,3,18,xyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+18,5,0,28,xyyyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+18,5,1,26,xyyyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+18,5,2,24,yyyyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+18,5,3,22,yyyyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+18,5,4,20,xyyyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+18,5,5,18,xyyyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10 2 1
+18,7,0,32,xyyyyyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+18,7,1,30,xyyyyyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+18,7,2,28,xyyyyyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+18,7,3,26,yyyyyyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+18,7,4,24,yyyyyyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+18,7,5,22,xyyyyyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+18,7,6,20,xyyyyyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 2 1
+18,7,7,18,xyyyyyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 2 2 2 2 10 10 10 2 1
+18,9,0,36,xyyyyyyyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+18,9,1,34,xyyyyyyyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+18,9,2,32,xyyyyyyyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+18,9,3,30,xyyyyyyyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+18,9,4,28,yyyyyyyyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+18,9,5,26,yyyyyyyyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+18,9,6,24,xyyyyyyyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 2 1
+18,9,7,22,xyyyyyyyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 2 1
+18,9,8,20,xyyyyyyyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 2 2 2 2 2 2 10 10 10 13 2 1
+18,9,9,18,xyyyyyyyyxxxxyXXXX,xxxxYXXXX,2 2 2 2 2 2 2 2 10 10 10 10 2 1
+19,1,0,21,xyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+19,1,1,19,xyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+19,2,0,23,YYYYYYYYYxyyyyyyyyy,yx,4 9 9 9 9 9 9 9 9 9
+19,2,1,21,yyyyyyyyyxYYYYYYYYY,yx,4 8 8 8 8 8 8 8 8 8
+19,2,2,19,YYYYYYYYxyyyyyyyyyx,XY,4 9 9 9 9 9 9 9 9 2 1
+19,3,0,25,xyyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+19,3,1,23,yyyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+19,3,2,21,yyyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+19,3,3,19,xyyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+19,4,0,27,yyyyyyyyyxYYYYYYYYY,Xyxx,4 8 8 8 8 8 8 8 8 8 11
+19,4,1,25,YYYYYYYYYxyyyyyyyyy,Yxyy,1 5 1 9 9 9 9 9 9 9 9 9 13
+19,4,2,23,yyyyyyyyyxYYYYYYYYY,yyxY,4 8 8 8 8 8 8 8 8 8 12
+19,4,3,21,YYYYYYYYxyyyyyyyxyy,YYXy,1 5 1 9 9 9 9 9 9 9 9 13 2 1
+19,4,4,19,yyyyyyyxYYYYYYYXyxx,XXYx,4 8 8 8 8 8 8 8 11 2 1
+19,5,0,29,xyyyyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+19,5,1,27,xyyyyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+19,5,2,25,yyyyyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+19,5,3,23,yyyyyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+19,5,4,21,xyyyyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+19,5,5,19,xyyyyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 2 1
+19,6,0,31,yyyyyyyyyxYYYYYYYYY,XXyxxx,4 8 8 8 8 8 8 8 8 8 11 11
+19,6,1,29,yyyyyyyyyxYYYYYYYYY,yXyxxY,4 8 8 8 8 8 8 8 8 8 11 12
+19,6,2,27,YYYYYYYYYxyyyyyyyyy,YYxyyy,1 5 1 9 9 9 9 9 9 9 9 9 13 13
+19,6,3,25,yyyyyyyyyxYYYYYYYYY,yyyxYY,4 8 8 8 8 8 8 8 8 8 12 12
+19,6,4,23,YYYYYYYYxyyyyyyxyyy,YYYXyy,1 5 1 9 9 9 9 9 9 9 9 13 13 2 1
+19,6,5,21,yyyyyyyxYYYYYYXyxxY,yXXYxY,4 8 8 8 8 8 8 8 11 12 2 1
+19,6,6,19,yyyyyyxYYYYYYXXyxxx,XXXYxx,4 8 8 8 8 8 8 11 11 2 1
+19,7,0,33,xyyyyyyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+19,7,1,31,xyyyyyyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+19,7,2,29,xyyyyyyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+19,7,3,27,yyyyyyyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+19,7,4,25,yyyyyyyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+19,7,5,23,xyyyyyyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+19,7,6,21,xyyyyyyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 2 1
+19,7,7,19,xyyyyyyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 2 2 2 2 2 10 10 10 2 1
+19,8,0,35,yyyyyyyyyxYYYYYYYYY,XXXyxxxx,4 8 8 8 8 8 8 8 8 8 11 11 11
+19,8,1,33,yyyyyyyyyxYYYYYYYYY,yXXyxxxY,4 8 8 8 8 8 8 8 8 8 11 11 12
+19,8,2,31,yyyyyyyyyxYYYYYYYYY,yyXyxxYY,4 8 8 8 8 8 8 8 8 8 11 12 12
+19,8,3,29,YYYYYYYYYxyyyyyyyyy,YYYxyyyy,1 5 1 9 9 9 9 9 9 9 9 9 13 13 13
+19,8,4,27,yyyyyyyyyxYYYYYYYYY,yyyyxYYY,4 8 8 8 8 8 8 8 8 8 12 12 12
+19,8,5,25,YYYYYYYYxyyyyyxyyyy,YYYYXyyy,1 5 1 9 9 9 9 9 9 9 9 13 13 13 2 1
+19,8,6,23,yyyyyyyxYYYYYXyxxYY,yyXXYxYY,4 8 8 8 8 8 8 8 11 12 12 2 1
+19,8,7,21,yyyyyyxYYYYYXXyxxxY,yXXXYxxY,4 8 8 8 8 8 8 11 11 12 2 1
+19,8,8,19,yyyyyxYYYYYXXXyxxxx,XXXXYxxx,4 8 8 8 8 8 11 11 11 2 1
+19,9,0,37,xyyyyyyyyyyyyyyyyyy,xxxxyXXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 10
+19,9,1,35,xyyyyyyyyyyyyyyyyyy,YxxxyXXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 13
+19,9,2,33,xyyyyyyyyyyyyyyyyyy,YYxxyXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13
+19,9,3,31,xyyyyyyyyyyyyyyyyyy,YYYxyXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13
+19,9,4,29,yyyyyyyyyyyyyyyxyyy,YYYXyxyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13
+19,9,5,27,yyyyyyyyyyyyyyyxyyy,YYYXYxyyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 2 11 13 13 13 2 1
+19,9,6,25,xyyyyyyyyyyyyxyXyyy,YYYxYXyyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 13 2 1
+19,9,7,23,xyyyyyyyyyyyxxyXXyy,YYxxYXXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 13 2 1
+19,9,8,21,xyyyyyyyyyyxxxyXXXy,YxxxYXXXy,2 2 2 2 2 2 2 2 2 2 2 10 10 10 13 2 1
+19,9,9,19,xyyyyyyyyyxxxxyXXXX,xxxxYXXXX,2 2 2 2 2 2 2 2 2 10 10 10 10 2 1
+20,1,0,22,xyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+20,1,1,20,xyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+20,3,0,26,xyyyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+20,3,1,24,yyyyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+20,3,2,22,yyyyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+20,3,3,20,xyyyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+20,5,0,30,xyyyyyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+20,5,1,28,xyyyyyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+20,5,2,26,yyyyyyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+20,5,3,24,yyyyyyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+20,5,4,22,xyyyyyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+20,5,5,20,xyyyyyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 2 1
+20,7,0,34,xyyyyyyyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+20,7,1,32,xyyyyyyyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+20,7,2,30,xyyyyyyyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+20,7,3,28,yyyyyyyyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+20,7,4,26,yyyyyyyyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+20,7,5,24,xyyyyyyyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+20,7,6,22,xyyyyyyyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 2 1
+20,7,7,20,xyyyyyyyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 2 1
+21,1,0,23,xyyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+21,1,1,21,xyyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+21,2,0,25,YYYYYYYYYYxyyyyyyyyyy,yx,4 9 9 9 9 9 9 9 9 9 9
+21,2,1,23,yyyyyyyyyyxYYYYYYYYYY,yx,4 8 8 8 8 8 8 8 8 8 8
+21,2,2,21,YYYYYYYYYxyyyyyyyyyyx,XY,4 9 9 9 9 9 9 9 9 9 2 1
+21,3,0,27,xyyyyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+21,3,1,25,yyyyyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+21,3,2,23,yyyyyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+21,3,3,21,xyyyyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+21,4,0,29,yyyyyyyyyyxYYYYYYYYYY,Xyxx,4 8 8 8 8 8 8 8 8 8 8 11
+21,4,1,27,YYYYYYYYYYxyyyyyyyyyy,Yxyy,1 5 1 9 9 9 9 9 9 9 9 9 9 13
+21,4,2,25,yyyyyyyyyyxYYYYYYYYYY,yyxY,4 8 8 8 8 8 8 8 8 8 8 12
+21,4,3,23,YYYYYYYYYxyyyyyyyyxyy,YYXy,1 5 1 9 9 9 9 9 9 9 9 9 13 2 1
+21,4,4,21,yyyyyyyyxYYYYYYYYXyxx,XXYx,4 8 8 8 8 8 8 8 8 11 2 1
+21,5,0,31,xyyyyyyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+21,5,1,29,xyyyyyyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+21,5,2,27,yyyyyyyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+21,5,3,25,yyyyyyyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+21,5,4,23,xyyyyyyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+21,5,5,21,xyyyyyyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 2 1
+21,6,0,33,yyyyyyyyyyxYYYYYYYYYY,XXyxxx,4 8 8 8 8 8 8 8 8 8 8 11 11
+21,6,1,31,yyyyyyyyyyxYYYYYYYYYY,yXyxxY,4 8 8 8 8 8 8 8 8 8 8 11 12
+21,6,2,29,YYYYYYYYYYxyyyyyyyyyy,YYxyyy,1 5 1 9 9 9 9 9 9 9 9 9 9 13 13
+21,6,3,27,yyyyyyyyyyxYYYYYYYYYY,yyyxYY,4 8 8 8 8 8 8 8 8 8 8 12 12
+21,6,4,25,YYYYYYYYYxyyyyyyyxyyy,YYYXyy,1 5 1 9 9 9 9 9 9 9 9 9 13 13 2 1
+21,6,5,23,yyyyyyyyxYYYYYYYXyxxY,yXXYxY,4 8 8 8 8 8 8 8 8 11 12 2 1
+21,6,6,21,yyyyyyyxYYYYYYYXXyxxx,XXXYxx,4 8 8 8 8 8 8 8 11 11 2 1
+21,7,0,35,xyyyyyyyyyyyyyyyyyyyy,xxxyXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10
+21,7,1,33,xyyyyyyyyyyyyyyyyyyyy,YxxyXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13
+21,7,2,31,xyyyyyyyyyyyyyyyyyyyy,YYxyXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13
+21,7,3,29,yyyyyyyyyyyyyyyyyyxyy,YYXyxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13
+21,7,4,27,yyyyyyyyyyyyyyyyyyxyy,YYXYxyy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 2 11 13 13 2 1
+21,7,5,25,xyyyyyyyyyyyyyyyxyXyy,YYxYXyy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 13 2 1
+21,7,6,23,xyyyyyyyyyyyyyyxxyXXy,YxxYXXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 13 2 1
+21,7,7,21,xyyyyyyyyyyyyyxxxyXXX,xxxYXXX,2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 10 2 1
+22,1,0,24,xyyyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+22,1,1,22,xyyyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+22,3,0,28,xyyyyyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+22,3,1,26,yyyyyyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+22,3,2,24,yyyyyyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+22,3,3,22,xyyyyyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+22,5,0,32,xyyyyyyyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+22,5,1,30,xyyyyyyyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+22,5,2,28,yyyyyyyyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+22,5,3,26,yyyyyyyyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+22,5,4,24,xyyyyyyyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+22,5,5,22,xyyyyyyyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 2 1
+23,1,0,25,xyyyyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+23,1,1,23,xyyyyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+23,2,0,27,YYYYYYYYYYYxyyyyyyyyyyy,yx,4 9 9 9 9 9 9 9 9 9 9 9
+23,2,1,25,yyyyyyyyyyyxYYYYYYYYYYY,yx,4 8 8 8 8 8 8 8 8 8 8 8
+23,2,2,23,YYYYYYYYYYxyyyyyyyyyyyx,XY,4 9 9 9 9 9 9 9 9 9 9 2 1
+23,3,0,29,xyyyyyyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+23,3,1,27,yyyyyyyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+23,3,2,25,yyyyyyyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+23,3,3,23,xyyyyyyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+23,4,0,31,yyyyyyyyyyyxYYYYYYYYYYY,Xyxx,4 8 8 8 8 8 8 8 8 8 8 8 11
+23,4,1,29,YYYYYYYYYYYxyyyyyyyyyyy,Yxyy,1 5 1 9 9 9 9 9 9 9 9 9 9 9 13
+23,4,2,27,yyyyyyyyyyyxYYYYYYYYYYY,yyxY,4 8 8 8 8 8 8 8 8 8 8 8 12
+23,4,3,25,YYYYYYYYYYxyyyyyyyyyxyy,YYXy,1 5 1 9 9 9 9 9 9 9 9 9 9 13 2 1
+23,4,4,23,yyyyyyyyyxYYYYYYYYYXyxx,XXYx,4 8 8 8 8 8 8 8 8 8 11 2 1
+23,5,0,33,xyyyyyyyyyyyyyyyyyyyyyy,xxyXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10
+23,5,1,31,xyyyyyyyyyyyyyyyyyyyyyy,YxyXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13
+23,5,2,29,yyyyyyyyyyyyyyyyyyyyyxy,YXyxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13
+23,5,3,27,yyyyyyyyyyyyyyyyyyyyyxy,YXYxy,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 2 11 13 2 1
+23,5,4,25,xyyyyyyyyyyyyyyyyyyxyXy,YxYXy,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 13 2 1
+23,5,5,23,xyyyyyyyyyyyyyyyyyxxyXX,xxYXX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 10 2 1
+24,1,0,26,xyyyyyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+24,1,1,24,xyyyyyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+24,3,0,30,xyyyyyyyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+24,3,1,28,yyyyyyyyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+24,3,2,26,yyyyyyyyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+24,3,3,24,xyyyyyyyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+25,1,0,27,xyyyyyyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+25,1,1,25,xyyyyyyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+25,2,0,29,YYYYYYYYYYYYxyyyyyyyyyyyy,yx,4 9 9 9 9 9 9 9 9 9 9 9 9
+25,2,1,27,yyyyyyyyyyyyxYYYYYYYYYYYY,yx,4 8 8 8 8 8 8 8 8 8 8 8 8
+25,2,2,25,YYYYYYYYYYYxyyyyyyyyyyyyx,XY,4 9 9 9 9 9 9 9 9 9 9 9 2 1
+25,3,0,31,xyyyyyyyyyyyyyyyyyyyyyyyy,xyX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10
+25,3,1,29,yyyyyyyyyyyyyyyyyyyyyyyyx,Xyx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11
+25,3,2,27,yyyyyyyyyyyyyyyyyyyyyyyyx,XYx,0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 11 2 1
+25,3,3,25,xyyyyyyyyyyyyyyyyyyyyyxyX,xYX,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 10 2 1
+26,1,0,28,xyyyyyyyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+26,1,1,26,xyyyyyyyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1
+27,1,0,29,xyyyyyyyyyyyyyyyyyyyyyyyyyy,y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+27,1,1,27,xyyyyyyyyyyyyyyyyyyyyyyyyyy,Y,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1

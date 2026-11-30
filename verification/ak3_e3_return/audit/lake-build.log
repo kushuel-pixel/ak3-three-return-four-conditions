@@ -1,0 +1,500 @@
+⚠ [9047/9066] Built Verify.AK3Nonconjugacy.Length (2.0s)
+warning: Verify/AK3Nonconjugacy/Length.lean: imports `Mathlib.GroupTheory.HNNExtension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Verify/AK3Nonconjugacy/Length.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace Candidate.AK3Nonconjugacy`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [9048/9066] Built Verify.Basic (5.2s)
+warning: Verify/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Verify/Basic.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open FreeGroup`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: Verify/Basic.lean:26:0: 'Verify.conj_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9049/9066] Built Verify.ResearchWords (5.7s)
+info: Verify/ResearchWords.lean:90:0: 'Verify.ResearchWords.uFamily_three' depends on axioms: [propext, Quot.sound]
+info: Verify/ResearchWords.lean:91:0: 'Verify.ResearchWords.vFamily_three' depends on axioms: [propext, Quot.sound]
+info: Verify/ResearchWords.lean:92:0: 'Verify.ResearchWords.conj_family' depends on axioms: [propext, Quot.sound]
+info: Verify/ResearchWords.lean:93:0: 'Verify.ResearchWords.conj_family_three' depends on axioms: [propext, Quot.sound]
+info: Verify/ResearchWords.lean:94:0: 'Verify.ResearchWords.conj_example_as_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/ResearchWords.lean:96:0: 'Verify.ResearchWords.prefix_product' depends on axioms: [propext, Quot.sound]
+info: Verify/ResearchWords.lean:97:0: 'Verify.ResearchWords.c_expansion' depends on axioms: [propext, Quot.sound]
+info: Verify/ResearchWords.lean:99:0: 'Verify.ResearchWords.e_prefix_inverse_expansion' depends on axioms: [propext, Quot.sound]
+ℹ [9050/9066] Built Verify.ReducedWords (6.9s)
+info: Verify/ReducedWords.lean:109:0: 'Verify.WordTools.mk_replicate' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedWords.lean:110:0: 'Verify.WordTools.reduced_replicate_append' depends on axioms: [propext]
+info: Verify/ReducedWords.lean:111:0: 'Verify.WordTools.word_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/ReducedWords.lean:112:0: 'Verify.ReducedWords.mk_bWord' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedWords.lean:113:0: 'Verify.ReducedWords.bWord_length' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedWords.lean:114:0: 'Verify.ReducedWords.bWord_reduced' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedWords.lean:115:0: 'Verify.ReducedWords.b_toWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/ReducedWords.lean:116:0: 'Verify.ReducedWords.b_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/ReducedWords.lean:117:0: 'Verify.ReducedWords.small_example_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9051/9066] Built Verify.ReducedC (7.1s)
+info: Verify/ReducedC.lean:90:0: 'Verify.ReducedC.mk_cCore' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedC.lean:91:0: 'Verify.ReducedC.cCore_length' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedC.lean:92:0: 'Verify.ReducedC.cCore_reduced' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedC.lean:93:0: 'Verify.ReducedC.mk_cWord' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedC.lean:94:0: 'Verify.ReducedC.cWord_length' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedC.lean:95:0: 'Verify.ReducedC.cWord_reduced' depends on axioms: [propext, Quot.sound]
+info: Verify/ReducedC.lean:96:0: 'Verify.ReducedC.c_toWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/ReducedC.lean:97:0: 'Verify.ReducedC.c_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9052/9066] Built Verify.QGroup (14s)
+info: Verify/QGroup.lean:161:0: 'Verify.QModel.Q' does not depend on any axioms
+info: Verify/QGroup.lean:162:0: 'Verify.QModel.coordinates' does not depend on any axioms
+info: Verify/QGroup.lean:163:0: 'Verify.QModel.instMulQ' does not depend on any axioms
+info: Verify/QGroup.lean:164:0: 'Verify.QModel.instOneQ' does not depend on any axioms
+info: Verify/QGroup.lean:165:0: 'Verify.QModel.instInvQ' does not depend on any axioms
+info: Verify/QGroup.lean:166:0: 'Verify.QModel.instGroupQ' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:167:0: 'Verify.QModel.mul_a' does not depend on any axioms
+info: Verify/QGroup.lean:168:0: 'Verify.QModel.mul_b' does not depend on any axioms
+info: Verify/QGroup.lean:169:0: 'Verify.QModel.mul_c' does not depend on any axioms
+info: Verify/QGroup.lean:170:0: 'Verify.QModel.one_a' does not depend on any axioms
+info: Verify/QGroup.lean:171:0: 'Verify.QModel.one_b' does not depend on any axioms
+info: Verify/QGroup.lean:172:0: 'Verify.QModel.one_c' does not depend on any axioms
+info: Verify/QGroup.lean:173:0: 'Verify.QModel.inv_a' does not depend on any axioms
+info: Verify/QGroup.lean:174:0: 'Verify.QModel.inv_b' does not depend on any axioms
+info: Verify/QGroup.lean:175:0: 'Verify.QModel.inv_c' does not depend on any axioms
+info: Verify/QGroup.lean:176:0: 'Verify.QModel.mul_coordinates' does not depend on any axioms
+info: Verify/QGroup.lean:177:0: 'Verify.QModel.inv_coordinates' does not depend on any axioms
+info: Verify/QGroup.lean:178:0: 'Verify.QModel.conj_a' depends on axioms: [propext]
+info: Verify/QGroup.lean:179:0: 'Verify.QModel.conj_b' depends on axioms: [propext]
+info: Verify/QGroup.lean:180:0: 'Verify.QModel.conj_c' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:181:0: 'Verify.QModel.conj_c_sub' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:182:0: 'Verify.QModel.conj_coordinates' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:183:0: 'Verify.QModel.conj_eq_of_ab_zero' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:184:0: 'Verify.QModel.qx' does not depend on any axioms
+info: Verify/QGroup.lean:185:0: 'Verify.QModel.qy' does not depend on any axioms
+info: Verify/QGroup.lean:186:0: 'Verify.QModel.toQ' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:187:0: 'Verify.QModel.toQ_x' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:188:0: 'Verify.QModel.toQ_y' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:189:0: 'Verify.QModel.toQ_X' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:190:0: 'Verify.QModel.toQ_Y' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:191:0: 'Verify.QModel.toQ_x_a' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:192:0: 'Verify.QModel.toQ_x_b' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:193:0: 'Verify.QModel.toQ_x_c' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:194:0: 'Verify.QModel.toQ_y_a' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:195:0: 'Verify.QModel.toQ_y_b' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:196:0: 'Verify.QModel.toQ_y_c' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:197:0: 'Verify.QModel.toQ_X_a' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:198:0: 'Verify.QModel.toQ_X_b' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:199:0: 'Verify.QModel.toQ_X_c' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:200:0: 'Verify.QModel.toQ_Y_a' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:201:0: 'Verify.QModel.toQ_Y_b' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:202:0: 'Verify.QModel.toQ_Y_c' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:203:0: 'Verify.QModel.qy_pow' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:204:0: 'Verify.QModel.qy_inv_pow' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:205:0: 'Verify.QModel.toQ_uFamily' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:206:0: 'Verify.QModel.toQ_vFamily' depends on axioms: [propext, Quot.sound]
+info: Verify/QGroup.lean:207:0: 'Verify.QModel.Q.a' does not depend on any axioms
+info: Verify/QGroup.lean:208:0: 'Verify.QModel.Q.b' does not depend on any axioms
+info: Verify/QGroup.lean:209:0: 'Verify.QModel.Q.c' does not depend on any axioms
+info: Verify/QGroup.lean:210:0: 'Verify.QModel.Q.casesOn' does not depend on any axioms
+info: Verify/QGroup.lean:211:0: 'Verify.QModel.Q.ctorIdx' does not depend on any axioms
+info: Verify/QGroup.lean:212:0: 'Verify.QModel.Q.ext' does not depend on any axioms
+info: Verify/QGroup.lean:213:0: 'Verify.QModel.Q.ext_iff' does not depend on any axioms
+info: Verify/QGroup.lean:214:0: 'Verify.QModel.Q.mk' does not depend on any axioms
+info: Verify/QGroup.lean:215:0: 'Verify.QModel.Q.mk.inj' does not depend on any axioms
+info: Verify/QGroup.lean:216:0: 'Verify.QModel.Q.mk.injEq' depends on axioms: [propext]
+info: Verify/QGroup.lean:217:0: 'Verify.QModel.Q.mk.noConfusion' does not depend on any axioms
+info: Verify/QGroup.lean:218:0: 'Verify.QModel.Q.mk.sizeOf_spec' does not depend on any axioms
+info: Verify/QGroup.lean:219:0: 'Verify.QModel.Q.noConfusion' does not depend on any axioms
+info: Verify/QGroup.lean:220:0: 'Verify.QModel.Q.noConfusionType' does not depend on any axioms
+info: Verify/QGroup.lean:221:0: 'Verify.QModel.Q.rec' does not depend on any axioms
+info: Verify/QGroup.lean:222:0: 'Verify.QModel.Q.recOn' does not depend on any axioms
+info: Verify/QGroup.lean:223:0: 'Verify.QModel.instDecidableEqQ' does not depend on any axioms
+info: Verify/QGroup.lean:224:0: 'Verify.QModel.instDecidableEqQ.decEq' does not depend on any axioms
+warning: Verify/QGroup.lean:227:0: Setting options starting with 'debug', 'pp', 'profiler', 'trace' is only intended for development and not for final code. If you intend to submit this contribution to the Mathlib project, please remove 'set_option pp.fullNames'.
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+info: Verify/QGroup.lean:228:0: Verify.QModel.Q : Type
+info: Verify/QGroup.lean:229:0: Verify.QModel.coordinates : Verify.QModel.Q ≃ ℤ × ℤ × ℤ
+info: Verify/QGroup.lean:230:0: Verify.QModel.instMulQ : Mul Verify.QModel.Q
+info: Verify/QGroup.lean:231:0: Verify.QModel.instOneQ : One Verify.QModel.Q
+info: Verify/QGroup.lean:232:0: Verify.QModel.instInvQ : Inv Verify.QModel.Q
+info: Verify/QGroup.lean:233:0: Verify.QModel.instGroupQ : Group Verify.QModel.Q
+info: Verify/QGroup.lean:234:0: Verify.QModel.mul_a (p q : Verify.QModel.Q) : (p * q).a = p.a + q.a
+info: Verify/QGroup.lean:235:0: Verify.QModel.mul_b (p q : Verify.QModel.Q) : (p * q).b = p.b + q.b
+info: Verify/QGroup.lean:236:0: Verify.QModel.mul_c (p q : Verify.QModel.Q) : (p * q).c = p.c + q.c - p.b * q.a
+info: Verify/QGroup.lean:237:0: Verify.QModel.one_a : Verify.QModel.Q.a 1 = 0
+info: Verify/QGroup.lean:238:0: Verify.QModel.one_b : Verify.QModel.Q.b 1 = 0
+info: Verify/QGroup.lean:239:0: Verify.QModel.one_c : Verify.QModel.Q.c 1 = 0
+info: Verify/QGroup.lean:240:0: Verify.QModel.inv_a (p : Verify.QModel.Q) : p⁻¹.a = -p.a
+info: Verify/QGroup.lean:241:0: Verify.QModel.inv_b (p : Verify.QModel.Q) : p⁻¹.b = -p.b
+info: Verify/QGroup.lean:242:0: Verify.QModel.inv_c (p : Verify.QModel.Q) : p⁻¹.c = -p.c - p.a * p.b
+info: Verify/QGroup.lean:243:0: Verify.QModel.mul_coordinates (p q : Verify.QModel.Q) :
+  p * q = { a := p.a + q.a, b := p.b + q.b, c := p.c + q.c - p.b * q.a }
+info: Verify/QGroup.lean:244:0: Verify.QModel.inv_coordinates (p : Verify.QModel.Q) : p⁻¹ = { a := -p.a, b := -p.b, c := -p.c - p.a * p.b }
+info: Verify/QGroup.lean:245:0: Verify.QModel.conj_a (h w : Verify.QModel.Q) : (h * w * h⁻¹).a = w.a
+info: Verify/QGroup.lean:246:0: Verify.QModel.conj_b (h w : Verify.QModel.Q) : (h * w * h⁻¹).b = w.b
+info: Verify/QGroup.lean:247:0: Verify.QModel.conj_c (h w : Verify.QModel.Q) : (h * w * h⁻¹).c = w.c + h.a * w.b - h.b * w.a
+info: Verify/QGroup.lean:248:0: Verify.QModel.conj_c_sub (h w : Verify.QModel.Q) : (h * w * h⁻¹).c - w.c = h.a * w.b - h.b * w.a
+info: Verify/QGroup.lean:249:0: Verify.QModel.conj_coordinates (h w : Verify.QModel.Q) :
+  h * w * h⁻¹ = { a := w.a, b := w.b, c := w.c + h.a * w.b - h.b * w.a }
+info: Verify/QGroup.lean:250:0: Verify.QModel.conj_eq_of_ab_zero (h w : Verify.QModel.Q) (ha : h.a = 0) (hb : h.b = 0) : h * w * h⁻¹ = w
+info: Verify/QGroup.lean:251:0: Verify.QModel.qx : Verify.QModel.Q
+info: Verify/QGroup.lean:252:0: Verify.QModel.qy : Verify.QModel.Q
+info: Verify/QGroup.lean:253:0: Verify.QModel.toQ : Verify.F →* Verify.QModel.Q
+info: Verify/QGroup.lean:254:0: Verify.QModel.toQ_x : Verify.QModel.toQ Verify.x = Verify.QModel.qx
+info: Verify/QGroup.lean:255:0: Verify.QModel.toQ_y : Verify.QModel.toQ Verify.y = Verify.QModel.qy
+info: Verify/QGroup.lean:256:0: Verify.QModel.toQ_X : Verify.QModel.toQ Verify.X = Verify.QModel.qx⁻¹
+info: Verify/QGroup.lean:257:0: Verify.QModel.toQ_Y : Verify.QModel.toQ Verify.Y = Verify.QModel.qy⁻¹
+info: Verify/QGroup.lean:258:0: Verify.QModel.toQ_x_a : (Verify.QModel.toQ Verify.x).a = 1
+info: Verify/QGroup.lean:259:0: Verify.QModel.toQ_x_b : (Verify.QModel.toQ Verify.x).b = 0
+info: Verify/QGroup.lean:260:0: Verify.QModel.toQ_x_c : (Verify.QModel.toQ Verify.x).c = 0
+info: Verify/QGroup.lean:261:0: Verify.QModel.toQ_y_a : (Verify.QModel.toQ Verify.y).a = 0
+info: Verify/QGroup.lean:262:0: Verify.QModel.toQ_y_b : (Verify.QModel.toQ Verify.y).b = 1
+info: Verify/QGroup.lean:263:0: Verify.QModel.toQ_y_c : (Verify.QModel.toQ Verify.y).c = 0
+info: Verify/QGroup.lean:264:0: Verify.QModel.toQ_X_a : (Verify.QModel.toQ Verify.X).a = -1
+info: Verify/QGroup.lean:265:0: Verify.QModel.toQ_X_b : (Verify.QModel.toQ Verify.X).b = 0
+info: Verify/QGroup.lean:266:0: Verify.QModel.toQ_X_c : (Verify.QModel.toQ Verify.X).c = 0
+info: Verify/QGroup.lean:267:0: Verify.QModel.toQ_Y_a : (Verify.QModel.toQ Verify.Y).a = 0
+info: Verify/QGroup.lean:268:0: Verify.QModel.toQ_Y_b : (Verify.QModel.toQ Verify.Y).b = -1
+info: Verify/QGroup.lean:269:0: Verify.QModel.toQ_Y_c : (Verify.QModel.toQ Verify.Y).c = 0
+info: Verify/QGroup.lean:270:0: Verify.QModel.qy_pow (n : ℕ) : Verify.QModel.qy ^ n = { a := 0, b := ↑n, c := 0 }
+info: Verify/QGroup.lean:271:0: Verify.QModel.qy_inv_pow (n : ℕ) : Verify.QModel.qy⁻¹ ^ n = { a := 0, b := -↑n, c := 0 }
+info: Verify/QGroup.lean:272:0: Verify.QModel.toQ_uFamily (n : ℕ) : Verify.QModel.toQ (Verify.ResearchWords.uFamily n) = { a := 0, b := -1, c := -↑n }
+info: Verify/QGroup.lean:273:0: Verify.QModel.toQ_vFamily (n : ℕ) : Verify.QModel.toQ (Verify.ResearchWords.vFamily n) = { a := 1, b := -↑n, c := 0 }
+info: Verify/QGroup.lean:274:0: Verify.QModel.Q : Type
+Verify.QModel.Q.a (self : Verify.QModel.Q) : ℤ
+Verify.QModel.Q.b (self : Verify.QModel.Q) : ℤ
+Verify.QModel.Q.c (self : Verify.QModel.Q) : ℤ
+Verify.QModel.Q.casesOn.{u} {motive : Verify.QModel.Q → Sort u} (t : Verify.QModel.Q)
+  (mk : (a b c : ℤ) → motive { a := a, b := b, c := c }) : motive t
+Verify.QModel.Q.ctorIdx : Verify.QModel.Q → ℕ
+Verify.QModel.Q.ext {x y : Verify.QModel.Q} (a : x.a = y.a) (b : x.b = y.b) (c : x.c = y.c) : x = y
+Verify.QModel.Q.ext_iff {x y : Verify.QModel.Q} : x = y ↔ x.a = y.a ∧ x.b = y.b ∧ x.c = y.c
+Verify.QModel.Q.mk (a b c : ℤ) : Verify.QModel.Q
+Verify.QModel.Q.mk.inj {a b c a✝ b✝ c✝ : ℤ} :
+  { a := a, b := b, c := c } = { a := a✝, b := b✝, c := c✝ } → a = a✝ ∧ b = b✝ ∧ c = c✝
+Verify.QModel.Q.mk.injEq (a b c a✝ b✝ c✝ : ℤ) :
+  ({ a := a, b := b, c := c } = { a := a✝, b := b✝, c := c✝ }) = (a = a✝ ∧ b = b✝ ∧ c = c✝)
+Verify.QModel.Q.mk.noConfusion.{u} {P : Sort u} {a b c a' b' c' : ℤ}
+  (eq : { a := a, b := b, c := c } = { a := a', b := b', c := c' }) (k : a = a' → b = b' → c = c' → P) : P
+Verify.QModel.Q.mk.sizeOf_spec (a b c : ℤ) :
+  SizeOf.sizeOf { a := a, b := b, c := c } = 1 + SizeOf.sizeOf a + SizeOf.sizeOf b + SizeOf.sizeOf c
+Verify.QModel.Q.noConfusion.{u} {P : Sort u} {t t' : Verify.QModel.Q} (eq : t = t') :
+  Verify.QModel.Q.noConfusionType P t t'
+Verify.QModel.Q.noConfusionType.{u} (P : Sort u) (t t' : Verify.QModel.Q) : Sort u
+Verify.QModel.Q.rec.{u} {motive : Verify.QModel.Q → Sort u} (mk : (a b c : ℤ) → motive { a := a, b := b, c := c })
+  (t : Verify.QModel.Q) : motive t
+Verify.QModel.Q.recOn.{u} {motive : Verify.QModel.Q → Sort u} (t : Verify.QModel.Q)
+  (mk : (a b c : ℤ) → motive { a := a, b := b, c := c }) : motive t
+Verify.QModel.conj_a (h w : Verify.QModel.Q) : (h * w * h⁻¹).a = w.a
+Verify.QModel.conj_b (h w : Verify.QModel.Q) : (h * w * h⁻¹).b = w.b
+Verify.QModel.conj_c (h w : Verify.QModel.Q) : (h * w * h⁻¹).c = w.c + h.a * w.b - h.b * w.a
+Verify.QModel.conj_c_sub (h w : Verify.QModel.Q) : (h * w * h⁻¹).c - w.c = h.a * w.b - h.b * w.a
+Verify.QModel.conj_coordinates (h w : Verify.QModel.Q) :
+  h * w * h⁻¹ = { a := w.a, b := w.b, c := w.c + h.a * w.b - h.b * w.a }
+Verify.QModel.conj_eq_of_ab_zero (h w : Verify.QModel.Q) (ha : h.a = 0) (hb : h.b = 0) : h * w * h⁻¹ = w
+Verify.QModel.coordinates : Verify.QModel.Q ≃ ℤ × ℤ × ℤ
+Verify.QModel.instDecidableEqQ : DecidableEq Verify.QModel.Q
+Verify.QModel.instDecidableEqQ.decEq (x✝ x✝¹ : Verify.QModel.Q) : Decidable (x✝ = x✝¹)
+Verify.QModel.instGroupQ : Group Verify.QModel.Q
+Verify.QModel.instInvQ : Inv Verify.QModel.Q
+Verify.QModel.instMulQ : Mul Verify.QModel.Q
+Verify.QModel.instOneQ : One Verify.QModel.Q
+Verify.QModel.inv_a (p : Verify.QModel.Q) : p⁻¹.a = -p.a
+Verify.QModel.inv_b (p : Verify.QModel.Q) : p⁻¹.b = -p.b
+Verify.QModel.inv_c (p : Verify.QModel.Q) : p⁻¹.c = -p.c - p.a * p.b
+Verify.QModel.inv_coordinates (p : Verify.QModel.Q) : p⁻¹ = { a := -p.a, b := -p.b, c := -p.c - p.a * p.b }
+Verify.QModel.mul_a (p q : Verify.QModel.Q) : (p * q).a = p.a + q.a
+Verify.QModel.mul_b (p q : Verify.QModel.Q) : (p * q).b = p.b + q.b
+Verify.QModel.mul_c (p q : Verify.QModel.Q) : (p * q).c = p.c + q.c - p.b * q.a
+Verify.QModel.mul_coordinates (p q : Verify.QModel.Q) :
+  p * q = { a := p.a + q.a, b := p.b + q.b, c := p.c + q.c - p.b * q.a }
+Verify.QModel.one_a : Verify.QModel.Q.a 1 = 0
+Verify.QModel.one_b : Verify.QModel.Q.b 1 = 0
+Verify.QModel.one_c : Verify.QModel.Q.c 1 = 0
+Verify.QModel.qx : Verify.QModel.Q
+Verify.QModel.qy : Verify.QModel.Q
+Verify.QModel.qy_inv_pow (n : ℕ) : Verify.QModel.qy⁻¹ ^ n = { a := 0, b := -↑n, c := 0 }
+Verify.QModel.qy_pow (n : ℕ) : Verify.QModel.qy ^ n = { a := 0, b := ↑n, c := 0 }
+Verify.QModel.toQ : Verify.F →* Verify.QModel.Q
+Verify.QModel.toQ_X : Verify.QModel.toQ Verify.X = Verify.QModel.qx⁻¹
+Verify.QModel.toQ_X_a : (Verify.QModel.toQ Verify.X).a = -1
+Verify.QModel.toQ_X_b : (Verify.QModel.toQ Verify.X).b = 0
+Verify.QModel.toQ_X_c : (Verify.QModel.toQ Verify.X).c = 0
+Verify.QModel.toQ_Y : Verify.QModel.toQ Verify.Y = Verify.QModel.qy⁻¹
+Verify.QModel.toQ_Y_a : (Verify.QModel.toQ Verify.Y).a = 0
+Verify.QModel.toQ_Y_b : (Verify.QModel.toQ Verify.Y).b = -1
+Verify.QModel.toQ_Y_c : (Verify.QModel.toQ Verify.Y).c = 0
+Verify.QModel.toQ_uFamily (n : ℕ) : Verify.QModel.toQ (Verify.ResearchWords.uFamily n) = { a := 0, b := -1, c := -↑n }
+Verify.QModel.toQ_vFamily (n : ℕ) : Verify.QModel.toQ (Verify.ResearchWords.vFamily n) = { a := 1, b := -↑n, c := 0 }
+Verify.QModel.toQ_x : Verify.QModel.toQ Verify.x = Verify.QModel.qx
+Verify.QModel.toQ_x_a : (Verify.QModel.toQ Verify.x).a = 1
+Verify.QModel.toQ_x_b : (Verify.QModel.toQ Verify.x).b = 0
+Verify.QModel.toQ_x_c : (Verify.QModel.toQ Verify.x).c = 0
+Verify.QModel.toQ_y : Verify.QModel.toQ Verify.y = Verify.QModel.qy
+Verify.QModel.toQ_y_a : (Verify.QModel.toQ Verify.y).a = 0
+Verify.QModel.toQ_y_b : (Verify.QModel.toQ Verify.y).b = 1
+Verify.QModel.toQ_y_c : (Verify.QModel.toQ Verify.y).c = 0
+ℹ [9053/9066] Built Verify.CRightCancellation (6.3s)
+info: Verify/CRightCancellation.lean:82:0: 'Verify.CRightCancellation.cCore_decompose' depends on axioms: [propext]
+info: Verify/CRightCancellation.lean:83:0: 'Verify.CRightCancellation.cWord_decompose' depends on axioms: [propext]
+info: Verify/CRightCancellation.lean:84:0: 'Verify.CRightCancellation.cRightWord_last' depends on axioms: [propext]
+info: Verify/CRightCancellation.lean:85:0: 'Verify.CRightCancellation.cRightWord_length' depends on axioms: [propext, Quot.sound]
+info: Verify/CRightCancellation.lean:86:0: 'Verify.CRightCancellation.cRightWord_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/CRightCancellation.lean:87:0: 'Verify.CRightCancellation.cRight_cancel_step' depends on axioms: [propext]
+info: Verify/CRightCancellation.lean:88:0: 'Verify.CRightCancellation.cRight_cancel_length' depends on axioms: [propext]
+info: Verify/CRightCancellation.lean:89:0: 'Verify.CRightCancellation.mk_cRightWord' depends on axioms: [propext, Quot.sound]
+info: Verify/CRightCancellation.lean:90:0: 'Verify.CRightCancellation.cRight_toWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/CRightCancellation.lean:91:0: 'Verify.CRightCancellation.cRight_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9054/9066] Built Verify.RCoreObstruction (6.7s)
+info: Verify/RCoreObstruction.lean:69:0: 'Verify.WordTools.norm_pow_of_cyclicallyReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/RCoreObstruction.lean:70:0: 'Verify.RCoreObstruction.mk_rWord' depends on axioms: [propext, Quot.sound]
+info: Verify/RCoreObstruction.lean:71:0: 'Verify.RCoreObstruction.rWord_cyclicallyReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/RCoreObstruction.lean:72:0: 'Verify.RCoreObstruction.r_toWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/RCoreObstruction.lean:73:0: 'Verify.RCoreObstruction.r_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/RCoreObstruction.lean:74:0: 'Verify.RCoreObstruction.r_pow_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/RCoreObstruction.lean:75:0: 'Verify.RCoreObstruction.ysq_pow_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/RCoreObstruction.lean:76:0: 'Verify.RCoreObstruction.no_r_conjugator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9055/9066] Built Verify.ROperationConnection (9.4s)
+info: Verify/ROperationConnection.lean:166:0: 'Verify.ROperationConnection.run_append' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:167:0: 'Verify.ROperationConnection.run_snd_fixed' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:168:0: 'Verify.ROperationConnection.run_fst_fixed' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:169:0: 'Verify.ROperationConnection.prefix_snd' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:170:0: 'Verify.ROperationConnection.middle43_fst' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:171:0: 'Verify.ROperationConnection.cTwo_inv' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:172:0: 'Verify.ROperationConnection.preCritical_fst' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:173:0: 'Verify.ROperationConnection.r8_snd' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:174:0: 'Verify.ROperationConnection.r13_snd' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:175:0: 'Verify.ROperationConnection.required_equation' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:176:0: 'Verify.ROperationConnection.branch_eq_run' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:177:0: 'Verify.ROperationConnection.branch_required' depends on axioms: [propext, Quot.sound]
+info: Verify/ROperationConnection.lean:178:0: 'Verify.ROperationConnection.branch_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9056/9066] Built Verify.AtomicSemantics (7.6s)
+warning: Verify/AtomicSemantics.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Verify/AtomicSemantics.lean:184:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Verify/AtomicSemantics.lean:211:0: 'Verify.AtomicSemantics.encodeLetter_inv' depends on axioms: [propext]
+info: Verify/AtomicSemantics.lean:212:0: 'Verify.AtomicSemantics.encode_invRev' depends on axioms: [propext, Quot.sound]
+info: Verify/AtomicSemantics.lean:213:0: 'Verify.AtomicSemantics.mk_wordConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:214:0: 'Verify.AtomicSemantics.eval_wordStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:215:0: 'Verify.AtomicSemantics.wordStep_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:216:0: 'Verify.AtomicSemantics.eval_wordRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:217:0: 'Verify.AtomicSemantics.wordRun_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:218:0: 'Verify.AtomicSemantics.wordRun_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:219:0: 'Verify.AtomicSemantics.embed_id' does not depend on any axioms
+info: Verify/AtomicSemantics.lean:220:0: 'Verify.AtomicSemantics.groupStep_embed' depends on axioms: [propext, Quot.sound]
+info: Verify/AtomicSemantics.lean:221:0: 'Verify.AtomicSemantics.groupRun_embed' depends on axioms: [propext, Quot.sound]
+info: Verify/AtomicSemantics.lean:222:0: 'Verify.AtomicSemantics.eval_wordRun_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:223:0: 'Verify.AtomicSemantics.eval_initialWords' depends on axioms: [propext, Quot.sound]
+info: Verify/AtomicSemantics.lean:224:0: 'Verify.AtomicSemantics.wordBranch_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify/AtomicSemantics.lean:225:0: 'Verify.AtomicSemantics.wordBranch_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9057/9066] Built Verify.AK3AtomicInvariants (6.8s)
+warning: Verify/AK3AtomicInvariants.lean:125:47: missing space in the source
+
+This part of the code
+  '(r3,b5) ='
+should be written as
+  '(r3, b5)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3AtomicInvariants.lean:125:57: missing space in the source
+
+This part of the code
+  '(r3,ak k))'
+should be written as
+  '(r3, ak k))'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [9058/9066] Built Verify.AK3TwoMix.Semantics (7.1s)
+warning: Verify/AK3TwoMix/Semantics.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace Candidate.AK3TwoMix`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+✔ [9059/9066] Built Verify.AK3Nonconjugacy.Connection (8.7s)
+⚠ [9060/9066] Built Verify.AK3Nonconjugacy.BaumslagSolitar (8.0s)
+warning: Verify/AK3Nonconjugacy/BaumslagSolitar.lean: imports `Mathlib.GroupTheory.HNNExtension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Verify/AK3Nonconjugacy/BaumslagSolitar.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace Candidate.AK3Nonconjugacy`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Verify/AK3Nonconjugacy/BaumslagSolitar.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Verify/AK3Nonconjugacy/BaumslagSolitar.lean:24:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+✔ [9061/9066] Built Verify.AK3Nonconjugacy.PowerGrowth (8.0s)
+⚠ [9062/9066] Built Verify.AK3Nonconjugacy.Nonconjugacy (6.2s)
+warning: Verify/AK3Nonconjugacy/Nonconjugacy.lean:5:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace Candidate.AK3Nonconjugacy`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Verify/AK3Nonconjugacy/Nonconjugacy.lean:61:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Verify/AK3Nonconjugacy/Nonconjugacy.lean:66:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Verify/AK3Nonconjugacy/Nonconjugacy.lean:74:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [9063/9066] Built Verify.AK3TwoMix.Core (8.1s)
+warning: Verify/AK3TwoMix/Core.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace Candidate.AK3TwoMix`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Verify/AK3TwoMix/Core.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Verify/AK3TwoMix/Core.lean:35:11: missing space in the source
+
+This part of the code
+  'm≠.m2 ∧'
+should be written as
+  'm ≠ .m2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:35:19: missing space in the source
+
+This part of the code
+  'm≠.m3)'
+should be written as
+  'm ≠ .m3)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:47:11: missing space in the source
+
+This part of the code
+  'm≠.m2 ∧'
+should be written as
+  'm ≠ .m2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:47:19: missing space in the source
+
+This part of the code
+  'm≠.m3)'
+should be written as
+  'm ≠ .m3)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:88:11: missing space in the source
+
+This part of the code
+  'm≠.m2 ∧'
+should be written as
+  'm ≠ .m2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:88:19: missing space in the source
+
+This part of the code
+  'm≠.m3)'
+should be written as
+  'm ≠ .m3)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:88:47: missing space in the source
+
+This part of the code
+  '(r,s)) :'
+should be written as
+  '(r, s))'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:110:11: missing space in the source
+
+This part of the code
+  'm=.m2 ∨'
+should be written as
+  'm = .m2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:110:19: missing space in the source
+
+This part of the code
+  'm=.m3)'
+should be written as
+  'm = .m3)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:110:47: missing space in the source
+
+This part of the code
+  '(r,s)) :'
+should be written as
+  '(r, s))'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:156:53: missing space in the source
+
+This part of the code
+  '(1,B)=(1,T))'
+should be written as
+  '(1, B) ='
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:156:55: missing space in the source
+
+This part of the code
+  '(1,B)=(1,T))'
+should be written as
+  'B) = (1,'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Verify/AK3TwoMix/Core.lean:156:59: missing space in the source
+
+This part of the code
+  '(1,B)=(1,T)) :'
+should be written as
+  '(1, T))'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [9064/9066] Built Verify.AK3Nonconjugacy.Main (4.6s)
+warning: Verify/AK3Nonconjugacy/Main.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace Candidate.AK3Nonconjugacy`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Verify/AK3Nonconjugacy/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+Build completed successfully (9066 jobs).

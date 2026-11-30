@@ -1,0 +1,65 @@
+Checking E3ReturnQuestion
+Checking Cyclic13Landing
+Checking ThreeFirstMix
+Checking TwoSidedD
+Checking MiddleQuotients
+Checking PrimitiveSlice
+Checking PowerFamilies
+Checking ThreeGaps
+Checking ThreeGapCertificates
+Checking ThreeGapTen
+Checking ThreeGapShort
+Checking ThreeGapEven
+Checking ThreeGapOdd
+Checking ThreeGapTwelve
+Checking ThreeGapThirteen
+Checking UnrestrictedPaths
+Checking FiniteImagesOfF
+Checking SurvivingPivots
+Checking PivotLifts
+Checking AbelianKernelLifts
+Checking ConjugatorLabels
+Checking OrderWitness
+Checking NilpotentKernelLifts
+Checking LowerCentralSeparation
+Checking UniformRouteQuestion
+Checking EdgeObservations
+Checking ShortEndpoint
+Checking FirstCollision
+Checking EndpointEnumeration
+Checking FirstConjugacy
+Checking SecondMix
+Checking SecondMixQuestion
+Checking TerminalPowers
+Checking FirstPrimitive
+Checking SquareSearch
+Checking SquareUniform
+Checking SquareResidue
+Checking IntermediateBounds
+Checking ShortCentral
+1701 profiles checked in all four row/sign choices; 572 boundary profiles
+return start heights: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 55]
+return cancellation pairs: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+E3-side and S-side examples: ('XyyyxYYYY', 'YxxYYYYXyyyyy') ('XyyyxYYYY', 'xxYYYYYXyyyyy') cyclic lengths: 11 13
+direct return to E3: 31 -> 20 by move 3
+direct return to E3: 31 -> 20 by move 2
+direct return to E3: 29 -> 20 by move 5
+direct return to E3: 29 -> 20 by move 4
+single-letter conjugation return: 29 -> 27
+single-letter conjugation return: 30 -> 28
+u=XYxYxY  v=YYYYx points=  4  orders(u,v,f)=1,2,4
+u=XYxYxY  v=YYx   points=  5  orders(u,v,f)=1,5,3
+u=XYxxY   v=YYYx  points=  4  orders(u,v,f)=1,2,4
+u=XYxxY   v=Yx    points=  5  orders(u,v,f)=1,5,3
+u=XYxyxY  v=YYx   points=  4  orders(u,v,f)=1,2,4
+u=XYxyxY  v=x     points=  5  orders(u,v,f)=1,5,3
+u=XyyxxY  v=x     points=270  orders(u,v,f)=1,54,270
+u=XyyxxY  v=xyy   points=270  orders(u,v,f)=1,54,270
+Excluded all 8 core pairs at cap 6.
+All 72 first words are separated from every x^n y after killing b₄.
+Square test: all g excluded for 29 words; all 72 × 1457 cases excluded through |g| = 6.
+No three-return witness with both cyclic lengths ≤ 16, or with first length ≤ 16 and primitive last word.
+For all 72 words, killing w separates b₄ from every signed conjugate of xy^n.
+All 144 changed pivots b₄ w^±1 fail the signed-conjugacy test.
+All 120 matches through length 32 are conjugate to f.
+At length 33, 167 of 239 are conjugate; all 72 others fail the b₄ quotient test.
